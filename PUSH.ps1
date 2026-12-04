@@ -8,6 +8,8 @@ $files += 'push.cmd'
 $files += @(Get-ChildItem -LiteralPath (Join-Path $source 'journeys') -Recurse -File | ForEach-Object { $_.FullName.Substring($source.Length+1).Replace('\','/') })
 # HP I Can publishing
 $files += @(Get-ChildItem -LiteralPath (Join-Path $source 'i-can') -Recurse -File | ForEach-Object { $_.FullName.Substring($source.Length+1).Replace('\','/') })
+# HP favicon publishing
+$files += 'favicon.ico'
 foreach($file in $files){if(!(Test-Path -LiteralPath (Join-Path $source $file))){throw "Missing file: $file"}}
 if(!(Test-Path -LiteralPath $publish)){git clone $remote $publish;if($LASTEXITCODE -ne 0){throw 'Clone failed.'}}
 Set-Location -LiteralPath $publish

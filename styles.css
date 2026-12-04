@@ -47,3 +47,31 @@ html[lang=ur] #activity h3{font-family:'HP Urdu',serif;font-size:29px}html[lang=
 @media(prefers-reduced-motion:reduce){#nav a.hp-inspirational-nav{transition:none}}
 /* HP I Can v1 */
 #nav a.hp-ican-nav{display:inline-flex;align-items:center;gap:.45em;background:#f3d68b;color:#193e38;border:1px solid #b78a36;border-radius:12px;padding:.65rem .85rem;font-weight:800;line-height:1.4;text-decoration:none;box-shadow:0 3px 0 #b78a36;flex-wrap:wrap}#nav a.hp-ican-nav:hover{background:#ffe5a7;color:#193e38}#nav a.hp-ican-nav:focus-visible{outline:3px solid #193e38;outline-offset:3px}#nav a.hp-ican-nav span{font-size:1.05em}
+/* HP responsive navigation v4 */
+#nav .hp-label-ur{display:none}
+html[lang=ur] #nav .hp-label-en{display:none}
+html[lang=ur] #nav .hp-label-ur{display:inline}
+#nav .hp-ican-nav,#nav .hp-inspirational-nav{max-width:100%;white-space:normal;flex-wrap:wrap;text-align:center}
+header .header{gap:16px;min-width:0}
+header .header .brand{direction:ltr;flex-shrink:0}
+header .header #language{min-width:0;flex-shrink:0;max-width:100%}
+#nav{min-width:0;gap:12px;flex-wrap:wrap}
+#nav a,#nav button{white-space:normal;overflow-wrap:anywhere;line-height:1.55}
+html[lang=ur] #nav{font-size:17px;gap:12px}
+@media (min-width:901px){
+ header .header{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:'brand language' 'nav nav';gap:9px 16px;padding-block:12px;min-height:0}
+ header .header .brand{grid-area:brand;justify-self:start;margin:0}
+ header .header #language{grid-area:language;justify-self:end}
+ header .header #nav{grid-area:nav;display:flex;justify-content:center;align-items:center;margin:0;width:100%;gap:8px 18px}
+ header .header #menu{display:none}
+ html{scroll-padding-top:175px}
+}
+@media (max-width:900px){
+ header .header{display:flex;flex-wrap:wrap;gap:10px;width:calc(100% - 32px);padding-block:12px;min-height:0}
+ header .header .brand{margin-inline-end:auto;max-width:100%}
+ header .header #menu{display:block;flex-shrink:0}
+ header .header #nav{display:none;flex-basis:100%;width:100%;max-height:55vh;overflow-y:auto;gap:6px;align-items:stretch}
+ header .header #nav.open{display:flex;flex-wrap:nowrap}
+ header .header #nav a,header .header #nav button{padding:10px 12px}
+}
+@media(max-width:380px){header .header .brand{font-size:17px;gap:6px}header .header .brand-mark{font-size:22px;padding:8px}header .header #language{max-width:100%;flex-shrink:1}}

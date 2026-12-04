@@ -1,0 +1,30 @@
+/* Shared site identity; independent of reading direction and page styles. */
+@font-face{font-family:HPSharedUrdu;src:url('fonts/NotoNaskhArabic.ttf') format('truetype');font-weight:400 700;font-display:swap}
+#hp-site-header{position:sticky;top:0;z-index:60;width:100%;background:#fdfcf7;color:#193e38;border-bottom:1px solid #dce4d5;direction:ltr!important;font:14px/1.5 'Segoe UI',Arial,sans-serif;text-align:left;box-sizing:border-box;box-shadow:0 3px 14px #193e3809}
+#hp-site-header *{box-sizing:border-box}
+#hp-site-header .hp-shell{width:min(1280px,calc(100% - 32px));margin:auto;display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:'brand langs' 'nav nav';align-items:center;gap:10px 12px;padding:12px 0;min-width:0}
+#hp-site-header .hp-brand{grid-area:brand;display:flex;align-items:center;gap:9px;color:#193e38;font:500 19px/1.1 'Segoe UI',Arial,sans-serif;text-decoration:none;min-width:0;justify-self:start;direction:ltr;letter-spacing:-.04em}
+#hp-site-header .hp-brand small{display:block;font:600 8px/1.4 'Segoe UI',Arial,sans-serif;letter-spacing:.18em;margin-top:5px}
+#hp-site-header .hp-mark{display:grid;place-items:center;flex:none;width:40px;height:40px;border-radius:11px;background:#193e38;color:#efd58b;font-size:26px}
+#hp-site-header .hp-languages{grid-area:langs;display:flex;gap:4px;direction:ltr;justify-self:end;align-items:center;padding:3px;border:1px solid #d8dfce;background:white;border-radius:10px}
+#hp-site-header .hp-languages button,#hp-site-header #menu{font:700 12px/1.2 'Segoe UI',Arial,sans-serif;color:#193e38;background:transparent;border:0;border-radius:6px;min-height:34px;min-width:35px;padding:7px;cursor:pointer}
+#hp-site-header .hp-languages button[aria-pressed=true]{background:#193e38;color:white}
+#hp-site-header #menu{display:none;grid-area:menu;border:1px solid #c9d7be;background:white}
+#hp-site-header #nav{grid-area:nav;display:flex;flex-flow:row wrap;align-items:center;justify-content:center;gap:8px 18px;width:100%;min-width:0;margin:0;padding:0;font:650 13px/1.5 'Segoe UI',Arial,sans-serif;background:transparent;position:static;max-height:none;overflow:visible}
+#hp-site-header #nav[lang=ur]{font-family:HPSharedUrdu,'Segoe UI',sans-serif;font-size:17px}
+#hp-site-header #nav a,#hp-site-header #nav button{display:inline-flex;align-items:center;justify-content:center;max-width:100%;white-space:normal;overflow-wrap:anywhere;text-align:center;padding:7px 8px;margin:0;color:#193e38;background:transparent;border:0;border-radius:8px;text-decoration:none;font:inherit;cursor:pointer;line-height:1.55}
+#hp-site-header #nav a.hp-feature{background:#193e38;color:#fff4d4;border:1px solid #d5b76d;box-shadow:0 2px 0 #c6a45c;padding:8px 12px;font-weight:750}
+#hp-site-header #nav a.hp-action{background:#f3d68b;color:#193e38;border:1px solid #b78a36;box-shadow:0 2px 0 #b78a36;padding:8px 12px;font-weight:800}
+#hp-site-header #nav a:last-child{background:#eff2e7;border:1px solid #c3d4b9;padding:7px 10px}
+#hp-site-header #nav [aria-current=page]{outline:2px solid #a87c2e;outline-offset:3px}
+#hp-site-header a:hover,#hp-site-header button:hover{filter:brightness(.93)}
+#hp-site-header a:focus-visible,#hp-site-header button:focus-visible{outline:2px solid #a87c2e;outline-offset:3px}
+#hp-site-header #language[hidden]{display:none!important}
+html{scroll-padding-top:175px}
+body[data-hp-home] .reflection{top:160px}
+body[data-hp-subpage] .topbar{position:static;z-index:auto}
+body[data-hp-subpage] .topbar .top-inner{flex-wrap:wrap;min-width:0}
+body[data-hp-subpage] .topbar .brand{display:none}
+@media(max-width:900px){#hp-site-header .hp-shell{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:'brand langs' 'menu menu' 'nav nav';gap:7px;padding:9px 0}#hp-site-header #menu{display:block;justify-self:stretch;min-height:34px}#hp-site-header #nav{display:none;flex-flow:column nowrap;align-items:stretch;max-height:55vh;overflow-y:auto;gap:6px}#hp-site-header #nav.open{display:flex}#hp-site-header #nav a,#hp-site-header #nav button{justify-content:flex-start;padding:9px 12px}html{scroll-padding-top:135px}}
+@media(max-width:380px){#hp-site-header .hp-shell{width:calc(100% - 20px);gap:7px}#hp-site-header .hp-brand{font-size:15px;gap:5px}#hp-site-header .hp-mark{width:30px;height:30px;font-size:21px}#hp-site-header .hp-languages button{min-width:29px;padding:5px;font-size:11px}}
+@media print{#hp-site-header{display:none!important}}

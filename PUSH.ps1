@@ -12,6 +12,8 @@ $files += @(Get-ChildItem -LiteralPath (Join-Path $source 'i-can') -Recurse -Fil
 $files += 'favicon.ico'
 # HP shared header publishing
 $files += @('assets/shared-header.js','assets/shared-header.css')
+# HP Hope and Action publishing
+$files += @(Get-ChildItem -LiteralPath (Join-Path $source 'hope-action') -Recurse -File | ForEach-Object { $_.FullName.Substring($source.Length+1).Replace('\','/') })
 foreach($file in $files){if(!(Test-Path -LiteralPath (Join-Path $source $file))){throw "Missing file: $file"}}
 if(!(Test-Path -LiteralPath $publish)){git clone $remote $publish;if($LASTEXITCODE -ne 0){throw 'Clone failed.'}}
 Set-Location -LiteralPath $publish

@@ -45,3 +45,5 @@ html[lang=ur] #activity h3{font-family:'HP Urdu',serif;font-size:29px}html[lang=
 #nav a.hp-inspirational-nav:focus-visible{outline:3px solid #ad7d28;outline-offset:3px}
 @media(max-width:850px){#nav a.hp-inspirational-nav{white-space:normal;max-width:100%;margin-block:4px}}
 @media(prefers-reduced-motion:reduce){#nav a.hp-inspirational-nav{transition:none}}
+/* HP I Can v1 */
+#nav a.hp-ican-nav{display:inline-flex;align-items:center;gap:.45em;background:#f3d68b;color:#193e38;border:1px solid #b78a36;border-radius:12px;padding:.65rem .85rem;font-weight:800;line-height:1.4;text-decoration:none;box-shadow:0 3px 0 #b78a36;flex-wrap:wrap}#nav a.hp-ican-nav:hover{background:#ffe5a7;color:#193e38}#nav a.hp-ican-nav:focus-visible{outline:3px solid #193e38;outline-offset:3px}#nav a.hp-ican-nav span{font-size:1.05em}

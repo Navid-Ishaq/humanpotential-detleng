@@ -37,3 +37,11 @@ html[lang=ur] #activity h3{font-family:'HP Urdu',serif;font-size:29px}html[lang=
 @media print{body.print-findings main>*{display:none!important}body.print-findings main>#journey{display:block!important}body.print-findings #journey>*{display:none!important}body.print-findings #journey>#findings{display:block!important;border:0;padding:0;margin:0}body.print-findings .finding-grid{display:block}body.print-findings .finding-card{break-inside:avoid;margin-bottom:18px;border-color:#aaa}body.print-findings .finding-card button{display:none}body.print-findings .finding-card p{font-size:12pt}body.print-findings .findings h2{font-size:22pt}}
 
 .manual-plan{margin-top:28px}.manual-plan>summary{font-weight:650;cursor:pointer;padding:18px;background:#eef3e6;border:1px solid #cbd8bf;border-radius:10px}.manual-plan .journey-layout{margin-top:24px}.findings{margin-top:15px}
+
+/* HP inspirational nav v2 */
+#nav a.hp-inspirational-nav{display:inline-flex;align-items:center;justify-content:center;gap:.45em;padding:.65rem .85rem;border:1px solid #d5b76d;border-radius:12px;background:#193e38;color:#fff;text-decoration:none;font-weight:750;line-height:1.35;box-shadow:0 3px 0 #c6a45c;white-space:nowrap;transition:background .18s ease,box-shadow .18s ease}
+#nav a.hp-inspirational-nav span{color:#f3d68b;font-size:1.12em}
+#nav a.hp-inspirational-nav:hover{background:#28594b;color:#fff;box-shadow:0 4px 12px #193e3833;text-decoration:none}
+#nav a.hp-inspirational-nav:focus-visible{outline:3px solid #ad7d28;outline-offset:3px}
+@media(max-width:850px){#nav a.hp-inspirational-nav{white-space:normal;max-width:100%;margin-block:4px}}
+@media(prefers-reduced-motion:reduce){#nav a.hp-inspirational-nav{transition:none}}

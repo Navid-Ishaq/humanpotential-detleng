@@ -1,0 +1,1 @@
+window.HP_VIDEOS=[{id:"J4KqKWqJCYo",en:"Happiness Through Giving",ur:"دینے سے خوشی",source:"TEDxStaffordshireUniversity"},{id:"fJAQCPOtYy0",en:"From Army Officer to AI Researcher",ur:"فوجی افسر سے اے آئی محقق تک",source:"Interview"}];

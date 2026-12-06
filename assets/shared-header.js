@@ -19,3 +19,5 @@ if(isHome){new MutationObserver(()=>{const l=document.documentElement.lang;rende
 
 // HP Reading Lines loader
 (()=>{const s=document.currentScript;if(!s)return;const tag=document.createElement('script');tag.src=new URL('reading-lines.js?v=17',s.src).href;document.head.append(tag);})();
+// HP Sentence Cinema loader
+(()=>{const s=document.currentScript;if(!s)return;const tag=document.createElement('script');tag.src=new URL('sentence-cinema.js?v=18',s.src).href;document.head.append(tag);})();

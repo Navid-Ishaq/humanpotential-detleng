@@ -18,4 +18,4 @@ if(isHome){new MutationObserver(()=>{const l=document.documentElement.lang;rende
 })();
 
 // HP Reading Lines loader
-(()=>{const s=document.currentScript;if(!s)return;const tag=document.createElement('script');tag.src=new URL('reading-lines.js?v=16',s.src).href;document.head.append(tag);})();
+(()=>{const s=document.currentScript;if(!s)return;const tag=document.createElement('script');tag.src=new URL('reading-lines.js?v=17',s.src).href;document.head.append(tag);})();

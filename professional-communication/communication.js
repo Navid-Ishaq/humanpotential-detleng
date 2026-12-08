@@ -1,6 +1,7 @@
 (()=>{'use strict';
 const groups=window.HPProfessionalGroups,grid=document.getElementById('hp-pro-groups'),reader=document.getElementById('hp-pro-reader'),status=document.getElementById('hp-pro-status');
-if(!Array.isArray(groups)||groups.length!==20||groups.some(g=>g.sentences.length!==25)||new Set(groups.flatMap(g=>g.sentences)).size!==500){status.textContent='The sentence collection is incomplete.';return;}
+const expectedGroups=Number(document.body.dataset.hpGroupCount||20);
+if(!Array.isArray(groups)||groups.length!==expectedGroups||groups.some(g=>g.sentences.length!==25)||new Set(groups.flatMap(g=>g.sentences)).size!==expectedGroups*25){status.textContent='The sentence collection is incomplete.';return;}
 let opener=null,oldOverflow='',ownsFullscreen=false,active=0;
 function make(tag,cls,txt){const el=document.createElement(tag);if(cls)el.className=cls;if(txt!==undefined)el.textContent=txt;return el;}
 async function full(){if(document.fullscreenElement)return;try{const root=document.documentElement;if(root.requestFullscreen){await root.requestFullscreen();if(reader.open)ownsFullscreen=true;else if(document.fullscreenElement===root)await document.exitFullscreen();}}catch{status.textContent='Browser fullscreen is unavailable; the reading view still fills the window.';}}

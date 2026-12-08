@@ -1,0 +1,2122 @@
+[
+  {
+    "id": 1,
+    "title": "Professional Identity & Human–AI Collaboration",
+    "sentences": [
+      {
+        "id": 1,
+        "text": "I connect human needs, business logic and artificial intelligence to create practical digital solutions."
+      },
+      {
+        "id": 2,
+        "text": "I work at the intersection of human intelligence and artificial intelligence."
+      },
+      {
+        "id": 3,
+        "text": "I use artificial intelligence as a collaborative partner in solving real-world problems."
+      },
+      {
+        "id": 4,
+        "text": "My strength lies in transforming human ideas into practical digital solutions."
+      },
+      {
+        "id": 5,
+        "text": "I come from a non-programming background, but I actively develop solutions with AI assistance."
+      },
+      {
+        "id": 6,
+        "text": "I communicate my requirements to AI and guide the development process."
+      },
+      {
+        "id": 7,
+        "text": "I focus on understanding problems before exploring technological solutions."
+      },
+      {
+        "id": 8,
+        "text": "I believe technology should serve human needs rather than create unnecessary complexity."
+      },
+      {
+        "id": 9,
+        "text": "I translate business requirements into structured development instructions."
+      },
+      {
+        "id": 10,
+        "text": "I combine human judgment with the technical capabilities of artificial intelligence."
+      },
+      {
+        "id": 11,
+        "text": "I turn conceptual ideas into interactive digital applications."
+      },
+      {
+        "id": 12,
+        "text": "I approach technology from a problem-solving perspective."
+      },
+      {
+        "id": 13,
+        "text": "My role involves defining objectives, reviewing outputs and guiding improvements."
+      },
+      {
+        "id": 14,
+        "text": "I use AI to bridge the gap between business requirements and technical implementation."
+      },
+      {
+        "id": 15,
+        "text": "I believe that effective communication with AI is a valuable professional capability."
+      },
+      {
+        "id": 16,
+        "text": "I develop my technical understanding through practical experimentation."
+      },
+      {
+        "id": 17,
+        "text": "I focus on what technology can accomplish rather than complexity for its own sake."
+      },
+      {
+        "id": 18,
+        "text": "I use natural language to communicate complex technical requirements."
+      },
+      {
+        "id": 19,
+        "text": "I continuously refine my instructions to achieve more reliable outcomes."
+      },
+      {
+        "id": 20,
+        "text": "I approach artificial intelligence as an opportunity for human empowerment."
+      },
+      {
+        "id": 21,
+        "text": "I combine curiosity, logical thinking and AI-assisted development."
+      },
+      {
+        "id": 22,
+        "text": "I aim to make advanced technology accessible to ordinary people."
+      },
+      {
+        "id": 23,
+        "text": "I believe human creativity becomes more powerful when supported by AI."
+      },
+      {
+        "id": 24,
+        "text": "I take responsibility for evaluating the solutions I develop with AI assistance."
+      },
+      {
+        "id": 25,
+        "text": "My professional journey demonstrates how a non-programmer can participate in technological innovation."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Communicating with AI & Requirements Engineering",
+    "sentences": [
+      {
+        "id": 26,
+        "text": "I begin every project by defining the problem I want to solve."
+      },
+      {
+        "id": 27,
+        "text": "I communicate the purpose of an application before discussing its implementation."
+      },
+      {
+        "id": 28,
+        "text": "I break complex requirements into smaller and more manageable tasks."
+      },
+      {
+        "id": 29,
+        "text": "I provide AI with sufficient context to understand my objectives."
+      },
+      {
+        "id": 30,
+        "text": "I explain how users should interact with a proposed system."
+      },
+      {
+        "id": 31,
+        "text": "I define expected outcomes before requesting technical implementation."
+      },
+      {
+        "id": 32,
+        "text": "I use structured instructions to guide AI-assisted development."
+      },
+      {
+        "id": 33,
+        "text": "I ask AI to analyse existing functionality before introducing changes."
+      },
+      {
+        "id": 34,
+        "text": "I establish clear boundaries to protect working features."
+      },
+      {
+        "id": 35,
+        "text": "I prefer incremental improvements over unnecessary redevelopment."
+      },
+      {
+        "id": 36,
+        "text": "I communicate functional requirements in clear and practical language."
+      },
+      {
+        "id": 37,
+        "text": "I identify the difference between essential features and optional enhancements."
+      },
+      {
+        "id": 38,
+        "text": "I ask AI to explain its proposed technical approach."
+      },
+      {
+        "id": 39,
+        "text": "I review proposed solutions against my original requirements."
+      },
+      {
+        "id": 40,
+        "text": "I use follow-up questions to resolve technical uncertainties."
+      },
+      {
+        "id": 41,
+        "text": "I refine my prompts when the generated output does not meet expectations."
+      },
+      {
+        "id": 42,
+        "text": "I communicate both what the system should do and what it should avoid doing."
+      },
+      {
+        "id": 43,
+        "text": "I encourage AI to identify potential problems before implementation."
+      },
+      {
+        "id": 44,
+        "text": "I define acceptance criteria to evaluate whether a feature works as intended."
+      },
+      {
+        "id": 45,
+        "text": "I use examples to communicate complex business scenarios."
+      },
+      {
+        "id": 46,
+        "text": "I ask AI to consider alternative solutions before selecting an approach."
+      },
+      {
+        "id": 47,
+        "text": "I treat AI-generated recommendations as proposals that require evaluation."
+      },
+      {
+        "id": 48,
+        "text": "I maintain continuity by documenting decisions throughout the development process."
+      },
+      {
+        "id": 49,
+        "text": "I communicate with AI iteratively rather than relying on a single instruction."
+      },
+      {
+        "id": 50,
+        "text": "I believe the quality of AI-assisted development depends heavily on the quality of human direction."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "AI-Assisted Software Development",
+    "sentences": [
+      {
+        "id": 51,
+        "text": "I develop digital applications through structured collaboration with AI coding assistants."
+      },
+      {
+        "id": 52,
+        "text": "I guide software development without claiming independent programming expertise."
+      },
+      {
+        "id": 53,
+        "text": "I use AI to translate functional requirements into working code."
+      },
+      {
+        "id": 54,
+        "text": "I explore application architecture through AI-assisted technical explanations."
+      },
+      {
+        "id": 55,
+        "text": "I define how different components should interact within a system."
+      },
+      {
+        "id": 56,
+        "text": "I participate in software development by directing implementation and reviewing functionality."
+      },
+      {
+        "id": 57,
+        "text": "I use HTML-based applications to deliver browser-accessible solutions."
+      },
+      {
+        "id": 58,
+        "text": "My projects include JavaScript-powered interactive user interfaces."
+      },
+      {
+        "id": 59,
+        "text": "I have worked with AI on applications that use TypeScript."
+      },
+      {
+        "id": 60,
+        "text": "I use AI assistance to understand the relationship between frontend and backend components."
+      },
+      {
+        "id": 61,
+        "text": "I explore how APIs enable communication between different applications."
+      },
+      {
+        "id": 62,
+        "text": "I guide the development of user interfaces based on practical requirements."
+      },
+      {
+        "id": 63,
+        "text": "I use AI to investigate errors and identify possible technical solutions."
+      },
+      {
+        "id": 64,
+        "text": "I request explanations whenever unfamiliar programming concepts arise."
+      },
+      {
+        "id": 65,
+        "text": "I maintain a distinction between understanding functionality and independently writing code."
+      },
+      {
+        "id": 66,
+        "text": "I guide AI-assisted implementation through multiple development iterations."
+      },
+      {
+        "id": 67,
+        "text": "I ask AI to preserve existing functionality while introducing new features."
+      },
+      {
+        "id": 68,
+        "text": "I use practical demonstrations to evaluate application behaviour."
+      },
+      {
+        "id": 69,
+        "text": "I work with AI to improve application usability and reliability."
+      },
+      {
+        "id": 70,
+        "text": "I request technical documentation to make development decisions easier to understand."
+      },
+      {
+        "id": 71,
+        "text": "I explore how software dependencies contribute to application functionality."
+      },
+      {
+        "id": 72,
+        "text": "I consider compatibility when introducing new technologies into existing projects."
+      },
+      {
+        "id": 73,
+        "text": "I use AI assistance to understand how applications are built and maintained."
+      },
+      {
+        "id": 74,
+        "text": "I recognise the importance of professional engineering expertise for complex production systems."
+      },
+      {
+        "id": 75,
+        "text": "My contribution to software development combines human direction, AI assistance and practical evaluation."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Business Logic & Digital Transformation",
+    "sentences": [
+      {
+        "id": 76,
+        "text": "I approach digital transformation by understanding existing business processes."
+      },
+      {
+        "id": 77,
+        "text": "I identify opportunities where technology can simplify everyday operations."
+      },
+      {
+        "id": 78,
+        "text": "I focus on solving business problems rather than introducing technology unnecessarily."
+      },
+      {
+        "id": 79,
+        "text": "I translate operational challenges into potential digital solutions."
+      },
+      {
+        "id": 80,
+        "text": "I explore how artificial intelligence can support business decision-making."
+      },
+      {
+        "id": 81,
+        "text": "I identify repetitive activities that may benefit from automation."
+      },
+      {
+        "id": 82,
+        "text": "I consider the practical value of a solution before selecting its technology."
+      },
+      {
+        "id": 83,
+        "text": "I examine how information moves through a business process."
+      },
+      {
+        "id": 84,
+        "text": "I aim to reduce unnecessary manual effort through digital tools."
+      },
+      {
+        "id": 85,
+        "text": "I design solutions around the needs of their intended users."
+      },
+      {
+        "id": 86,
+        "text": "I consider how digital applications can improve operational transparency."
+      },
+      {
+        "id": 87,
+        "text": "I structure business requirements before requesting technical development."
+      },
+      {
+        "id": 88,
+        "text": "I explore the relationship between business objectives and system functionality."
+      },
+      {
+        "id": 89,
+        "text": "I use AI to investigate alternative approaches to process improvement."
+      },
+      {
+        "id": 90,
+        "text": "I consider cost, usability and complexity when evaluating digital solutions."
+      },
+      {
+        "id": 91,
+        "text": "I recognise that not every business problem requires artificial intelligence."
+      },
+      {
+        "id": 92,
+        "text": "I prefer simple solutions when they can achieve the required outcome."
+      },
+      {
+        "id": 93,
+        "text": "I explore digital opportunities from the perspective of small and medium-sized businesses."
+      },
+      {
+        "id": 94,
+        "text": "I consider how existing business data can support better decisions."
+      },
+      {
+        "id": 95,
+        "text": "I connect technical possibilities with practical operational requirements."
+      },
+      {
+        "id": 96,
+        "text": "I recognise that successful digital transformation requires human participation."
+      },
+      {
+        "id": 97,
+        "text": "I aim to introduce technology without overwhelming its users."
+      },
+      {
+        "id": 98,
+        "text": "I use business scenarios to communicate the purpose of technical features."
+      },
+      {
+        "id": 99,
+        "text": "I believe digital solutions should create measurable value for organisations."
+      },
+      {
+        "id": 100,
+        "text": "My approach to digital transformation begins with business logic and ends with practical usefulness."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Data Engineering & Data Preparation",
+    "sentences": [
+      {
+        "id": 101,
+        "text": "I explore how raw business data can be transformed into analytical information."
+      },
+      {
+        "id": 102,
+        "text": "I understand the importance of data preparation before generating business insights."
+      },
+      {
+        "id": 103,
+        "text": "I have worked on AI-assisted projects involving structured datasets."
+      },
+      {
+        "id": 104,
+        "text": "I use AI to investigate the structure and quality of source data."
+      },
+      {
+        "id": 105,
+        "text": "I explore how data moves from its original source into an analytical environment."
+      },
+      {
+        "id": 106,
+        "text": "I understand the difference between raw data and processed data."
+      },
+      {
+        "id": 107,
+        "text": "I recognise the importance of maintaining consistency across multiple datasets."
+      },
+      {
+        "id": 108,
+        "text": "I use AI assistance to understand relationships between database tables."
+      },
+      {
+        "id": 109,
+        "text": "I explore how data cleaning can improve analytical reliability."
+      },
+      {
+        "id": 110,
+        "text": "I consider missing values and duplicate records when reviewing datasets."
+      },
+      {
+        "id": 111,
+        "text": "I understand the purpose of transforming data into business-ready formats."
+      },
+      {
+        "id": 112,
+        "text": "I use AI to explore data validation techniques."
+      },
+      {
+        "id": 113,
+        "text": "I recognise that inaccurate source data can produce misleading conclusions."
+      },
+      {
+        "id": 114,
+        "text": "I explore the role of ETL and ELT in modern data engineering."
+      },
+      {
+        "id": 115,
+        "text": "I understand how data warehouses support business intelligence."
+      },
+      {
+        "id": 116,
+        "text": "I use business questions to guide the preparation of analytical datasets."
+      },
+      {
+        "id": 117,
+        "text": "I explore how different data sources can be connected logically."
+      },
+      {
+        "id": 118,
+        "text": "I consider data types and formatting when reviewing information."
+      },
+      {
+        "id": 119,
+        "text": "I recognise the importance of separating operational data from analytical data."
+      },
+      {
+        "id": 120,
+        "text": "I use AI assistance to understand data transformation workflows."
+      },
+      {
+        "id": 121,
+        "text": "I explore how analytical models can support reusable business calculations."
+      },
+      {
+        "id": 122,
+        "text": "I understand the importance of maintaining traceability throughout data processing."
+      },
+      {
+        "id": 123,
+        "text": "I recognise that data quality is a shared responsibility between technology and business teams."
+      },
+      {
+        "id": 124,
+        "text": "I use practical case studies to develop my understanding of data engineering."
+      },
+      {
+        "id": 125,
+        "text": "I aim to transform complex datasets into information that supports meaningful decisions."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Google BigQuery, SQL & Cloud Analytics",
+    "sentences": [
+      {
+        "id": 126,
+        "text": "I have developed an AI-assisted business intelligence case study using Google BigQuery."
+      },
+      {
+        "id": 127,
+        "text": "I use AI assistance to explore cloud-based data analysis."
+      },
+      {
+        "id": 128,
+        "text": "I understand the role of BigQuery as a cloud data warehouse."
+      },
+      {
+        "id": 129,
+        "text": "I communicate analytical requirements that can be translated into SQL queries."
+      },
+      {
+        "id": 130,
+        "text": "I use AI to help generate and explain SQL statements."
+      },
+      {
+        "id": 131,
+        "text": "I explore how SQL queries retrieve specific information from databases."
+      },
+      {
+        "id": 132,
+        "text": "I understand the purpose of filtering, grouping and aggregating business data."
+      },
+      {
+        "id": 133,
+        "text": "I use business scenarios to identify relevant analytical calculations."
+      },
+      {
+        "id": 134,
+        "text": "I explore how database joins connect related business information."
+      },
+      {
+        "id": 135,
+        "text": "I understand how analytical queries can calculate revenue and customer metrics."
+      },
+      {
+        "id": 136,
+        "text": "I use AI assistance to investigate SQL query results."
+      },
+      {
+        "id": 137,
+        "text": "I explore the relationship between database structures and analytical accuracy."
+      },
+      {
+        "id": 138,
+        "text": "I recognise that query efficiency can affect cloud computing costs."
+      },
+      {
+        "id": 139,
+        "text": "I consider dataset permissions when designing analytical applications."
+      },
+      {
+        "id": 140,
+        "text": "I understand the purpose of read-only database access."
+      },
+      {
+        "id": 141,
+        "text": "I explore how service accounts enable controlled communication between applications and cloud services."
+      },
+      {
+        "id": 142,
+        "text": "I recognise the importance of protecting cloud authentication credentials."
+      },
+      {
+        "id": 143,
+        "text": "I use AI assistance to understand BigQuery configuration requirements."
+      },
+      {
+        "id": 144,
+        "text": "I explore how predefined SQL queries can support consistent business calculations."
+      },
+      {
+        "id": 145,
+        "text": "I prefer controlled analytical access over unrestricted database access for AI assistants."
+      },
+      {
+        "id": 146,
+        "text": "I understand the value of connecting AI to an analytics-ready data warehouse."
+      },
+      {
+        "id": 147,
+        "text": "I explore how cloud analytics can support interactive business applications."
+      },
+      {
+        "id": 148,
+        "text": "I distinguish between calculated database results and AI-generated explanations."
+      },
+      {
+        "id": 149,
+        "text": "I recognise the importance of independently checking analytical outputs."
+      },
+      {
+        "id": 150,
+        "text": "My BigQuery project demonstrates how AI-assisted development can connect cloud data with human decision-making."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Business Intelligence, KPIs & Analytical Thinking",
+    "sentences": [
+      {
+        "id": 151,
+        "text": "I use business intelligence concepts to transform data into actionable insights."
+      },
+      {
+        "id": 152,
+        "text": "I identify key performance indicators that are relevant to business objectives."
+      },
+      {
+        "id": 153,
+        "text": "I explore how revenue metrics can explain commercial performance."
+      },
+      {
+        "id": 154,
+        "text": "I consider customer behaviour when designing analytical questions."
+      },
+      {
+        "id": 155,
+        "text": "I use AI to investigate relationships between business performance indicators."
+      },
+      {
+        "id": 156,
+        "text": "I explore how sales trends can reveal changes in business activity."
+      },
+      {
+        "id": 157,
+        "text": "I recognise the importance of defining KPIs consistently."
+      },
+      {
+        "id": 158,
+        "text": "I understand that a metric requires context to become meaningful."
+      },
+      {
+        "id": 159,
+        "text": "I use structured business questions to guide analytical exploration."
+      },
+      {
+        "id": 160,
+        "text": "I consider time periods when comparing business performance."
+      },
+      {
+        "id": 161,
+        "text": "I explore how product rankings can support commercial decisions."
+      },
+      {
+        "id": 162,
+        "text": "I examine how customer and order information can contribute to business insights."
+      },
+      {
+        "id": 163,
+        "text": "I explore delivery performance as an operational business indicator."
+      },
+      {
+        "id": 164,
+        "text": "I recognise that visualisation should communicate information rather than simply decorate a report."
+      },
+      {
+        "id": 165,
+        "text": "I have worked on an AI-assisted retail analysis case study using Power BI."
+      },
+      {
+        "id": 166,
+        "text": "I explore how Power Query supports data preparation."
+      },
+      {
+        "id": 167,
+        "text": "I use AI assistance to understand DAX measures and calculations."
+      },
+      {
+        "id": 168,
+        "text": "I recognise the difference between descriptive analytics and predictive analytics."
+      },
+      {
+        "id": 169,
+        "text": "I consider the business meaning behind numerical results."
+      },
+      {
+        "id": 170,
+        "text": "I use analytical scenarios to explore possible explanations for performance changes."
+      },
+      {
+        "id": 171,
+        "text": "I aim to present complex information in a decision-ready format."
+      },
+      {
+        "id": 172,
+        "text": "I believe business intelligence should help users ask better questions."
+      },
+      {
+        "id": 173,
+        "text": "I consider whether an analytical finding is relevant, accurate and understandable."
+      },
+      {
+        "id": 174,
+        "text": "I use AI to explore different perspectives on business performance."
+      },
+      {
+        "id": 175,
+        "text": "My approach to business intelligence connects data, business questions and human judgment."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Conversational BI, MCP & Intelligent Assistants",
+    "sentences": [
+      {
+        "id": 176,
+        "text": "I have explored how conversational AI can make business intelligence more accessible."
+      },
+      {
+        "id": 177,
+        "text": "I guided the AI-assisted development of a natural-language business intelligence interface."
+      },
+      {
+        "id": 178,
+        "text": "My case study includes one hundred analytical task cards connected to business questions."
+      },
+      {
+        "id": 179,
+        "text": "Each task card helps users communicate a predefined analytical request to the chatbot."
+      },
+      {
+        "id": 180,
+        "text": "Users can select a business question without having to write SQL themselves."
+      },
+      {
+        "id": 181,
+        "text": "The application retrieves analytical information from BigQuery through controlled backend tools."
+      },
+      {
+        "id": 182,
+        "text": "The chatbot uses database results to generate understandable business explanations."
+      },
+      {
+        "id": 183,
+        "text": "I explored the Model Context Protocol as a bridge between AI and external data systems."
+      },
+      {
+        "id": 184,
+        "text": "I understand that MCP provides a structured way for AI applications to access external tools."
+      },
+      {
+        "id": 185,
+        "text": "I distinguish between a conversational interface and the underlying analytical engine."
+      },
+      {
+        "id": 186,
+        "text": "I explore how predefined business tools can improve consistency in AI-powered analytics."
+      },
+      {
+        "id": 187,
+        "text": "My project uses business-ready analytical data instead of unrestricted database exploration."
+      },
+      {
+        "id": 188,
+        "text": "The updated case-study architecture integrates analytical functions into a unified Python backend."
+      },
+      {
+        "id": 189,
+        "text": "I use AI assistance to understand how FastAPI connects frontend requests with backend functionality."
+      },
+      {
+        "id": 190,
+        "text": "I recognise that AI assistants need reliable external data to answer specific business questions."
+      },
+      {
+        "id": 191,
+        "text": "I explore how tool calling extends the capabilities of language models."
+      },
+      {
+        "id": 192,
+        "text": "I understand the importance of controlling which analytical tools an AI assistant can access."
+      },
+      {
+        "id": 193,
+        "text": "I guided the design of a user journey from question selection to analytical explanation."
+      },
+      {
+        "id": 194,
+        "text": "I aim to reduce the technical barriers associated with traditional business intelligence."
+      },
+      {
+        "id": 195,
+        "text": "I explore how natural-language interfaces can improve access to business information."
+      },
+      {
+        "id": 196,
+        "text": "I recognise that conversational analytics still depends on accurate underlying calculations."
+      },
+      {
+        "id": 197,
+        "text": "I distinguish between a model retrieving information and a model inventing an answer."
+      },
+      {
+        "id": 198,
+        "text": "I believe business users should be able to explore data without becoming database specialists."
+      },
+      {
+        "id": 199,
+        "text": "My conversational BI project connects human questions with structured analytical services."
+      },
+      {
+        "id": 200,
+        "text": "I see conversational business intelligence as a practical example of human–AI collaboration."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Evidence, Verification & Trustworthy AI",
+    "sentences": [
+      {
+        "id": 201,
+        "text": "I believe an AI-generated business finding should be supported by verifiable evidence."
+      },
+      {
+        "id": 202,
+        "text": "I aim to make the reasoning behind analytical conclusions accessible to users."
+      },
+      {
+        "id": 203,
+        "text": "I recognise that a confident AI response is not necessarily an accurate response."
+      },
+      {
+        "id": 204,
+        "text": "I use source evidence to evaluate AI-generated findings."
+      },
+      {
+        "id": 205,
+        "text": "I distinguish between an analytical result and the explanation generated around that result."
+      },
+      {
+        "id": 206,
+        "text": "I have explored a verification workflow connecting chatbot findings with repository evidence."
+      },
+      {
+        "id": 207,
+        "text": "My verification approach makes the supporting SQL query available for inspection."
+      },
+      {
+        "id": 208,
+        "text": "I use stored analytical outputs to provide a reference for checking chatbot findings."
+      },
+      {
+        "id": 209,
+        "text": "I believe users should be able to trace important conclusions back to their data sources."
+      },
+      {
+        "id": 210,
+        "text": "I explore how CSV evidence can support the independent review of analytical results."
+      },
+      {
+        "id": 211,
+        "text": "I use GitHub repositories to make technical evidence and documentation accessible."
+      },
+      {
+        "id": 212,
+        "text": "I recognise the importance of comparing retrieved findings with independently available results."
+      },
+      {
+        "id": 213,
+        "text": "I aim to make AI-powered analytical systems transparent rather than mysterious."
+      },
+      {
+        "id": 214,
+        "text": "I encourage users to verify important findings instead of accepting them blindly."
+      },
+      {
+        "id": 215,
+        "text": "I explore how evidence links can improve confidence in conversational business intelligence."
+      },
+      {
+        "id": 216,
+        "text": "I recognise that historical evidence may differ from current database results."
+      },
+      {
+        "id": 217,
+        "text": "I consider data freshness when evaluating analytical conclusions."
+      },
+      {
+        "id": 218,
+        "text": "I believe analytical verification should include both the calculation and its supporting information."
+      },
+      {
+        "id": 219,
+        "text": "I understand that matching results provides evidence of consistency but does not guarantee complete accuracy."
+      },
+      {
+        "id": 220,
+        "text": "I use AI assistance to explore ways of documenting verification outcomes."
+      },
+      {
+        "id": 221,
+        "text": "I recognise that human review remains important even when automated checks are available."
+      },
+      {
+        "id": 222,
+        "text": "I aim to distinguish verified information from assumptions and unverified interpretations."
+      },
+      {
+        "id": 223,
+        "text": "I believe responsible AI applications should communicate their limitations openly."
+      },
+      {
+        "id": 224,
+        "text": "I promote evidence-based decision-making rather than unquestioned trust in artificial intelligence."
+      },
+      {
+        "id": 225,
+        "text": "My objective is not simply to generate answers but to make those answers open to examination."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "ExcelFlow AI, Spreadsheet Engineering & Reporting",
+    "sentences": [
+      {
+        "id": 226,
+        "text": "I guided the AI-assisted development of ExcelFlow AI as a practical spreadsheet reporting solution."
+      },
+      {
+        "id": 227,
+        "text": "ExcelFlow AI originated from a need to make spreadsheet analysis more accessible."
+      },
+      {
+        "id": 228,
+        "text": "I designed reporting workflows around the needs of ordinary spreadsheet users."
+      },
+      {
+        "id": 229,
+        "text": "The application supports building, uploading and reopening Excel workbooks."
+      },
+      {
+        "id": 230,
+        "text": "I explored how spreadsheet headers can be detected and reviewed automatically."
+      },
+      {
+        "id": 231,
+        "text": "The reporting workflow allows users to confirm the meaning of source columns."
+      },
+      {
+        "id": 232,
+        "text": "I understand the value of semantic column mapping in spreadsheet processing."
+      },
+      {
+        "id": 233,
+        "text": "I guided the development of a configurable six-step reporting workflow."
+      },
+      {
+        "id": 234,
+        "text": "Users can select relevant columns before generating structured reports."
+      },
+      {
+        "id": 235,
+        "text": "I explore how date filtering can support period-specific business analysis."
+      },
+      {
+        "id": 236,
+        "text": "The reporting system separates inflow and outflow transactions."
+      },
+      {
+        "id": 237,
+        "text": "I recognise the importance of preserving original transaction information."
+      },
+      {
+        "id": 238,
+        "text": "I guided the development of organised analysis summaries and supporting worksheets."
+      },
+      {
+        "id": 239,
+        "text": "The application generates Excel-compatible reports with native charts."
+      },
+      {
+        "id": 240,
+        "text": "I explore how grouped analysis can reveal patterns within business records."
+      },
+      {
+        "id": 241,
+        "text": "I recognise that financial calculations must distinguish between different currencies."
+      },
+      {
+        "id": 242,
+        "text": "The application supports currency-separated analytical calculations."
+      },
+      {
+        "id": 243,
+        "text": "I use AI assistance to explore the technical capabilities of ExcelJS."
+      },
+      {
+        "id": 244,
+        "text": "I understand how browser-based processing can reduce unnecessary data transfers."
+      },
+      {
+        "id": 245,
+        "text": "The core reporting workflow can operate without connecting to an AI service."
+      },
+      {
+        "id": 246,
+        "text": "I consider user control an important part of automated spreadsheet reporting."
+      },
+      {
+        "id": 247,
+        "text": "I recognise that source worksheets may contain information excluded from a processed report."
+      },
+      {
+        "id": 248,
+        "text": "I guided the design of a workflow that considers both original and processed spreadsheet information."
+      },
+      {
+        "id": 249,
+        "text": "I aim to make advanced spreadsheet reporting accessible to users with limited technical expertise."
+      },
+      {
+        "id": 250,
+        "text": "ExcelFlow AI demonstrates how a practical business requirement can evolve into an AI-assisted digital product."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "AI Agents, Mastra, OpenAI & Live Analytics",
+    "sentences": [
+      {
+        "id": 251,
+        "text": "I have explored how AI agents can support interactive business analysis."
+      },
+      {
+        "id": 252,
+        "text": "ExcelFlow AI combines structured reporting with an OpenAI-powered analytical assistant."
+      },
+      {
+        "id": 253,
+        "text": "I guided the development of an analytical workflow using the Mastra framework."
+      },
+      {
+        "id": 254,
+        "text": "I understand the difference between a language model and an application that uses a language model."
+      },
+      {
+        "id": 255,
+        "text": "I explore how AI agents can access information through predefined tools."
+      },
+      {
+        "id": 256,
+        "text": "I recognise that an AI assistant needs relevant context to investigate business data."
+      },
+      {
+        "id": 257,
+        "text": "ExcelFlow AI allows users to ask questions about their processed reports."
+      },
+      {
+        "id": 258,
+        "text": "The analytical assistant can investigate information across supplied original worksheets."
+      },
+      {
+        "id": 259,
+        "text": "I guided the design of searchable analytical question buttons."
+      },
+      {
+        "id": 260,
+        "text": "Users can continue their investigation through natural-language follow-up questions."
+      },
+      {
+        "id": 261,
+        "text": "I explore how conversational context can support deeper analytical investigations."
+      },
+      {
+        "id": 262,
+        "text": "The application provides multilingual explanations of analytical findings."
+      },
+      {
+        "id": 263,
+        "text": "I recognise that language preferences can improve accessibility for international users."
+      },
+      {
+        "id": 264,
+        "text": "I guided the development of analytical responses supported by source-row evidence."
+      },
+      {
+        "id": 265,
+        "text": "I understand the importance of separating numerical calculations from language generation."
+      },
+      {
+        "id": 266,
+        "text": "The Live Analytics interface presents KPIs, trends, rankings and transaction information."
+      },
+      {
+        "id": 267,
+        "text": "Users can explore processed data through interactive analytical filters."
+      },
+      {
+        "id": 268,
+        "text": "I explore how conventional dashboards and conversational AI can complement each other."
+      },
+      {
+        "id": 269,
+        "text": "I recognise that AI services may introduce response delays and operating costs."
+      },
+      {
+        "id": 270,
+        "text": "I consider progress indicators and cancellation options important for the user experience."
+      },
+      {
+        "id": 271,
+        "text": "I guided the development of downloadable reports containing AI-generated findings."
+      },
+      {
+        "id": 272,
+        "text": "The application supports exporting analytical conversations through browser-based PDF printing."
+      },
+      {
+        "id": 273,
+        "text": "I recognise that exporting an existing answer should not require another model request."
+      },
+      {
+        "id": 274,
+        "text": "I distinguish between deterministic software tests and real AI-provider validation."
+      },
+      {
+        "id": 275,
+        "text": "My objective is to combine structured calculations, intelligent investigation and understandable business communication."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Document Intelligence, File Management & Digital Organisation",
+    "sentences": [
+      {
+        "id": 276,
+        "text": "I guided the development of a local-first document organisation application."
+      },
+      {
+        "id": 277,
+        "text": "Arrange My Files AI addresses the practical challenge of managing unorganised digital files."
+      },
+      {
+        "id": 278,
+        "text": "I designed a workflow that separates planning from file execution."
+      },
+      {
+        "id": 279,
+        "text": "The application allows users to review proposed organisational changes before applying them."
+      },
+      {
+        "id": 280,
+        "text": "I recognise that automated file classification can involve uncertainty."
+      },
+      {
+        "id": 281,
+        "text": "I guided the design of a dedicated review process for uncertain classifications."
+      },
+      {
+        "id": 282,
+        "text": "The application uses local document readers and classification rules."
+      },
+      {
+        "id": 283,
+        "text": "I distinguish between rule-based automation and language-model-based intelligence."
+      },
+      {
+        "id": 284,
+        "text": "I explore how document metadata can support more meaningful file names."
+      },
+      {
+        "id": 285,
+        "text": "The system can suggest categories based on available document information."
+      },
+      {
+        "id": 286,
+        "text": "I prioritise preserving original files during organisational operations."
+      },
+      {
+        "id": 287,
+        "text": "The application creates organised copies instead of modifying source documents."
+      },
+      {
+        "id": 288,
+        "text": "I recognise the importance of preventing unintended file overwrites."
+      },
+      {
+        "id": 289,
+        "text": "I guided the development of file-copy verification using SHA-256 hashes."
+      },
+      {
+        "id": 290,
+        "text": "I understand that matching file hashes can demonstrate byte-level integrity."
+      },
+      {
+        "id": 291,
+        "text": "I recognise that file integrity verification does not establish classification accuracy."
+      },
+      {
+        "id": 292,
+        "text": "The application provides explicit information about organised, excluded and failed files."
+      },
+      {
+        "id": 293,
+        "text": "I consider incomplete operations important events that should be visible to users."
+      },
+      {
+        "id": 294,
+        "text": "The system generates CSV reports and JSON manifests for reviewing file operations."
+      },
+      {
+        "id": 295,
+        "text": "I explore how saved manifests can support subsequent verification."
+      },
+      {
+        "id": 296,
+        "text": "I consider file size, format compatibility and browser limitations during solution design."
+      },
+      {
+        "id": 297,
+        "text": "I recognise that unsupported documents should be handled transparently."
+      },
+      {
+        "id": 298,
+        "text": "I guided the design of an optional online assistance feature separate from local file processing."
+      },
+      {
+        "id": 299,
+        "text": "I believe users should maintain control over their personal and organisational documents."
+      },
+      {
+        "id": 300,
+        "text": "Arrange My Files AI demonstrates my approach to combining automation, transparency and human oversight."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Business Automation, APIs & Workflow Integration",
+    "sentences": [
+      {
+        "id": 301,
+        "text": "I explore how digital automation can simplify repetitive business processes."
+      },
+      {
+        "id": 302,
+        "text": "I begin automation projects by identifying the activities that require unnecessary manual effort."
+      },
+      {
+        "id": 303,
+        "text": "I use AI assistance to translate business workflows into technical requirements."
+      },
+      {
+        "id": 304,
+        "text": "I understand how APIs allow different software systems to exchange information."
+      },
+      {
+        "id": 305,
+        "text": "I explore the role of webhooks in event-driven automation."
+      },
+      {
+        "id": 306,
+        "text": "I recognise that automation begins with a defined trigger and an expected outcome."
+      },
+      {
+        "id": 307,
+        "text": "I use AI to understand how information passes between workflow components."
+      },
+      {
+        "id": 308,
+        "text": "I guided the development of Automation Desk as a structured business enquiry system."
+      },
+      {
+        "id": 309,
+        "text": "The application connects a public-facing form with a separate backend service."
+      },
+      {
+        "id": 310,
+        "text": "I have worked with AI on a Node.js-based enquiry processing workflow."
+      },
+      {
+        "id": 311,
+        "text": "Automation Desk uses the Resend API for transactional email communication."
+      },
+      {
+        "id": 312,
+        "text": "I recognise the importance of validating information submitted through online forms."
+      },
+      {
+        "id": 313,
+        "text": "I consider spam prevention when designing public-facing digital services."
+      },
+      {
+        "id": 314,
+        "text": "I explore how automated acknowledgements can improve customer communication."
+      },
+      {
+        "id": 315,
+        "text": "I understand the importance of protecting API keys used by backend services."
+      },
+      {
+        "id": 316,
+        "text": "I explore automation concepts through my n8n learning platform."
+      },
+      {
+        "id": 317,
+        "text": "I use simulated workflow failures to explore troubleshooting decisions."
+      },
+      {
+        "id": 318,
+        "text": "I understand the difference between an automated workflow and a simulated learning experience."
+      },
+      {
+        "id": 319,
+        "text": "I recognise that workflow credentials should remain under appropriate user control."
+      },
+      {
+        "id": 320,
+        "text": "I explore how automation can connect data processing with communication tasks."
+      },
+      {
+        "id": 321,
+        "text": "I consider what should happen when an external service becomes unavailable."
+      },
+      {
+        "id": 322,
+        "text": "I recognise the importance of preventing unnecessary duplicate operations."
+      },
+      {
+        "id": 323,
+        "text": "I explore how human approval can be incorporated into automated processes."
+      },
+      {
+        "id": 324,
+        "text": "I believe automation should improve reliability without removing necessary accountability."
+      },
+      {
+        "id": 325,
+        "text": "My approach to automation combines business requirements, system integration and human control."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Digital Communication & Productivity Solutions",
+    "sentences": [
+      {
+        "id": 326,
+        "text": "I develop AI-assisted productivity tools around everyday operational challenges."
+      },
+      {
+        "id": 327,
+        "text": "I guided the development of a spreadsheet-based personalised messaging application."
+      },
+      {
+        "id": 328,
+        "text": "The application helps users prepare individual email and WhatsApp messages."
+      },
+      {
+        "id": 329,
+        "text": "I explored how spreadsheet records can be mapped to communication fields."
+      },
+      {
+        "id": 330,
+        "text": "Users can select relevant information before generating personalised messages."
+      },
+      {
+        "id": 331,
+        "text": "I understand how reusable templates can reduce repetitive communication work."
+      },
+      {
+        "id": 332,
+        "text": "The messaging application supports dynamic placeholders for selected spreadsheet values."
+      },
+      {
+        "id": 333,
+        "text": "I recognise the importance of validating recipient information before communication."
+      },
+      {
+        "id": 334,
+        "text": "I guided the design of message previews to support human review."
+      },
+      {
+        "id": 335,
+        "text": "The application prepares messages without automatically sending them."
+      },
+      {
+        "id": 336,
+        "text": "Users retain responsibility for reviewing and sending their communications."
+      },
+      {
+        "id": 337,
+        "text": "I consider the distinction between preparing a message and confirming its delivery."
+      },
+      {
+        "id": 338,
+        "text": "I guided the design of privacy controls for sensitive spreadsheet columns."
+      },
+      {
+        "id": 339,
+        "text": "I recognise that personalised communication requires careful handling of recipient information."
+      },
+      {
+        "id": 340,
+        "text": "I explore how browser-local storage can support reusable template libraries."
+      },
+      {
+        "id": 341,
+        "text": "I understand that ordinary browser storage is not a secure password vault."
+      },
+      {
+        "id": 342,
+        "text": "I guided the development of QR Studio for practical digital information sharing."
+      },
+      {
+        "id": 343,
+        "text": "I explore how QR codes can simplify access to websites and contact information."
+      },
+      {
+        "id": 344,
+        "text": "I have developed an AI-assisted utility for common CSV cleaning tasks."
+      },
+      {
+        "id": 345,
+        "text": "The CSV cleaning workflow includes reviewing changes before downloading processed data."
+      },
+      {
+        "id": 346,
+        "text": "I recognise the importance of retaining original files when creating modified outputs."
+      },
+      {
+        "id": 347,
+        "text": "I explore how lightweight browser applications can improve everyday productivity."
+      },
+      {
+        "id": 348,
+        "text": "I design digital utilities with clearly defined purposes and manageable complexity."
+      },
+      {
+        "id": 349,
+        "text": "I believe useful technology does not always require a complicated infrastructure."
+      },
+      {
+        "id": 350,
+        "text": "My productivity projects demonstrate how small digital tools can address specific human needs."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Web Development, GitHub, Cloud Hosting & Deployment",
+    "sentences": [
+      {
+        "id": 351,
+        "text": "I use AI-assisted development to create and maintain web-based applications."
+      },
+      {
+        "id": 352,
+        "text": "I understand the difference between developing an application and publishing it."
+      },
+      {
+        "id": 353,
+        "text": "I use GitHub repositories to organise project source code and documentation."
+      },
+      {
+        "id": 354,
+        "text": "I recognise the importance of version control in software development."
+      },
+      {
+        "id": 355,
+        "text": "I explore how Git commits help document changes over time."
+      },
+      {
+        "id": 356,
+        "text": "I use AI assistance to understand repository structures and development workflows."
+      },
+      {
+        "id": 357,
+        "text": "Several of my digital projects use GitHub Pages for frontend hosting."
+      },
+      {
+        "id": 358,
+        "text": "I understand how custom domains provide recognisable addresses for web applications."
+      },
+      {
+        "id": 359,
+        "text": "I explore the relationship between DNS configuration and website availability."
+      },
+      {
+        "id": 360,
+        "text": "I recognise the importance of HTTPS for web-based communication."
+      },
+      {
+        "id": 361,
+        "text": "I use AI assistance to understand frontend build and deployment processes."
+      },
+      {
+        "id": 362,
+        "text": "I explore how GitHub Actions can automate application build and publishing tasks."
+      },
+      {
+        "id": 363,
+        "text": "I understand why some web applications require a separate backend service."
+      },
+      {
+        "id": 364,
+        "text": "My projects include backend architectures designed for deployment on Render."
+      },
+      {
+        "id": 365,
+        "text": "I explore how Node.js and Python support different backend requirements."
+      },
+      {
+        "id": 366,
+        "text": "I understand how environment variables separate configuration from application code."
+      },
+      {
+        "id": 367,
+        "text": "I recognise the importance of keeping production credentials outside public repositories."
+      },
+      {
+        "id": 368,
+        "text": "I explore how application logs can support technical troubleshooting."
+      },
+      {
+        "id": 369,
+        "text": "I understand the purpose of health-check endpoints in hosted services."
+      },
+      {
+        "id": 370,
+        "text": "I recognise that free cloud services may become inactive between requests."
+      },
+      {
+        "id": 371,
+        "text": "I consider cold-start behaviour when evaluating the reliability of hosted applications."
+      },
+      {
+        "id": 372,
+        "text": "I explore how retry mechanisms can improve recovery from temporary service interruptions."
+      },
+      {
+        "id": 373,
+        "text": "I understand the value of preserving previous working versions before deployment changes."
+      },
+      {
+        "id": 374,
+        "text": "I distinguish between successful local testing and successful production deployment."
+      },
+      {
+        "id": 375,
+        "text": "My understanding of deployment comes from directing AI-assisted projects and reviewing their documented implementation processes."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Databases, Authentication, Privacy & Security",
+    "sentences": [
+      {
+        "id": 376,
+        "text": "I recognise that security requirements should be considered from the beginning of a project."
+      },
+      {
+        "id": 377,
+        "text": "I use AI assistance to understand how applications manage user information."
+      },
+      {
+        "id": 378,
+        "text": "I explore how databases support persistent application functionality."
+      },
+      {
+        "id": 379,
+        "text": "I have worked on an AI-assisted educational communication application using Supabase."
+      },
+      {
+        "id": 380,
+        "text": "The AL-NOOR Student Chat project addresses classroom-based communication requirements."
+      },
+      {
+        "id": 381,
+        "text": "I guided the definition of student, teacher and administrator access requirements."
+      },
+      {
+        "id": 382,
+        "text": "I understand the difference between authentication and authorisation."
+      },
+      {
+        "id": 383,
+        "text": "I recognise that confirming a user's identity does not automatically grant access to all information."
+      },
+      {
+        "id": 384,
+        "text": "I explore how role-based access can protect restricted application features."
+      },
+      {
+        "id": 385,
+        "text": "I use AI assistance to understand database Row Level Security concepts."
+      },
+      {
+        "id": 386,
+        "text": "I recognise that classroom membership should determine access to private class information."
+      },
+      {
+        "id": 387,
+        "text": "I explore how real-time database services can support interactive messaging."
+      },
+      {
+        "id": 388,
+        "text": "I understand the importance of protecting private educational communications."
+      },
+      {
+        "id": 389,
+        "text": "I consider whether information should be processed locally or through an external service."
+      },
+      {
+        "id": 390,
+        "text": "I recognise that transferring user data to AI services requires appropriate authorisation."
+      },
+      {
+        "id": 391,
+        "text": "I explore how temporary processing sessions can limit unnecessary data retention."
+      },
+      {
+        "id": 392,
+        "text": "I understand the importance of clearly communicating what information leaves the user's device."
+      },
+      {
+        "id": 393,
+        "text": "I recognise that disabling unnecessary access can reduce security risks."
+      },
+      {
+        "id": 394,
+        "text": "I explore how the principle of least privilege applies to database and API permissions."
+      },
+      {
+        "id": 395,
+        "text": "I use AI-assisted learning resources to investigate Azure and cloud security concepts."
+      },
+      {
+        "id": 396,
+        "text": "I recognise the importance of GDPR considerations when developing services for European users."
+      },
+      {
+        "id": 397,
+        "text": "I distinguish between documented security controls and independently audited security."
+      },
+      {
+        "id": 398,
+        "text": "I understand that AI-assisted implementation does not remove the need for professional security review."
+      },
+      {
+        "id": 399,
+        "text": "I believe data privacy should be treated as a fundamental design requirement."
+      },
+      {
+        "id": 400,
+        "text": "My approach to responsible digital solutions combines privacy awareness, controlled access and transparent communication."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Testing, Troubleshooting & Quality Assurance",
+    "sentences": [
+      {
+        "id": 401,
+        "text": "I recognise that generating software is only one part of developing a reliable application."
+      },
+      {
+        "id": 402,
+        "text": "I use practical testing to evaluate whether an application meets its intended requirements."
+      },
+      {
+        "id": 403,
+        "text": "I guide AI assistants to investigate problems before proposing changes."
+      },
+      {
+        "id": 404,
+        "text": "I describe observed errors in detail to support technical troubleshooting."
+      },
+      {
+        "id": 405,
+        "text": "I distinguish between the symptoms of a problem and its underlying cause."
+      },
+      {
+        "id": 406,
+        "text": "I use AI assistance to explore possible explanations for unexpected behaviour."
+      },
+      {
+        "id": 407,
+        "text": "I recognise the importance of reproducing an issue before attempting to resolve it."
+      },
+      {
+        "id": 408,
+        "text": "I request clear explanations of changes made during AI-assisted troubleshooting."
+      },
+      {
+        "id": 409,
+        "text": "I consider whether a proposed correction could affect existing functionality."
+      },
+      {
+        "id": 410,
+        "text": "I explore how regression testing helps identify unintended consequences."
+      },
+      {
+        "id": 411,
+        "text": "I understand the difference between unit tests and end-to-end tests."
+      },
+      {
+        "id": 412,
+        "text": "I use documented test results to evaluate development progress."
+      },
+      {
+        "id": 413,
+        "text": "I recognise the importance of testing both successful and unsuccessful user scenarios."
+      },
+      {
+        "id": 414,
+        "text": "I consider invalid inputs when defining application acceptance criteria."
+      },
+      {
+        "id": 415,
+        "text": "I explore how test fixtures can support repeatable software evaluation."
+      },
+      {
+        "id": 416,
+        "text": "I distinguish between synthetic test data and real operational data."
+      },
+      {
+        "id": 417,
+        "text": "I recognise that passing automated tests does not eliminate every possible risk."
+      },
+      {
+        "id": 418,
+        "text": "I consider browser compatibility and responsive layouts during application review."
+      },
+      {
+        "id": 419,
+        "text": "I understand the importance of accessibility in digital interface design."
+      },
+      {
+        "id": 420,
+        "text": "I evaluate whether error messages provide useful guidance to users."
+      },
+      {
+        "id": 421,
+        "text": "I recognise that applications should communicate incomplete operations honestly."
+      },
+      {
+        "id": 422,
+        "text": "I use AI assistance to document technical limitations and unresolved issues."
+      },
+      {
+        "id": 423,
+        "text": "I consider reliability an essential part of the user experience."
+      },
+      {
+        "id": 424,
+        "text": "I believe quality assurance requires continuous attention throughout development."
+      },
+      {
+        "id": 425,
+        "text": "My role in AI-assisted quality assurance focuses on requirements, observed behaviour, evidence and practical usability."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "title": "AI Education, Learning Design & User Enablement",
+    "sentences": [
+      {
+        "id": 426,
+        "text": "I believe technical knowledge becomes more valuable when it can be shared effectively."
+      },
+      {
+        "id": 427,
+        "text": "I develop AI-assisted learning experiences for people with different levels of technical understanding."
+      },
+      {
+        "id": 428,
+        "text": "I designed a structured AI Associate curriculum consisting of eight modules and ninety-six planned lessons."
+      },
+      {
+        "id": 429,
+        "text": "I use logical learning sequences to introduce increasingly complex concepts."
+      },
+      {
+        "id": 430,
+        "text": "I recognise the importance of explaining unfamiliar terminology in accessible language."
+      },
+      {
+        "id": 431,
+        "text": "I use practical examples to connect abstract concepts with everyday situations."
+      },
+      {
+        "id": 432,
+        "text": "I design learning activities that encourage active participation."
+      },
+      {
+        "id": 433,
+        "text": "I explore how simulations can help learners practise without affecting real systems."
+      },
+      {
+        "id": 434,
+        "text": "I recognise the value of immediate feedback during the learning process."
+      },
+      {
+        "id": 435,
+        "text": "I use flashcards to support the retention of important concepts."
+      },
+      {
+        "id": 436,
+        "text": "I guided the development of tools that convert structured question banks into practice materials."
+      },
+      {
+        "id": 437,
+        "text": "I explore how multiple-choice questions can support knowledge assessment."
+      },
+      {
+        "id": 438,
+        "text": "I recognise that generated educational content requires appropriate human review."
+      },
+      {
+        "id": 439,
+        "text": "My Python Learning Lab explores interactive code execution through Pyodide."
+      },
+      {
+        "id": 440,
+        "text": "I distinguish between designing programming education and possessing independent programming expertise."
+      },
+      {
+        "id": 441,
+        "text": "I designed a structured language-learning roadmap covering beginner to advanced levels."
+      },
+      {
+        "id": 442,
+        "text": "I use repeatable lesson structures to maintain consistency across learning materials."
+      },
+      {
+        "id": 443,
+        "text": "I developed a customer-service learning framework focused on practical workplace communication."
+      },
+      {
+        "id": 444,
+        "text": "I explore how conversational explanations can reduce barriers to technical learning."
+      },
+      {
+        "id": 445,
+        "text": "I use AI assistance to organise cloud computing and data engineering learning resources."
+      },
+      {
+        "id": 446,
+        "text": "I recognise that publishing learning materials is different from obtaining professional certification."
+      },
+      {
+        "id": 447,
+        "text": "I consider learner motivation and confidence important aspects of educational design."
+      },
+      {
+        "id": 448,
+        "text": "I aim to make complex subjects approachable without oversimplifying essential concepts."
+      },
+      {
+        "id": 449,
+        "text": "I want to help people develop the confidence to interact effectively with artificial intelligence."
+      },
+      {
+        "id": 450,
+        "text": "My educational philosophy focuses on understanding, practical application and continuous improvement."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Corporate Training, AI Adoption & Professional Communication",
+    "sentences": [
+      {
+        "id": 451,
+        "text": "I believe organisations need human-centred strategies for adopting artificial intelligence."
+      },
+      {
+        "id": 452,
+        "text": "I want to help employees understand how AI can support their daily responsibilities."
+      },
+      {
+        "id": 453,
+        "text": "I approach AI adoption as both a technological and a human challenge."
+      },
+      {
+        "id": 454,
+        "text": "I recognise that employees may have different levels of confidence with new technologies."
+      },
+      {
+        "id": 455,
+        "text": "I aim to explain artificial intelligence without relying on unnecessary technical jargon."
+      },
+      {
+        "id": 456,
+        "text": "I use practical business scenarios to demonstrate the value of AI."
+      },
+      {
+        "id": 457,
+        "text": "I can introduce AI-assisted development through examples from my own portfolio."
+      },
+      {
+        "id": 458,
+        "text": "I believe effective AI training should focus on practical outcomes rather than theoretical knowledge alone."
+      },
+      {
+        "id": 459,
+        "text": "I want to help non-technical professionals communicate their requirements more effectively."
+      },
+      {
+        "id": 460,
+        "text": "I recognise that successful AI adoption requires realistic expectations."
+      },
+      {
+        "id": 461,
+        "text": "I encourage users to evaluate AI-generated information critically."
+      },
+      {
+        "id": 462,
+        "text": "I believe employees should understand both the capabilities and limitations of AI tools."
+      },
+      {
+        "id": 463,
+        "text": "I aim to demonstrate how artificial intelligence can support existing professional expertise."
+      },
+      {
+        "id": 464,
+        "text": "I recognise that organisational knowledge remains valuable in an AI-enabled workplace."
+      },
+      {
+        "id": 465,
+        "text": "I want to help businesses identify suitable opportunities for AI-assisted process improvement."
+      },
+      {
+        "id": 466,
+        "text": "I believe that responsible AI adoption requires clear organisational policies."
+      },
+      {
+        "id": 467,
+        "text": "I consider data protection an essential topic in corporate AI education."
+      },
+      {
+        "id": 468,
+        "text": "I want to demonstrate how structured prompting can improve professional productivity."
+      },
+      {
+        "id": 469,
+        "text": "I recognise the importance of adapting technical explanations to the audience."
+      },
+      {
+        "id": 470,
+        "text": "I aim to communicate with technical and non-technical stakeholders in a common language."
+      },
+      {
+        "id": 471,
+        "text": "I believe that practical demonstrations can make emerging technologies easier to understand."
+      },
+      {
+        "id": 472,
+        "text": "I want to support organisations in developing a culture of continuous AI learning."
+      },
+      {
+        "id": 473,
+        "text": "I recognise that meaningful digital transformation involves people, processes and technology."
+      },
+      {
+        "id": 474,
+        "text": "My ambition is to become an effective communicator of practical human–AI collaboration."
+      },
+      {
+        "id": 475,
+        "text": "I want to help organisations transform artificial intelligence from an unfamiliar concept into a useful professional capability."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Human–AI Ambassador, Public Speaking & Professional Vision",
+    "sentences": [
+      {
+        "id": 476,
+        "text": "I believe the future of artificial intelligence should be centred on human empowerment."
+      },
+      {
+        "id": 477,
+        "text": "My journey demonstrates how curiosity and AI assistance can create new opportunities for non-programmers."
+      },
+      {
+        "id": 478,
+        "text": "I do not claim to know everything about technology, but I continuously develop my understanding."
+      },
+      {
+        "id": 479,
+        "text": "I believe that knowing how to ask meaningful questions is an increasingly valuable skill."
+      },
+      {
+        "id": 480,
+        "text": "I see artificial intelligence as a powerful extension of human problem-solving capabilities."
+      },
+      {
+        "id": 481,
+        "text": "I believe human creativity provides direction while technology expands what is possible."
+      },
+      {
+        "id": 482,
+        "text": "My objective is to bring human imagination and artificial intelligence together."
+      },
+      {
+        "id": 483,
+        "text": "I want to demonstrate how ordinary people can participate in technological innovation."
+      },
+      {
+        "id": 484,
+        "text": "I believe technical barriers should not prevent people from exploring useful ideas."
+      },
+      {
+        "id": 485,
+        "text": "I recognise that accessibility to technology must be accompanied by responsibility."
+      },
+      {
+        "id": 486,
+        "text": "I want to encourage people to move from passive AI consumption towards active collaboration."
+      },
+      {
+        "id": 487,
+        "text": "I believe that artificial intelligence can help people explore opportunities beyond their traditional professional backgrounds."
+      },
+      {
+        "id": 488,
+        "text": "My experience has taught me the importance of patience, experimentation and continuous refinement."
+      },
+      {
+        "id": 489,
+        "text": "I recognise that successful AI collaboration requires clarity, judgment and accountability."
+      },
+      {
+        "id": 490,
+        "text": "I believe human expertise and artificial intelligence can complement each other."
+      },
+      {
+        "id": 491,
+        "text": "I want to build bridges between technological possibilities and practical human needs."
+      },
+      {
+        "id": 492,
+        "text": "I aim to communicate the value of artificial intelligence through real examples rather than exaggerated promises."
+      },
+      {
+        "id": 493,
+        "text": "I want to become a public speaker who makes complex technological ideas understandable."
+      },
+      {
+        "id": 494,
+        "text": "I believe sharing my development journey can encourage other non-technical professionals."
+      },
+      {
+        "id": 495,
+        "text": "I want to contribute to a more accessible and responsible AI-enabled society."
+      },
+      {
+        "id": 496,
+        "text": "My ambition is to help individuals and organisations develop meaningful relationships with technology."
+      },
+      {
+        "id": 497,
+        "text": "I see my professional journey as an ongoing process of learning, building and communicating."
+      },
+      {
+        "id": 498,
+        "text": "I believe the greatest value of artificial intelligence emerges when it supports meaningful human objectives."
+      },
+      {
+        "id": 499,
+        "text": "I want to represent a future in which humans and artificial intelligence work together responsibly and productively."
+      },
+      {
+        "id": 500,
+        "text": "My mission is to make technology understandable, accessible and useful by connecting human intelligence, business logic and artificial intelligence."
+      }
+    ]
+  }
+]

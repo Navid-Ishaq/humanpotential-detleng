@@ -82,6 +82,11 @@ select.field{max-width:100%;text-overflow:ellipsis;cursor:pointer;color-scheme:d
 @media(prefers-reduced-motion:reduce){#home .hx22-track{animation:none;will-change:auto}#home .hx22-track.allow-motion{animation:hx22-scroll 30s linear infinite}#home .hx22-track.allow-motion.is-paused{animation-play-state:paused}}
 
 </style>
+<!-- Human AI Smart Listening v1.0 -->
+<link rel="stylesheet" href="../assets/hope-listening.css?v=1.3-cinema">
+<link rel="stylesheet" href="listening.css?v=1">
+<script defer src="reading-source.js?v=1"></script>
+<script defer src="listening.js?v=1"></script>
 </head>
 <body>
 <header>
@@ -309,7 +314,8 @@ $('#print').onclick=()=>window.print()
  const url=new URL('https://www.youtube.com/embed/MEVa-bj6GZ8');url.search=new URLSearchParams({enablejsapi:'1',playsinline:'1',controls:'1',rel:'0',autoplay:'0'}).toString();if(/^https?:$/.test(location.protocol))url.searchParams.set('origin',location.origin);frame.src=url.href;host.append(frame);
  let player,ready=false,visible=false,attempted=false,phase='idle',observer,failed=false;
  const start=()=>{if(!ready||!visible||attempted||failed)return;attempted=true;phase='audible';try{player.unMute();player.playVideo();say('Starting video with sound if permitted…');}catch{say('Press Sound on / Play or use the YouTube player.');}};
- const events={onReady:e=>{player=e.target;ready=true;start();},onAutoplayBlocked:()=>{if(phase==='audible'){phase='muted';try{player.mute();player.playVideo();say('Browser blocked automatic sound. Press Sound on / Play.');}catch{say('Press play in the video to begin.');}}else{phase='blocked';say('Automatic playback was blocked. Press Sound on / Play or play in the video.');}},onStateChange:e=>{if(e.data===1){attempted=true;say(player.isMuted()?'Playing silently. Press Sound on / Play to hear it.':'Playing with sound. Use the player controls to pause or adjust volume.');}else if(e.data===2){say('Paused. Use the player or Sound on / Play to resume.');}else if(e.data===0){say('Video complete. Use the player to replay.');}},onError:e=>{failed=true;say('This video cannot be played here (YouTube error '+e.data+'). Use Watch on YouTube.');}};
+ document.addEventListener('hx-listening-open',()=>{attempted=true;if(ready&&player){try{player.pauseVideo();}catch{}}});
+ const events={onReady:e=>{player=e.target;ready=true;start();},onAutoplayBlocked:()=>{if(phase==='audible'){phase='muted';try{player.mute();player.playVideo();say('Browser blocked automatic sound. Press Sound on / Play.');}catch{say('Press play in the video to begin.');}}else{phase='blocked';say('Automatic playback was blocked. Press Sound on / Play or play in the video.');}},onStateChange:e=>{if(e.data===1){if(document.getElementById("hp-hope-dialog")?.open){try{player.pauseVideo();}catch{}return;}attempted=true;say(player.isMuted()?'Playing silently. Press Sound on / Play to hear it.':'Playing with sound. Use the player controls to pause or adjust volume.');}else if(e.data===2){say('Paused. Use the player or Sound on / Play to resume.');}else if(e.data===0){say('Video complete. Use the player to replay.');}},onError:e=>{failed=true;say('This video cannot be played here (YouTube error '+e.data+'). Use Watch on YouTube.');}};
  sound.addEventListener('click',()=>{if(!ready||failed){say('Use the play/speaker controls inside the video, or Watch on YouTube.');frame.focus();return;}attempted=true;phase='manual';try{player.unMute();player.setVolume(100);player.playVideo();say('Sound requested. If the tab is muted, unmute it in your browser.');}catch{say('Use the speaker button inside the video.');}});
  if('IntersectionObserver' in window){observer=new IntersectionObserver(entries=>{visible=entries.some(e=>e.isIntersecting&&e.intersectionRatio>=.5);start();},{threshold:[0,.5]});observer.observe(shell);}else{visible=true;}
  const connect=()=>{if(!player&&window.YT&&typeof window.YT.Player==='function'){try{player=new window.YT.Player(frame,{events});}catch{say('Use the YouTube player controls to start.');}}};

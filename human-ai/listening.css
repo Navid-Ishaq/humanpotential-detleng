@@ -1,0 +1,8 @@
+/* Scoped Human x AI launcher. Shared cinema CSS remains untouched. */
+#hp-hope-listening{width:min(1180px,calc(100% - 44px));margin:102px auto 0;background:#102238;border-color:#416377;color:#edf4ff;position:relative}
+#hp-hope-listening .hp-ha-launch-title small{color:#6ee7e0}
+#hp-hope-dialog .hp-ha-cinema-text{letter-spacing:normal;text-transform:none;white-space:normal}
+#hp-hope-dialog .hp-ha-panel,#hp-hope-dialog .hp-ha-reader{display:block;position:static}
+@media(max-width:600px){#hp-hope-listening{width:calc(100% - 24px);margin-top:90px;padding:12px}}
+@media print{#hp-hope-listening,#hp-hope-dialog{display:none!important}}
+#hp-hope-listening + .hero{padding-top:32px}

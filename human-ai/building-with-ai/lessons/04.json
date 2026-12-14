@@ -1,0 +1,192 @@
+{
+  "schemaVersion": "1.0.0",
+  "number": 4,
+  "title": "Speak to your AI",
+  "summary": "Rehearse a technical conversation.",
+  "fieldNote": "Write a follow-up question that could change the proposed architecture.",
+  "reading": [
+    "Speak to your AI",
+    "Treat the conversation as a design review. Give your digital colleague permission to challenge you, then give it a precise stopping point.",
+    "You · product leadGood morning, my digital colleague. How are your neural networks today?",
+    "AI · simulated replyOperational and ready. I have reserved a table at the digital café. Would you like the usual cappuccino with an extra shot of context?",
+    "You · product leadMake it two. Our shop manager needs a weekly sales report. She spends Monday morning checking disputed totals.",
+    "Choose your next message",
+    "Now conduct a professional handoff",
+    "You · product leadUse fictional records only. Give me a plan first. No code yet. Distinguish what I told you from what you inferred.",
+    "AI · simulated replyConfirmed: a weekly report and disputed totals. Unconfirmed: one currency, a consistent file layout and a definition of “weekly”. What should happen when a refund relates to last week’s sale?",
+    "You · product leadFor this pilot, record the refund in the week it was posted. Use Monday through Sunday in the shop’s local calendar. Write one example that could expose an error at the boundary.",
+    "AI · simulated replyA €90 sale on Sunday and a €20 refund on Monday. The first week gets +€90. The next gets −€20. Shall I add that to the acceptance tests before implementation?",
+    "Notice the change. A friendly greeting made the session inviting. A concrete example made the result testable. The model’s questions exposed a business decision that a coding prompt would have buried.",
+    "Recover a conversation that has drifted",
+    "Ask for a handoff containing the current objective, agreed rules, unresolved decisions, files changed, tests actually run and next smallest step. Compare it with the original brief, correct mistakes, then use the verified summary in a fresh session.",
+    "Ask for a useful explanation",
+    "Try “List assumptions, alternatives, constraints, supporting evidence and one way I can test this recommendation.” These are inspectable deliverables. Judge them against observed behaviour."
+  ],
+  "visualModels": [
+    {
+      "type": "relationship",
+      "title": "Collaboration loop",
+      "nodes": [
+        {
+          "id": "0",
+          "label": "Give context",
+          "explanation": "Give context — Write a follow-up question that could change the proposed architecture."
+        },
+        {
+          "id": "1",
+          "label": "Ask questions",
+          "explanation": "Ask questions — Write a follow-up question that could change the proposed architecture."
+        },
+        {
+          "id": "2",
+          "label": "Compare designs",
+          "explanation": "Compare designs — Write a follow-up question that could change the proposed architecture."
+        },
+        {
+          "id": "3",
+          "label": "Refine instruction",
+          "explanation": "Refine instruction — Write a follow-up question that could change the proposed architecture."
+        }
+      ],
+      "edges": [
+        {
+          "source": "0",
+          "target": "1"
+        },
+        {
+          "source": "1",
+          "target": "2"
+        },
+        {
+          "source": "2",
+          "target": "3"
+        },
+        {
+          "source": "3",
+          "target": "0"
+        }
+      ],
+      "caption": "Rehearse a technical conversation.",
+      "learningPurpose": "Write a follow-up question that could change the proposed architecture."
+    },
+    {
+      "type": "decision_tree",
+      "title": "Decision tree",
+      "nodes": [
+        {
+          "id": "0",
+          "label": "Is the brief sufficiently precise?",
+          "explanation": "Is the brief sufficiently precise? — Write a follow-up question that could change the proposed architecture."
+        },
+        {
+          "id": "1",
+          "label": "Ask discovery questions",
+          "explanation": "Ask discovery questions — Write a follow-up question that could change the proposed architecture."
+        },
+        {
+          "id": "2",
+          "label": "Request a bounded plan",
+          "explanation": "Request a bounded plan — Write a follow-up question that could change the proposed architecture."
+        }
+      ],
+      "edges": [
+        {
+          "source": "0",
+          "target": "1",
+          "label": "No"
+        },
+        {
+          "source": "0",
+          "target": "2",
+          "label": "Yes"
+        }
+      ],
+      "caption": "Rehearse a technical conversation.",
+      "learningPurpose": "Write a follow-up question that could change the proposed architecture."
+    },
+    {
+      "type": "concept_matrix",
+      "title": "Concept matrix",
+      "axes": [
+        "Conversation quality",
+        "Work stage"
+      ],
+      "nodes": [
+        {
+          "id": "0",
+          "label": "Vague goal",
+          "explanation": "Vague goal — Write a follow-up question that could change the proposed architecture."
+        },
+        {
+          "id": "1",
+          "label": "Concrete goal",
+          "explanation": "Concrete goal — Write a follow-up question that could change the proposed architecture."
+        },
+        {
+          "id": "2",
+          "label": "Unbounded action",
+          "explanation": "Unbounded action — Write a follow-up question that could change the proposed architecture."
+        },
+        {
+          "id": "3",
+          "label": "Explicit stopping point",
+          "explanation": "Explicit stopping point — Write a follow-up question that could change the proposed architecture."
+        }
+      ],
+      "edges": [],
+      "caption": "Rehearse a technical conversation.",
+      "learningPurpose": "Write a follow-up question that could change the proposed architecture."
+    },
+    {
+      "type": "pipeline",
+      "title": "System build pipeline",
+      "nodes": [
+        {
+          "id": "0",
+          "label": "User need",
+          "explanation": "User need — Write a follow-up question that could change the proposed architecture."
+        },
+        {
+          "id": "1",
+          "label": "Context",
+          "explanation": "Context — Write a follow-up question that could change the proposed architecture."
+        },
+        {
+          "id": "2",
+          "label": "Constraints",
+          "explanation": "Constraints — Write a follow-up question that could change the proposed architecture."
+        },
+        {
+          "id": "3",
+          "label": "Options",
+          "explanation": "Options — Write a follow-up question that could change the proposed architecture."
+        },
+        {
+          "id": "4",
+          "label": "Handoff",
+          "explanation": "Handoff — Write a follow-up question that could change the proposed architecture."
+        }
+      ],
+      "edges": [
+        {
+          "source": "0",
+          "target": "1"
+        },
+        {
+          "source": "1",
+          "target": "2"
+        },
+        {
+          "source": "2",
+          "target": "3"
+        },
+        {
+          "source": "3",
+          "target": "4"
+        }
+      ],
+      "caption": "Rehearse a technical conversation.",
+      "learningPurpose": "Write a follow-up question that could change the proposed architecture."
+    }
+  ]
+}

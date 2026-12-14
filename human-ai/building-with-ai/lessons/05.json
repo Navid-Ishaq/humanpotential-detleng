@@ -1,0 +1,190 @@
+{
+  "schemaVersion": "1.0.0",
+  "number": 5,
+  "title": "The specification lab",
+  "summary": "Turn a vague prompt into a build brief.",
+  "fieldNote": "What assumption in your specification still needs a test?",
+  "reading": [
+    "The specification lab",
+    "“Build me an amazing AI dashboard” is an ambition. A specification gives another person a way to tell whether the result deserves to ship.",
+    "Functional requirements describe behaviour, such as excluding pending payments. Quality requirements define how well the product must operate. For example, require a 1,000-row sample to load within two seconds on a named test device in at least 19 of 20 trials. That is a proposed target. Record the measured result separately.",
+    "Write a build brief",
+    "Load the worked example or write your own. The preview updates as you type. A blank becomes an explicit question.",
+    "01 · User and decision",
+    "02 · Input and rules",
+    "03 · Data boundary",
+    "04 · AI role and fallback",
+    "05 · Failure behaviour",
+    "06 · Acceptance example",
+    "07 · Outside this release",
+    "What makes a brief ready for implementation?",
+    "Try to write a passing and a failing example for each promise. Ask a second person to predict the result from the brief alone. If the two of you disagree, resolve the requirement before debating a programming language."
+  ],
+  "visualModels": [
+    {
+      "type": "relationship",
+      "title": "Collaboration loop",
+      "nodes": [
+        {
+          "id": "0",
+          "label": "Write requirement",
+          "explanation": "Write requirement — What assumption in your specification still needs a test?"
+        },
+        {
+          "id": "1",
+          "label": "Define measurable test",
+          "explanation": "Define measurable test — What assumption in your specification still needs a test?"
+        },
+        {
+          "id": "2",
+          "label": "Review assumptions",
+          "explanation": "Review assumptions — What assumption in your specification still needs a test?"
+        },
+        {
+          "id": "3",
+          "label": "Revise brief",
+          "explanation": "Revise brief — What assumption in your specification still needs a test?"
+        }
+      ],
+      "edges": [
+        {
+          "source": "0",
+          "target": "1"
+        },
+        {
+          "source": "1",
+          "target": "2"
+        },
+        {
+          "source": "2",
+          "target": "3"
+        },
+        {
+          "source": "3",
+          "target": "0"
+        }
+      ],
+      "caption": "Turn a vague prompt into a build brief.",
+      "learningPurpose": "What assumption in your specification still needs a test?"
+    },
+    {
+      "type": "decision_tree",
+      "title": "Decision tree",
+      "nodes": [
+        {
+          "id": "0",
+          "label": "Can the requirement be tested?",
+          "explanation": "Can the requirement be tested? — What assumption in your specification still needs a test?"
+        },
+        {
+          "id": "1",
+          "label": "Clarify target and device",
+          "explanation": "Clarify target and device — What assumption in your specification still needs a test?"
+        },
+        {
+          "id": "2",
+          "label": "Record acceptance evidence",
+          "explanation": "Record acceptance evidence — What assumption in your specification still needs a test?"
+        }
+      ],
+      "edges": [
+        {
+          "source": "0",
+          "target": "1",
+          "label": "No"
+        },
+        {
+          "source": "0",
+          "target": "2",
+          "label": "Yes"
+        }
+      ],
+      "caption": "Turn a vague prompt into a build brief.",
+      "learningPurpose": "What assumption in your specification still needs a test?"
+    },
+    {
+      "type": "concept_matrix",
+      "title": "Concept matrix",
+      "axes": [
+        "Requirement type",
+        "Verification"
+      ],
+      "nodes": [
+        {
+          "id": "0",
+          "label": "Functional behaviour",
+          "explanation": "Functional behaviour — What assumption in your specification still needs a test?"
+        },
+        {
+          "id": "1",
+          "label": "Quality target",
+          "explanation": "Quality target — What assumption in your specification still needs a test?"
+        },
+        {
+          "id": "2",
+          "label": "Data boundary",
+          "explanation": "Data boundary — What assumption in your specification still needs a test?"
+        },
+        {
+          "id": "3",
+          "label": "Failure behaviour",
+          "explanation": "Failure behaviour — What assumption in your specification still needs a test?"
+        }
+      ],
+      "edges": [],
+      "caption": "Turn a vague prompt into a build brief.",
+      "learningPurpose": "What assumption in your specification still needs a test?"
+    },
+    {
+      "type": "pipeline",
+      "title": "System build pipeline",
+      "nodes": [
+        {
+          "id": "0",
+          "label": "User and decision",
+          "explanation": "User and decision — What assumption in your specification still needs a test?"
+        },
+        {
+          "id": "1",
+          "label": "Inputs and rules",
+          "explanation": "Inputs and rules — What assumption in your specification still needs a test?"
+        },
+        {
+          "id": "2",
+          "label": "AI role",
+          "explanation": "AI role — What assumption in your specification still needs a test?"
+        },
+        {
+          "id": "3",
+          "label": "Acceptance example",
+          "explanation": "Acceptance example — What assumption in your specification still needs a test?"
+        },
+        {
+          "id": "4",
+          "label": "Release scope",
+          "explanation": "Release scope — What assumption in your specification still needs a test?"
+        }
+      ],
+      "edges": [
+        {
+          "source": "0",
+          "target": "1"
+        },
+        {
+          "source": "1",
+          "target": "2"
+        },
+        {
+          "source": "2",
+          "target": "3"
+        },
+        {
+          "source": "3",
+          "target": "4"
+        }
+      ],
+      "caption": "Turn a vague prompt into a build brief.",
+      "learningPurpose": "What assumption in your specification still needs a test?"
+    }
+  ]
+}

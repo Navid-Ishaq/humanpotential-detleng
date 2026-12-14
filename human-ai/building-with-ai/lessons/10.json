@@ -1,0 +1,208 @@
+{
+  "schemaVersion": "1.0.0",
+  "number": 10,
+  "title": "Ownership & economics",
+  "summary": "Estimate costs and make a launch decision.",
+  "fieldNote": "Give your decision, cost ceiling, review date and reason to halt.",
+  "reading": [
+    "Ownership & economics",
+    "If the model costs one cent per task but a person spends five minutes checking it, which part deserves your attention first?",
+    "A token is a chunk of text processed by a model. Many providers charge differently for input and output. A workflow may call a model several times for one user task. Count retries and checks when estimating those calls. The prices below are invented practice values.",
+    "Estimate the cost of a usable result",
+    "Monthly tasks",
+    "Model calls per task",
+    "Input tokens per call",
+    "Output tokens per call",
+    "Input price / million tokens (€)",
+    "Output price / million tokens (€)",
+    "Monthly infrastructure (€)",
+    "Human review minutes per task",
+    "Review cost per hour (€)",
+    "Accepted tasks (%)",
+    "Model €10.80 · Review €300.00 · Infrastructure €25.00",
+    "Reproduce the calculation",
+    "Model spend = tasks × calls × (input tokens × input price + output tokens × output price) ÷ 1,000,000. Review cost = tasks × review minutes × hourly rate ÷ 60. Add monthly infrastructure and divide by the number of accepted tasks. This estimate excludes development, taxes, support and unlisted services. Zero accepted tasks means there is no defined cost per accepted result.",
+    "Measure a product after launch",
+    "SignalDefinitionAction to consider",
+    "ActivationNew users who complete a verified report ÷ new users who startObserve the first failed step.",
+    "RetentionFirst-week completers returning for next week’s report ÷ first-week completersInterview people who did not return.",
+    "ReliabilityReports with a verified correct result ÷ reports independently checkedInvestigate selection bias and critical failures.",
+    "EconomicsTotal operating cost ÷ accepted resultsCompare with the cost and quality of the existing workflow.",
+    "Your final review",
+    "Imagine the pilot reduces average preparation time from 15 minutes to 6. One of 30 exported reports contains a double-counted refund. The manager wants to expand tomorrow.",
+    "What would you approve?",
+    "“Good news. I finished the dashboard. Shall we order a digital pizza?”",
+    "“Absolutely. First, show me the refund test.”",
+    "“One pizza, eight slices, two returned. Six served.”",
+    "“And if the same return is entered twice?”",
+    "“I’ll flag the duplicate. You choose the toppings.”",
+    "You have a product brief to write, a design to defend and a decision to make. Export the notebook and use it to start your next development session. The first question for your colleague is simple. What evidence would change our minds?"
+  ],
+  "visualModels": [
+    {
+      "type": "relationship",
+      "title": "Collaboration loop",
+      "nodes": [
+        {
+          "id": "0",
+          "label": "Estimate workload",
+          "explanation": "Estimate workload — Give your decision, cost ceiling, review date and reason to halt."
+        },
+        {
+          "id": "1",
+          "label": "Include model and review costs",
+          "explanation": "Include model and review costs — Give your decision, cost ceiling, review date and reason to halt."
+        },
+        {
+          "id": "2",
+          "label": "Check accepted tasks",
+          "explanation": "Check accepted tasks — Give your decision, cost ceiling, review date and reason to halt."
+        },
+        {
+          "id": "3",
+          "label": "Decide and revisit",
+          "explanation": "Decide and revisit — Give your decision, cost ceiling, review date and reason to halt."
+        }
+      ],
+      "edges": [
+        {
+          "source": "0",
+          "target": "1"
+        },
+        {
+          "source": "1",
+          "target": "2"
+        },
+        {
+          "source": "2",
+          "target": "3"
+        },
+        {
+          "source": "3",
+          "target": "0"
+        }
+      ],
+      "caption": "Estimate costs and make a launch decision.",
+      "learningPurpose": "Give your decision, cost ceiling, review date and reason to halt."
+    },
+    {
+      "type": "decision_tree",
+      "title": "Decision tree",
+      "nodes": [
+        {
+          "id": "0",
+          "label": "Is the cost per accepted task viable?",
+          "explanation": "Is the cost per accepted task viable? — Give your decision, cost ceiling, review date and reason to halt."
+        },
+        {
+          "id": "1",
+          "label": "Revise design or defer",
+          "explanation": "Revise design or defer — Give your decision, cost ceiling, review date and reason to halt."
+        },
+        {
+          "id": "2",
+          "label": "Approve a bounded launch",
+          "explanation": "Approve a bounded launch — Give your decision, cost ceiling, review date and reason to halt."
+        }
+      ],
+      "edges": [
+        {
+          "source": "0",
+          "target": "1",
+          "label": "No"
+        },
+        {
+          "source": "0",
+          "target": "2",
+          "label": "Yes"
+        }
+      ],
+      "caption": "Estimate costs and make a launch decision.",
+      "learningPurpose": "Give your decision, cost ceiling, review date and reason to halt."
+    },
+    {
+      "type": "concept_matrix",
+      "title": "Concept matrix",
+      "axes": [
+        "Cost drivers",
+        "Decision"
+      ],
+      "nodes": [
+        {
+          "id": "0",
+          "label": "Model tokens",
+          "explanation": "Model tokens — Give your decision, cost ceiling, review date and reason to halt."
+        },
+        {
+          "id": "1",
+          "label": "Human review",
+          "explanation": "Human review — Give your decision, cost ceiling, review date and reason to halt."
+        },
+        {
+          "id": "2",
+          "label": "Infrastructure",
+          "explanation": "Infrastructure — Give your decision, cost ceiling, review date and reason to halt."
+        },
+        {
+          "id": "3",
+          "label": "Acceptance rate",
+          "explanation": "Acceptance rate — Give your decision, cost ceiling, review date and reason to halt."
+        }
+      ],
+      "edges": [],
+      "caption": "Estimate costs and make a launch decision.",
+      "learningPurpose": "Give your decision, cost ceiling, review date and reason to halt."
+    },
+    {
+      "type": "pipeline",
+      "title": "System build pipeline",
+      "nodes": [
+        {
+          "id": "0",
+          "label": "Monthly tasks",
+          "explanation": "Monthly tasks — Give your decision, cost ceiling, review date and reason to halt."
+        },
+        {
+          "id": "1",
+          "label": "Calls and token rates",
+          "explanation": "Calls and token rates — Give your decision, cost ceiling, review date and reason to halt."
+        },
+        {
+          "id": "2",
+          "label": "Human review",
+          "explanation": "Human review — Give your decision, cost ceiling, review date and reason to halt."
+        },
+        {
+          "id": "3",
+          "label": "Total cost",
+          "explanation": "Total cost — Give your decision, cost ceiling, review date and reason to halt."
+        },
+        {
+          "id": "4",
+          "label": "Cost per accepted task",
+          "explanation": "Cost per accepted task — Give your decision, cost ceiling, review date and reason to halt."
+        }
+      ],
+      "edges": [
+        {
+          "source": "0",
+          "target": "1"
+        },
+        {
+          "source": "1",
+          "target": "2"
+        },
+        {
+          "source": "2",
+          "target": "3"
+        },
+        {
+          "source": "3",
+          "target": "4"
+        }
+      ],
+      "caption": "Estimate costs and make a launch decision.",
+      "learningPurpose": "Give your decision, cost ceiling, review date and reason to halt."
+    }
+  ]
+}

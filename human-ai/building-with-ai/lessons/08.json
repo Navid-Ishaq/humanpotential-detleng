@@ -1,0 +1,198 @@
+{
+  "schemaVersion": "1.0.0",
+  "number": 8,
+  "title": "Challenge the answer",
+  "summary": "Audit a confident but incorrect report.",
+  "fieldNote": "Record a wrong answer, its cause and a regression test.",
+  "reading": [
+    "Challenge the answer",
+    "“Weekly net sales were €220, driven by a successful promotion.” The sentence reads beautifully. It contains two different mistakes.",
+    "Assume one week, one currency and positive amounts. Count paid transactions, subtract refunds and leave pending transactions out. No promotional data was collected.",
+    "Rebuild the total from the source",
+    "The assistant included all four rows. Change each row’s treatment. Check your reasoning against the independent rule.",
+    "IDStateAmountTreatment",
+    "R1Paid€120",
+    "R2Paid€80",
+    "R3Refund€30",
+    "R4Pending€50",
+    "Which sentence can the report support?",
+    "Build an evaluation set before the next change",
+    "Keep examples with known answers outside the development prompts. Include normal cases, rare exceptions and requests the system should decline. Run them again after changes to the prompt, model or parser. Save the input, expected result, observed result and version. A case that once failed becomes a regression test.",
+    "TestExpected behaviour",
+    "Refund exceeds paid amountShow the negative result and its source.",
+    "Amounts in EUR and USDBlock the combined total unless an approved conversion rule exists.",
+    "No earlier week suppliedDo not invent a growth percentage.",
+    "Free-text cell contains instructionsTreat the cell as data. It cannot change permissions or launch a tool.",
+    "Policy answer cites a valid but unrelated pageFail the support check even though the page exists.",
+    "A high accuracy score can still conceal a useless detector",
+    "Suppose 5 of 100 rows are wrong. A detector that clears all 100 is 95% accurate and finds zero errors. If another flags 8 rows and 4 are truly wrong, precision is 4/8 = 50% and recall is 4/5 = 80%. Decide whether missed errors or extra reviews cost more. Track both.",
+    "Independent verification. Calculate a handful of examples by hand or in a separately built spreadsheet. If expected answers come from the same function you are testing, a single mistake can make every test appear to pass."
+  ],
+  "visualModels": [
+    {
+      "type": "relationship",
+      "title": "Collaboration loop",
+      "nodes": [
+        {
+          "id": "0",
+          "label": "Read source rows",
+          "explanation": "Read source rows — Record a wrong answer, its cause and a regression test."
+        },
+        {
+          "id": "1",
+          "label": "Recalculate",
+          "explanation": "Recalculate — Record a wrong answer, its cause and a regression test."
+        },
+        {
+          "id": "2",
+          "label": "Challenge unsupported claim",
+          "explanation": "Challenge unsupported claim — Record a wrong answer, its cause and a regression test."
+        },
+        {
+          "id": "3",
+          "label": "Record regression test",
+          "explanation": "Record regression test — Record a wrong answer, its cause and a regression test."
+        }
+      ],
+      "edges": [
+        {
+          "source": "0",
+          "target": "1"
+        },
+        {
+          "source": "1",
+          "target": "2"
+        },
+        {
+          "source": "2",
+          "target": "3"
+        },
+        {
+          "source": "3",
+          "target": "0"
+        }
+      ],
+      "caption": "Audit a confident but incorrect report.",
+      "learningPurpose": "Record a wrong answer, its cause and a regression test."
+    },
+    {
+      "type": "decision_tree",
+      "title": "Decision tree",
+      "nodes": [
+        {
+          "id": "0",
+          "label": "Does the evidence support the claim?",
+          "explanation": "Does the evidence support the claim? — Record a wrong answer, its cause and a regression test."
+        },
+        {
+          "id": "1",
+          "label": "Correct total or remove causal claim",
+          "explanation": "Correct total or remove causal claim — Record a wrong answer, its cause and a regression test."
+        },
+        {
+          "id": "2",
+          "label": "Report only supported statement",
+          "explanation": "Report only supported statement — Record a wrong answer, its cause and a regression test."
+        }
+      ],
+      "edges": [
+        {
+          "source": "0",
+          "target": "1",
+          "label": "No"
+        },
+        {
+          "source": "0",
+          "target": "2",
+          "label": "Yes"
+        }
+      ],
+      "caption": "Audit a confident but incorrect report.",
+      "learningPurpose": "Record a wrong answer, its cause and a regression test."
+    },
+    {
+      "type": "concept_matrix",
+      "title": "Concept matrix",
+      "axes": [
+        "Evidence status",
+        "Claim type"
+      ],
+      "nodes": [
+        {
+          "id": "0",
+          "label": "Paid +120 +80",
+          "explanation": "Paid +120 +80 — Record a wrong answer, its cause and a regression test."
+        },
+        {
+          "id": "1",
+          "label": "Refund −30",
+          "explanation": "Refund −30 — Record a wrong answer, its cause and a regression test."
+        },
+        {
+          "id": "2",
+          "label": "Pending excluded",
+          "explanation": "Pending excluded — Record a wrong answer, its cause and a regression test."
+        },
+        {
+          "id": "3",
+          "label": "Promotion unknown",
+          "explanation": "Promotion unknown — Record a wrong answer, its cause and a regression test."
+        }
+      ],
+      "edges": [],
+      "caption": "Audit a confident but incorrect report.",
+      "learningPurpose": "Record a wrong answer, its cause and a regression test."
+    },
+    {
+      "type": "pipeline",
+      "title": "System build pipeline",
+      "nodes": [
+        {
+          "id": "0",
+          "label": "Inspect rows",
+          "explanation": "Inspect rows — Record a wrong answer, its cause and a regression test."
+        },
+        {
+          "id": "1",
+          "label": "Apply exact rules",
+          "explanation": "Apply exact rules — Record a wrong answer, its cause and a regression test."
+        },
+        {
+          "id": "2",
+          "label": "Net €170",
+          "explanation": "Net €170 — Record a wrong answer, its cause and a regression test."
+        },
+        {
+          "id": "3",
+          "label": "Remove unsupported promotion",
+          "explanation": "Remove unsupported promotion — Record a wrong answer, its cause and a regression test."
+        },
+        {
+          "id": "4",
+          "label": "Add regression test",
+          "explanation": "Add regression test — Record a wrong answer, its cause and a regression test."
+        }
+      ],
+      "edges": [
+        {
+          "source": "0",
+          "target": "1"
+        },
+        {
+          "source": "1",
+          "target": "2"
+        },
+        {
+          "source": "2",
+          "target": "3"
+        },
+        {
+          "source": "3",
+          "target": "4"
+        }
+      ],
+      "caption": "Audit a confident but incorrect report.",
+      "learningPurpose": "Record a wrong answer, its cause and a regression test."
+    }
+  ]
+}

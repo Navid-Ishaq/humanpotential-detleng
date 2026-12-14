@@ -1,0 +1,192 @@
+{
+  "schemaVersion": "1.0.0",
+  "number": 3,
+  "title": "The AI-assisted developer",
+  "summary": "Separate delegation from accountability.",
+  "fieldNote": "Name the human owner and the evidence they need before accepting the build.",
+  "reading": [
+    "The AI-assisted developer",
+    "The new developer may start with a conversation. The job still ends with a working product that someone can trust.",
+    "You can direct implementation without writing every line yourself. The demanding part is learning to recognise a decision disguised as a technical detail. “I filled missing values with zero” sounds like a routine coding choice. In a sales report, it changes an unknown amount into a claim that nothing was sold.",
+    "Build your own review habit",
+    "WorkAsk AI forRetain as the human owner",
+    "DiscoveryAlternative explanations for the complaintDirect conversations and the problem definition",
+    "DesignTwo architectures with cost and privacy trade-offsPermission boundaries and final selection",
+    "ImplementationOne small change and an explanation of the files touchedScope, review and permission to deploy",
+    "TestingFixtures, expected outcomes and reproducible commandsIndependently checked expected values and actual run evidence",
+    "MaintenanceFailure summaries and candidate fixesIncident decisions, user communication and follow-up",
+    "Read the contract even if you skip the syntax",
+    "A contract describes what goes in, what comes out and what must never change. Read this example aloud as a promise to your customer.",
+    "An invariant is a condition that must always hold. Here it catches a parser that silently drops a row. It cannot catch a wrong refund sign. You need a separate test for that.",
+    "Your AI says “All tests pass.” It shows a screenshot of a green button. What do you request?",
+    "When should I bring in a specialist?",
+    "If you cannot explain the consequences of a change to permissions, sensitive data, payments or production infrastructure, pause that change. Get a qualified reviewer to inspect the design and the actual implementation. A convincing conversation cannot grant expertise or access."
+  ],
+  "visualModels": [
+    {
+      "type": "relationship",
+      "title": "Collaboration loop",
+      "nodes": [
+        {
+          "id": "0",
+          "label": "Describe problem",
+          "explanation": "Describe problem — Name the human owner and the evidence they need before accepting the build."
+        },
+        {
+          "id": "1",
+          "label": "Delegate a bounded change",
+          "explanation": "Delegate a bounded change — Name the human owner and the evidence they need before accepting the build."
+        },
+        {
+          "id": "2",
+          "label": "Review decisions",
+          "explanation": "Review decisions — Name the human owner and the evidence they need before accepting the build."
+        },
+        {
+          "id": "3",
+          "label": "Accept with evidence",
+          "explanation": "Accept with evidence — Name the human owner and the evidence they need before accepting the build."
+        }
+      ],
+      "edges": [
+        {
+          "source": "0",
+          "target": "1"
+        },
+        {
+          "source": "1",
+          "target": "2"
+        },
+        {
+          "source": "2",
+          "target": "3"
+        },
+        {
+          "source": "3",
+          "target": "0"
+        }
+      ],
+      "caption": "Separate delegation from accountability.",
+      "learningPurpose": "Name the human owner and the evidence they need before accepting the build."
+    },
+    {
+      "type": "decision_tree",
+      "title": "Decision tree",
+      "nodes": [
+        {
+          "id": "0",
+          "label": "Did AI make an unapproved business decision?",
+          "explanation": "Did AI make an unapproved business decision? — Name the human owner and the evidence they need before accepting the build."
+        },
+        {
+          "id": "1",
+          "label": "Stop and review scope",
+          "explanation": "Stop and review scope — Name the human owner and the evidence they need before accepting the build."
+        },
+        {
+          "id": "2",
+          "label": "Test and accept if supported",
+          "explanation": "Test and accept if supported — Name the human owner and the evidence they need before accepting the build."
+        }
+      ],
+      "edges": [
+        {
+          "source": "0",
+          "target": "1",
+          "label": "No"
+        },
+        {
+          "source": "0",
+          "target": "2",
+          "label": "Yes"
+        }
+      ],
+      "caption": "Separate delegation from accountability.",
+      "learningPurpose": "Name the human owner and the evidence they need before accepting the build."
+    },
+    {
+      "type": "concept_matrix",
+      "title": "Concept matrix",
+      "axes": [
+        "Work stage",
+        "Ownership"
+      ],
+      "nodes": [
+        {
+          "id": "0",
+          "label": "Discovery",
+          "explanation": "Discovery — Name the human owner and the evidence they need before accepting the build."
+        },
+        {
+          "id": "1",
+          "label": "Design",
+          "explanation": "Design — Name the human owner and the evidence they need before accepting the build."
+        },
+        {
+          "id": "2",
+          "label": "Implementation",
+          "explanation": "Implementation — Name the human owner and the evidence they need before accepting the build."
+        },
+        {
+          "id": "3",
+          "label": "Acceptance",
+          "explanation": "Acceptance — Name the human owner and the evidence they need before accepting the build."
+        }
+      ],
+      "edges": [],
+      "caption": "Separate delegation from accountability.",
+      "learningPurpose": "Name the human owner and the evidence they need before accepting the build."
+    },
+    {
+      "type": "pipeline",
+      "title": "System build pipeline",
+      "nodes": [
+        {
+          "id": "0",
+          "label": "Define scope",
+          "explanation": "Define scope — Name the human owner and the evidence they need before accepting the build."
+        },
+        {
+          "id": "1",
+          "label": "Ask for change",
+          "explanation": "Ask for change — Name the human owner and the evidence they need before accepting the build."
+        },
+        {
+          "id": "2",
+          "label": "Inspect diff",
+          "explanation": "Inspect diff — Name the human owner and the evidence they need before accepting the build."
+        },
+        {
+          "id": "3",
+          "label": "Run tests",
+          "explanation": "Run tests — Name the human owner and the evidence they need before accepting the build."
+        },
+        {
+          "id": "4",
+          "label": "Approve",
+          "explanation": "Approve — Name the human owner and the evidence they need before accepting the build."
+        }
+      ],
+      "edges": [
+        {
+          "source": "0",
+          "target": "1"
+        },
+        {
+          "source": "1",
+          "target": "2"
+        },
+        {
+          "source": "2",
+          "target": "3"
+        },
+        {
+          "source": "3",
+          "target": "4"
+        }
+      ],
+      "caption": "Separate delegation from accountability.",
+      "learningPurpose": "Name the human owner and the evidence they need before accepting the build."
+    }
+  ]
+}

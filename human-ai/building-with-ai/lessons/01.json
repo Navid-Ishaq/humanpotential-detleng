@@ -1,0 +1,184 @@
+{
+  "schemaVersion": "1.0.0",
+  "number": 1,
+  "title": "What makes a product AI?",
+  "summary": "Decide where a model earns its place.",
+  "fieldNote": "Describe the user’s decision. Which part needs inference? Which part needs exact rules?",
+  "reading": [
+    "What makes a product AI?",
+    "If AI writes every line of a calculator, is the calculator an AI product?",
+    "Imagine asking a model to build a calculator that adds two invoice amounts. You close the chat. The calculator keeps working because ordinary arithmetic does the job. AI helped build it. Now give it a photograph of a crumpled receipt and ask it to find the total. If a learned model interprets the pixels, AI is also doing work inside the product.",
+    "The removal test. Remove the trained model from the running system. Which promise to the user becomes harder or impossible to keep? Name that promise precisely.",
+    "Three questions that cut through the labels",
+    "QuestionPossible answersWhy you care",
+    "Who built it?A person, an AI coding assistant, or bothDetermines the review process.",
+    "What runs?Rules, a predictive model, a generative model, or a mixtureDetermines the tests.",
+    "Who can act?A user, a fixed workflow, or a model choosing a permitted next stepDetermines permissions and oversight.",
+    "A predictive model might estimate the likelihood of a late invoice. A generative model might draft a polite reminder. A fixed workflow can show that draft for approval. An agent can choose among tools, such as looking up a receipt or asking for clarification. These capabilities can coexist. Each new permission creates a new way to be wrong.",
+    "What actually happens inside a language model?",
+    "A tokenizer divides text into units. A transformer uses attention to combine information across those units and predicts a distribution over the next token. Repeating that step produces a response. Training shapes the weights. Inference uses them. Fluent continuation alone cannot establish that an invoice exists. Give the model verified records and check what it says about them.",
+    "Does every product need an agent?",
+    "A fixed sequence works well when the steps are known. Allowing a model to select steps can help with changing requests, but adds latency, cost and new failure modes. Set a tool list, a step budget and a stop condition before granting autonomy.",
+    "Draw the boundary around intelligence",
+    "For our sales assistant, a model can translate “How did we do?” into a question about a period and a metric. The application asks which metric the user means. Code filters records, subtracts refunds and calculates the result. The model may explain the result using only those supplied facts. A user can always inspect the underlying rows.",
+    "The model service goes offline. Which experience should survive?"
+  ],
+  "visualModels": [
+    {
+      "type": "relationship",
+      "title": "Collaboration loop",
+      "nodes": [
+        {
+          "id": "0",
+          "label": "Define user promise",
+          "explanation": "Define user promise — Describe the user’s decision. Which part needs inference? Which part needs exact rules?"
+        },
+        {
+          "id": "1",
+          "label": "Try exact rules",
+          "explanation": "Try exact rules — Describe the user’s decision. Which part needs inference? Which part needs exact rules?"
+        },
+        {
+          "id": "2",
+          "label": "Test model contribution",
+          "explanation": "Test model contribution — Describe the user’s decision. Which part needs inference? Which part needs exact rules?"
+        },
+        {
+          "id": "3",
+          "label": "Review removal test",
+          "explanation": "Review removal test — Describe the user’s decision. Which part needs inference? Which part needs exact rules?"
+        }
+      ],
+      "edges": [
+        {
+          "source": "0",
+          "target": "1"
+        },
+        {
+          "source": "1",
+          "target": "2"
+        },
+        {
+          "source": "2",
+          "target": "3"
+        },
+        {
+          "source": "3",
+          "target": "0"
+        }
+      ],
+      "caption": "Decide where a model earns its place.",
+      "learningPurpose": "Describe the user’s decision. Which part needs inference? Which part needs exact rules?"
+    },
+    {
+      "type": "decision_tree",
+      "title": "Decision tree",
+      "nodes": [
+        {
+          "id": "0",
+          "label": "Does inference improve the user promise?",
+          "explanation": "Does inference improve the user promise? — Describe the user’s decision. Which part needs inference? Which part needs exact rules?"
+        },
+        {
+          "id": "1",
+          "label": "Use ordinary software",
+          "explanation": "Use ordinary software — Describe the user’s decision. Which part needs inference? Which part needs exact rules?"
+        },
+        {
+          "id": "2",
+          "label": "Test the model against examples",
+          "explanation": "Test the model against examples — Describe the user’s decision. Which part needs inference? Which part needs exact rules?"
+        }
+      ],
+      "edges": [
+        {
+          "source": "0",
+          "target": "1",
+          "label": "No"
+        },
+        {
+          "source": "0",
+          "target": "2",
+          "label": "Yes"
+        }
+      ],
+      "caption": "Decide where a model earns its place.",
+      "learningPurpose": "Describe the user’s decision. Which part needs inference? Which part needs exact rules?"
+    },
+    {
+      "type": "concept_matrix",
+      "title": "Concept matrix",
+      "axes": [
+        "Build method",
+        "Runtime method"
+      ],
+      "nodes": [
+        {
+          "id": "0",
+          "label": "Human-written",
+          "explanation": "Human-written — Describe the user’s decision. Which part needs inference? Which part needs exact rules?"
+        },
+        {
+          "id": "1",
+          "label": "AI-assisted",
+          "explanation": "AI-assisted — Describe the user’s decision. Which part needs inference? Which part needs exact rules?"
+        },
+        {
+          "id": "2",
+          "label": "Rules at runtime",
+          "explanation": "Rules at runtime — Describe the user’s decision. Which part needs inference? Which part needs exact rules?"
+        },
+        {
+          "id": "3",
+          "label": "Model at runtime",
+          "explanation": "Model at runtime — Describe the user’s decision. Which part needs inference? Which part needs exact rules?"
+        }
+      ],
+      "edges": [],
+      "caption": "Decide where a model earns its place.",
+      "learningPurpose": "Describe the user’s decision. Which part needs inference? Which part needs exact rules?"
+    },
+    {
+      "type": "pipeline",
+      "title": "System build pipeline",
+      "nodes": [
+        {
+          "id": "0",
+          "label": "Calculator",
+          "explanation": "Calculator — Describe the user’s decision. Which part needs inference? Which part needs exact rules?"
+        },
+        {
+          "id": "1",
+          "label": "Receipt image",
+          "explanation": "Receipt image — Describe the user’s decision. Which part needs inference? Which part needs exact rules?"
+        },
+        {
+          "id": "2",
+          "label": "Learned interpretation",
+          "explanation": "Learned interpretation — Describe the user’s decision. Which part needs inference? Which part needs exact rules?"
+        },
+        {
+          "id": "3",
+          "label": "Verify total",
+          "explanation": "Verify total — Describe the user’s decision. Which part needs inference? Which part needs exact rules?"
+        }
+      ],
+      "edges": [
+        {
+          "source": "0",
+          "target": "1"
+        },
+        {
+          "source": "1",
+          "target": "2"
+        },
+        {
+          "source": "2",
+          "target": "3"
+        }
+      ],
+      "caption": "Decide where a model earns its place.",
+      "learningPurpose": "Describe the user’s decision. Which part needs inference? Which part needs exact rules?"
+    }
+  ]
+}

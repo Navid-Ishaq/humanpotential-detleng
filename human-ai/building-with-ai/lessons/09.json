@@ -1,0 +1,197 @@
+{
+  "schemaVersion": "1.0.0",
+  "number": 9,
+  "title": "Product simulator",
+  "summary": "Design one of six different products.",
+  "fieldNote": "What did the simulator reveal about your architecture?",
+  "reading": [
+    "Product simulator",
+    "Change the product and watch the engineering questions change. A helpful tutor, a fast report and a reliable support draft need different evidence.",
+    "Choose a product",
+    "A shop manager needs a weekly total she can defend.",
+    "Available evidence · validated rows and a signed-off metric.",
+    "1. Intelligence",
+    "2. Authority",
+    "3. Evaluation",
+    "Design reviewConsequence",
+    "PurposeA shop manager needs a weekly total she can defend.",
+    "EvidenceValidated rows and a signed-off metric.",
+    "DesignFilter and sum locally. Show source rows. Measure this baseline before adding AI.",
+    "AuthorityNo external actions. Keep publishing a report outside this pilot.",
+    "Failure to catchA pending payment appears in net sales.",
+    "EvaluationAppearance cannot catch this. Add a case with a known result.",
+    "Test caseSupply paid €120, paid €80, refund €30 and pending €50. Require €170.",
+    "MeasureCorrect totals and time to resolve a dispute.",
+    "RecommendationExpand evaluation before a pilot.",
+    "How do I turn this exercise into a real build?",
+    "Download the studio plan. Compare it with the brief in chapter 5. Replace the sample data and decision with your own approved examples. Ask the assistant to show the smallest end-to-end implementation before adding accounts, automation or extra infrastructure.",
+    "One final design review. What becomes better for a person when you add AI? If you cannot measure the improvement, run the baseline first."
+  ],
+  "visualModels": [
+    {
+      "type": "relationship",
+      "title": "Collaboration loop",
+      "nodes": [
+        {
+          "id": "0",
+          "label": "Choose product",
+          "explanation": "Choose product — What did the simulator reveal about your architecture?"
+        },
+        {
+          "id": "1",
+          "label": "Select intelligence",
+          "explanation": "Select intelligence — What did the simulator reveal about your architecture?"
+        },
+        {
+          "id": "2",
+          "label": "Set authority",
+          "explanation": "Set authority — What did the simulator reveal about your architecture?"
+        },
+        {
+          "id": "3",
+          "label": "Evaluate design",
+          "explanation": "Evaluate design — What did the simulator reveal about your architecture?"
+        }
+      ],
+      "edges": [
+        {
+          "source": "0",
+          "target": "1"
+        },
+        {
+          "source": "1",
+          "target": "2"
+        },
+        {
+          "source": "2",
+          "target": "3"
+        },
+        {
+          "source": "3",
+          "target": "0"
+        }
+      ],
+      "caption": "Design one of six different products.",
+      "learningPurpose": "What did the simulator reveal about your architecture?"
+    },
+    {
+      "type": "decision_tree",
+      "title": "Decision tree",
+      "nodes": [
+        {
+          "id": "0",
+          "label": "Can the product meet its goal with bounded authority?",
+          "explanation": "Can the product meet its goal with bounded authority? — What did the simulator reveal about your architecture?"
+        },
+        {
+          "id": "1",
+          "label": "Reduce permissions or redesign",
+          "explanation": "Reduce permissions or redesign — What did the simulator reveal about your architecture?"
+        },
+        {
+          "id": "2",
+          "label": "Test representative and failure cases",
+          "explanation": "Test representative and failure cases — What did the simulator reveal about your architecture?"
+        }
+      ],
+      "edges": [
+        {
+          "source": "0",
+          "target": "1",
+          "label": "No"
+        },
+        {
+          "source": "0",
+          "target": "2",
+          "label": "Yes"
+        }
+      ],
+      "caption": "Design one of six different products.",
+      "learningPurpose": "What did the simulator reveal about your architecture?"
+    },
+    {
+      "type": "concept_matrix",
+      "title": "Concept matrix",
+      "axes": [
+        "Design dimensions",
+        "Evaluation"
+      ],
+      "nodes": [
+        {
+          "id": "0",
+          "label": "Rules or search",
+          "explanation": "Rules or search — What did the simulator reveal about your architecture?"
+        },
+        {
+          "id": "1",
+          "label": "Bounded AI",
+          "explanation": "Bounded AI — What did the simulator reveal about your architecture?"
+        },
+        {
+          "id": "2",
+          "label": "Read-only pilot",
+          "explanation": "Read-only pilot — What did the simulator reveal about your architecture?"
+        },
+        {
+          "id": "3",
+          "label": "Approval before action",
+          "explanation": "Approval before action — What did the simulator reveal about your architecture?"
+        }
+      ],
+      "edges": [],
+      "caption": "Design one of six different products.",
+      "learningPurpose": "What did the simulator reveal about your architecture?"
+    },
+    {
+      "type": "pipeline",
+      "title": "System build pipeline",
+      "nodes": [
+        {
+          "id": "0",
+          "label": "Choose product",
+          "explanation": "Choose product — What did the simulator reveal about your architecture?"
+        },
+        {
+          "id": "1",
+          "label": "Identify evidence",
+          "explanation": "Identify evidence — What did the simulator reveal about your architecture?"
+        },
+        {
+          "id": "2",
+          "label": "Select architecture",
+          "explanation": "Select architecture — What did the simulator reveal about your architecture?"
+        },
+        {
+          "id": "3",
+          "label": "Set safeguards",
+          "explanation": "Set safeguards — What did the simulator reveal about your architecture?"
+        },
+        {
+          "id": "4",
+          "label": "Review design",
+          "explanation": "Review design — What did the simulator reveal about your architecture?"
+        }
+      ],
+      "edges": [
+        {
+          "source": "0",
+          "target": "1"
+        },
+        {
+          "source": "1",
+          "target": "2"
+        },
+        {
+          "source": "2",
+          "target": "3"
+        },
+        {
+          "source": "3",
+          "target": "4"
+        }
+      ],
+      "caption": "Design one of six different products.",
+      "learningPurpose": "What did the simulator reveal about your architecture?"
+    }
+  ]
+}

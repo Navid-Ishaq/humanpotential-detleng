@@ -1,0 +1,220 @@
+{
+  "schemaVersion": "1.0.0",
+  "number": 2,
+  "title": "Anatomy of a product",
+  "summary": "Trace a request across the stack.",
+  "fieldNote": "Trace one request. Mark the data boundary and the failure response.",
+  "reading": [
+    "Anatomy of a product",
+    "“Why did net sales fall?” takes five words to ask. To answer it responsibly, your product must know what changed, what evidence exists and what it cannot infer.",
+    "Follow one request through the system",
+    "Choose any stage. Follow the data contract, then examine the failure that the stage must catch.",
+    "The person selects a file, reporting week and currency. Show a preview and ask them to confirm what “net” means.",
+    "Test this failure · A title says “this week” while the file contains last month. Display the exact dates.",
+    "When should the product look something up?",
+    "For “What did we sell?”, query structured records. For “What does our returns policy allow?”, retrieve the relevant policy paragraph. These questions need different tools. Adding a vector database to a sum gives you a complicated way to miss rows.",
+    "Retrieval-augmented generation (RAG)",
+    "Split authorised documents into passages and keep their source, version and access rules. Retrieve likely passages for a question, pass them to the model, then show the supporting text. Test retrieval separately from generation. If the correct paragraph never reached the model, rewriting the answer prompt tackles the wrong failure.",
+    "Embeddings and vector search",
+    "An embedding maps an item to a list of numbers. Similar meanings may land close together, even with different wording. Search can combine this similarity with exact keyword matches and metadata filters. A close match can still be outdated. Filter by permissions and effective date first.",
+    "Context, memory and fine-tuning",
+    "Context is the working material available for this call. Memory is information the application intentionally carries into future calls, such as an approved currency preference. Fine-tuning changes model weights with training examples. For a changing policy, fetching the current version is usually easier to audit. Define who may retain, inspect and delete saved preferences.",
+    "Orchestration and tools",
+    "An orchestrator decides the order of operations. A read-only tool such as get_net_sales accepts a date range and returns a defined object. The application validates every argument. If a model can choose tools, cap calls and cost, record outcomes, and require explicit approval for consequential writes.",
+    "Your design review question. For every arrow, ask what crosses it, who may see it, how the recipient checks it and what the person sees when it fails."
+  ],
+  "visualModels": [
+    {
+      "type": "relationship",
+      "title": "Collaboration loop",
+      "nodes": [
+        {
+          "id": "0",
+          "label": "Select file",
+          "explanation": "Select file — Trace one request. Mark the data boundary and the failure response."
+        },
+        {
+          "id": "1",
+          "label": "Trace evidence",
+          "explanation": "Trace evidence — Trace one request. Mark the data boundary and the failure response."
+        },
+        {
+          "id": "2",
+          "label": "Check failure paths",
+          "explanation": "Check failure paths — Trace one request. Mark the data boundary and the failure response."
+        },
+        {
+          "id": "3",
+          "label": "Confirm delivery",
+          "explanation": "Confirm delivery — Trace one request. Mark the data boundary and the failure response."
+        }
+      ],
+      "edges": [
+        {
+          "source": "0",
+          "target": "1"
+        },
+        {
+          "source": "1",
+          "target": "2"
+        },
+        {
+          "source": "2",
+          "target": "3"
+        },
+        {
+          "source": "3",
+          "target": "0"
+        }
+      ],
+      "caption": "Trace a request across the stack.",
+      "learningPurpose": "Trace one request. Mark the data boundary and the failure response."
+    },
+    {
+      "type": "decision_tree",
+      "title": "Decision tree",
+      "nodes": [
+        {
+          "id": "0",
+          "label": "Can the answer be traced to source records?",
+          "explanation": "Can the answer be traced to source records? — Trace one request. Mark the data boundary and the failure response."
+        },
+        {
+          "id": "1",
+          "label": "Flag uncertainty or retrieve evidence",
+          "explanation": "Flag uncertainty or retrieve evidence — Trace one request. Mark the data boundary and the failure response."
+        },
+        {
+          "id": "2",
+          "label": "Deliver checked result",
+          "explanation": "Deliver checked result — Trace one request. Mark the data boundary and the failure response."
+        }
+      ],
+      "edges": [
+        {
+          "source": "0",
+          "target": "1",
+          "label": "No"
+        },
+        {
+          "source": "0",
+          "target": "2",
+          "label": "Yes"
+        }
+      ],
+      "caption": "Trace a request across the stack.",
+      "learningPurpose": "Trace one request. Mark the data boundary and the failure response."
+    },
+    {
+      "type": "concept_matrix",
+      "title": "Concept matrix",
+      "axes": [
+        "Product layer",
+        "Responsibility"
+      ],
+      "nodes": [
+        {
+          "id": "0",
+          "label": "Interface",
+          "explanation": "Interface — Trace one request. Mark the data boundary and the failure response."
+        },
+        {
+          "id": "1",
+          "label": "Data / API",
+          "explanation": "Data / API — Trace one request. Mark the data boundary and the failure response."
+        },
+        {
+          "id": "2",
+          "label": "Rules / context",
+          "explanation": "Rules / context — Trace one request. Mark the data boundary and the failure response."
+        },
+        {
+          "id": "3",
+          "label": "Model / checks",
+          "explanation": "Model / checks — Trace one request. Mark the data boundary and the failure response."
+        }
+      ],
+      "edges": [],
+      "caption": "Trace a request across the stack.",
+      "learningPurpose": "Trace one request. Mark the data boundary and the failure response."
+    },
+    {
+      "type": "pipeline",
+      "title": "System build pipeline",
+      "nodes": [
+        {
+          "id": "0",
+          "label": "Interface",
+          "explanation": "Interface — Trace one request. Mark the data boundary and the failure response."
+        },
+        {
+          "id": "1",
+          "label": "API",
+          "explanation": "API — Trace one request. Mark the data boundary and the failure response."
+        },
+        {
+          "id": "2",
+          "label": "Data",
+          "explanation": "Data — Trace one request. Mark the data boundary and the failure response."
+        },
+        {
+          "id": "3",
+          "label": "Rules",
+          "explanation": "Rules — Trace one request. Mark the data boundary and the failure response."
+        },
+        {
+          "id": "4",
+          "label": "Context",
+          "explanation": "Context — Trace one request. Mark the data boundary and the failure response."
+        },
+        {
+          "id": "5",
+          "label": "Model",
+          "explanation": "Model — Trace one request. Mark the data boundary and the failure response."
+        },
+        {
+          "id": "6",
+          "label": "Checks",
+          "explanation": "Checks — Trace one request. Mark the data boundary and the failure response."
+        },
+        {
+          "id": "7",
+          "label": "Delivery",
+          "explanation": "Delivery — Trace one request. Mark the data boundary and the failure response."
+        }
+      ],
+      "edges": [
+        {
+          "source": "0",
+          "target": "1"
+        },
+        {
+          "source": "1",
+          "target": "2"
+        },
+        {
+          "source": "2",
+          "target": "3"
+        },
+        {
+          "source": "3",
+          "target": "4"
+        },
+        {
+          "source": "4",
+          "target": "5"
+        },
+        {
+          "source": "5",
+          "target": "6"
+        },
+        {
+          "source": "6",
+          "target": "7"
+        }
+      ],
+      "caption": "Trace a request across the stack.",
+      "learningPurpose": "Trace one request. Mark the data boundary and the failure response."
+    }
+  ]
+}

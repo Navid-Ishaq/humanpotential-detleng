@@ -1,0 +1,219 @@
+{
+  "schemaVersion": "1.0.0",
+  "number": 7,
+  "title": "Build, test, release",
+  "summary": "Ship one complete, reversible feature.",
+  "fieldNote": "Define your smallest complete release, its acceptance test and its rollback.",
+  "reading": [
+    "Build, test, release",
+    "A polished screen can hide a disconnected backend. Build a thin, complete path that proves one useful outcome from beginning to end.",
+    "Your first release can be one local file, one reporting week and one metric. A clickable demo can teach you whether people understand the screen. A working pilot must also show that the numbers survive the trip from file to final report.",
+    "Run the smallest useful product",
+    "Here is a working local slice of the brief. Use fictional rows from one EUR week. Each line contains a unique ID, a status and a positive whole number of cents. This demo accepts three comma-separated fields only, without headers or quoted values.",
+    "ID, status, cents",
+    "The rows stay in this page and reset when you leave the chapter. No model or network call is involved. Date, currency and spreadsheet-file validation remain outside this slice.",
+    "Your release evidence checklist",
+    "Open each stage. Tick it only when you have its equivalent in your own project. These are self-assessments.",
+    "01 · Define",
+    "Write one observable outcome.",
+    "Example evidence · A reviewer can trace €170 to three included rows.",
+    "I can show the evidence.",
+    "02 · Prototype",
+    "Use a paper or screen mock-up before integration.",
+    "Example evidence · A new reviewer can find the contributing rows without coaching.",
+    "I can show the evidence.",
+    "03 · Implement",
+    "Build one path from input to output.",
+    "Example evidence · Load one fixture, validate it, compute the total and show the evidence.",
+    "I can show the evidence.",
+    "04 · Test",
+    "Exercise units, connections and the whole journey.",
+    "Example evidence · Test refund arithmetic alone, then the parser with the calculator, then a browser upload through export.",
+    "I can show the evidence.",
+    "05 · Pilot",
+    "Release to a small authorised group.",
+    "Example evidence · Record incorrect approvals, time, failures and support requests. Keep the old workflow available.",
+    "I can show the evidence.",
+    "06 · Operate",
+    "Assign a named owner and alert threshold.",
+    "Example evidence · If any accepted total disagrees with its source, suspend export, notify affected users and reconcile the reports.",
+    "I can show the evidence.",
+    "07 · Improve or retire",
+    "Compare value and ongoing cost on a review date.",
+    "Example evidence · If a simpler template performs as well, offer a migration path and remove the unused integration.",
+    "I can show the evidence.",
+    "Keep a way back",
+    "Keep a versioned copy of the last working release and a separate test environment. A feature flag is a switch that lets you turn a feature off without replacing the whole application. Rehearse switching off the model while keeping the verified table available. Restoring software cannot undo a sent message or correct an exported file. Plan those repairs separately.",
+    "What changes as traffic grows?",
+    "Measure time in each stage. A slow parser needs a different remedy from a slow model. Queue long-running jobs, show progress and make retries safe. Test the 95th percentile latency, the time at or below which 95% of attempts finish. Track failed and abandoned attempts separately.",
+    "A prompt for incremental work",
+    "“Implement the parser only. Preserve the original file. List changed files and show one valid input, one invalid input and the actual error returned. Do not add a database or model call. Stop after the test report.”"
+  ],
+  "visualModels": [
+    {
+      "type": "relationship",
+      "title": "Collaboration loop",
+      "nodes": [
+        {
+          "id": "0",
+          "label": "Build thin slice",
+          "explanation": "Build thin slice — Define your smallest complete release, its acceptance test and its rollback."
+        },
+        {
+          "id": "1",
+          "label": "Run fixtures",
+          "explanation": "Run fixtures — Define your smallest complete release, its acceptance test and its rollback."
+        },
+        {
+          "id": "2",
+          "label": "Review release gate",
+          "explanation": "Review release gate — Define your smallest complete release, its acceptance test and its rollback."
+        },
+        {
+          "id": "3",
+          "label": "Iterate or roll back",
+          "explanation": "Iterate or roll back — Define your smallest complete release, its acceptance test and its rollback."
+        }
+      ],
+      "edges": [
+        {
+          "source": "0",
+          "target": "1"
+        },
+        {
+          "source": "1",
+          "target": "2"
+        },
+        {
+          "source": "2",
+          "target": "3"
+        },
+        {
+          "source": "3",
+          "target": "0"
+        }
+      ],
+      "caption": "Ship one complete, reversible feature.",
+      "learningPurpose": "Define your smallest complete release, its acceptance test and its rollback."
+    },
+    {
+      "type": "decision_tree",
+      "title": "Decision tree",
+      "nodes": [
+        {
+          "id": "0",
+          "label": "Do acceptance and failure tests pass?",
+          "explanation": "Do acceptance and failure tests pass? — Define your smallest complete release, its acceptance test and its rollback."
+        },
+        {
+          "id": "1",
+          "label": "Fix and rerun",
+          "explanation": "Fix and rerun — Define your smallest complete release, its acceptance test and its rollback."
+        },
+        {
+          "id": "2",
+          "label": "Release with rollback plan",
+          "explanation": "Release with rollback plan — Define your smallest complete release, its acceptance test and its rollback."
+        }
+      ],
+      "edges": [
+        {
+          "source": "0",
+          "target": "1",
+          "label": "No"
+        },
+        {
+          "source": "0",
+          "target": "2",
+          "label": "Yes"
+        }
+      ],
+      "caption": "Ship one complete, reversible feature.",
+      "learningPurpose": "Define your smallest complete release, its acceptance test and its rollback."
+    },
+    {
+      "type": "concept_matrix",
+      "title": "Concept matrix",
+      "axes": [
+        "Release evidence",
+        "Risk"
+      ],
+      "nodes": [
+        {
+          "id": "0",
+          "label": "Valid sample",
+          "explanation": "Valid sample — Define your smallest complete release, its acceptance test and its rollback."
+        },
+        {
+          "id": "1",
+          "label": "Duplicate ID",
+          "explanation": "Duplicate ID — Define your smallest complete release, its acceptance test and its rollback."
+        },
+        {
+          "id": "2",
+          "label": "Missing amount",
+          "explanation": "Missing amount — Define your smallest complete release, its acceptance test and its rollback."
+        },
+        {
+          "id": "3",
+          "label": "Rollback readiness",
+          "explanation": "Rollback readiness — Define your smallest complete release, its acceptance test and its rollback."
+        }
+      ],
+      "edges": [],
+      "caption": "Ship one complete, reversible feature.",
+      "learningPurpose": "Define your smallest complete release, its acceptance test and its rollback."
+    },
+    {
+      "type": "pipeline",
+      "title": "System build pipeline",
+      "nodes": [
+        {
+          "id": "0",
+          "label": "Read local file",
+          "explanation": "Read local file — Define your smallest complete release, its acceptance test and its rollback."
+        },
+        {
+          "id": "1",
+          "label": "Validate rows",
+          "explanation": "Validate rows — Define your smallest complete release, its acceptance test and its rollback."
+        },
+        {
+          "id": "2",
+          "label": "Compute exact total",
+          "explanation": "Compute exact total — Define your smallest complete release, its acceptance test and its rollback."
+        },
+        {
+          "id": "3",
+          "label": "Display evidence",
+          "explanation": "Display evidence — Define your smallest complete release, its acceptance test and its rollback."
+        },
+        {
+          "id": "4",
+          "label": "Check release gates",
+          "explanation": "Check release gates — Define your smallest complete release, its acceptance test and its rollback."
+        }
+      ],
+      "edges": [
+        {
+          "source": "0",
+          "target": "1"
+        },
+        {
+          "source": "1",
+          "target": "2"
+        },
+        {
+          "source": "2",
+          "target": "3"
+        },
+        {
+          "source": "3",
+          "target": "4"
+        }
+      ],
+      "caption": "Ship one complete, reversible feature.",
+      "learningPurpose": "Define your smallest complete release, its acceptance test and its rollback."
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "schemaVersion": "1.0.0",
+  "number": 6,
+  "title": "Product discovery",
+  "summary": "Test demand before investing.",
+  "fieldNote": "Record one observed pain point and one result that would change your mind.",
+  "reading": [
+    "Product discovery",
+    "A manager asks for a chatbot. Watch the last time she prepared a report before deciding what belongs on the screen.",
+    "In our example, she opens two exports, circles disputed rows and messages a colleague. The longest pause comes when a refund appears twice. A chat window might help her phrase a question. A link from each total to the contributing rows might solve the problem faster.",
+    "Three conversations worth having",
+    "PersonAskListen for",
+    "Manager“Show me the last disputed total. What happened next?”The decision, time lost and workaround.",
+    "Accounts clerk“Which corrections look like duplicates but are legitimate?”Exceptions that should block automation.",
+    "Buyer“What would this replace? What would you need to see before a paid pilot?”The actual budget decision and evidence required.",
+    "Compare your idea with the current spreadsheet, a better template and other reporting tools the team already uses. Include people who tried a tool and abandoned it. A competitor may be a colleague who knows the formulas by heart.",
+    "Can the idea beat a simple baseline?",
+    "Estimate how many minutes a reviewer spends per file. Include checking the AI output. Change the values and watch the decision reverse.",
+    "Manual review · 15 min",
+    "Rules and source links · 7 min",
+    "AI-assisted review · 5 min",
+    "Extra AI verification · 3 min",
+    "Make the pilot capable of changing your mind",
+    "Ask five representative reviewers to resolve comparable fictional disputes with both versions. Alternate which version they try first. Record the time to a correct decision, wrong decisions, requests for help and reasons for hesitation. Keep accuracy visible even if the stopwatch looks wonderful.",
+    "Example decision rule. Advance to a wider trial only if median review time falls by at least two minutes against the best existing method and no incorrect report is accepted. A small trial can expose failures. It cannot establish that failures are rare.",
+    "Prioritise the first release",
+    "Put source links and explicit duplicate handling ahead of cosmetic changes because both affect the stated decision. Defer chat until someone demonstrates a question the basic interface cannot answer efficiently. Keep a record of what you deferred and the evidence that would reopen it."
+  ],
+  "visualModels": [
+    {
+      "type": "relationship",
+      "title": "Collaboration loop",
+      "nodes": [
+        {
+          "id": "0",
+          "label": "Observe workflow",
+          "explanation": "Observe workflow — Record one observed pain point and one result that would change your mind."
+        },
+        {
+          "id": "1",
+          "label": "Interview users",
+          "explanation": "Interview users — Record one observed pain point and one result that would change your mind."
+        },
+        {
+          "id": "2",
+          "label": "Test a small alternative",
+          "explanation": "Test a small alternative — Record one observed pain point and one result that would change your mind."
+        },
+        {
+          "id": "3",
+          "label": "Measure outcome",
+          "explanation": "Measure outcome — Record one observed pain point and one result that would change your mind."
+        }
+      ],
+      "edges": [
+        {
+          "source": "0",
+          "target": "1"
+        },
+        {
+          "source": "1",
+          "target": "2"
+        },
+        {
+          "source": "2",
+          "target": "3"
+        },
+        {
+          "source": "3",
+          "target": "0"
+        }
+      ],
+      "caption": "Test demand before investing.",
+      "learningPurpose": "Record one observed pain point and one result that would change your mind."
+    },
+    {
+      "type": "decision_tree",
+      "title": "Decision tree",
+      "nodes": [
+        {
+          "id": "0",
+          "label": "Does evidence support the proposed feature?",
+          "explanation": "Does evidence support the proposed feature? — Record one observed pain point and one result that would change your mind."
+        },
+        {
+          "id": "1",
+          "label": "Revisit the actual pain point",
+          "explanation": "Revisit the actual pain point — Record one observed pain point and one result that would change your mind."
+        },
+        {
+          "id": "2",
+          "label": "Run a bounded pilot",
+          "explanation": "Run a bounded pilot — Record one observed pain point and one result that would change your mind."
+        }
+      ],
+      "edges": [
+        {
+          "source": "0",
+          "target": "1",
+          "label": "No"
+        },
+        {
+          "source": "0",
+          "target": "2",
+          "label": "Yes"
+        }
+      ],
+      "caption": "Test demand before investing.",
+      "learningPurpose": "Record one observed pain point and one result that would change your mind."
+    },
+    {
+      "type": "concept_matrix",
+      "title": "Concept matrix",
+      "axes": [
+        "Discovery evidence",
+        "Value"
+      ],
+      "nodes": [
+        {
+          "id": "0",
+          "label": "Manager decision",
+          "explanation": "Manager decision — Record one observed pain point and one result that would change your mind."
+        },
+        {
+          "id": "1",
+          "label": "Clerk exceptions",
+          "explanation": "Clerk exceptions — Record one observed pain point and one result that would change your mind."
+        },
+        {
+          "id": "2",
+          "label": "Buyer budget",
+          "explanation": "Buyer budget — Record one observed pain point and one result that would change your mind."
+        },
+        {
+          "id": "3",
+          "label": "Pilot result",
+          "explanation": "Pilot result — Record one observed pain point and one result that would change your mind."
+        }
+      ],
+      "edges": [],
+      "caption": "Test demand before investing.",
+      "learningPurpose": "Record one observed pain point and one result that would change your mind."
+    },
+    {
+      "type": "pipeline",
+      "title": "System build pipeline",
+      "nodes": [
+        {
+          "id": "0",
+          "label": "Observe last report",
+          "explanation": "Observe last report — Record one observed pain point and one result that would change your mind."
+        },
+        {
+          "id": "1",
+          "label": "Identify disputed rows",
+          "explanation": "Identify disputed rows — Record one observed pain point and one result that would change your mind."
+        },
+        {
+          "id": "2",
+          "label": "Compare alternatives",
+          "explanation": "Compare alternatives — Record one observed pain point and one result that would change your mind."
+        },
+        {
+          "id": "3",
+          "label": "Measure time and accuracy",
+          "explanation": "Measure time and accuracy — Record one observed pain point and one result that would change your mind."
+        }
+      ],
+      "edges": [
+        {
+          "source": "0",
+          "target": "1"
+        },
+        {
+          "source": "1",
+          "target": "2"
+        },
+        {
+          "source": "2",
+          "target": "3"
+        }
+      ],
+      "caption": "Test demand before investing.",
+      "learningPurpose": "Record one observed pain point and one result that would change your mind."
+    }
+  ]
+}

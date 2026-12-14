@@ -18,11 +18,11 @@ function initListening(){
   const voice=$('speech-voice');const speed=$('speed');if(['0.75','0.9','1'].includes(String(listeningPrefs.speed)))speed.value=String(listeningPrefs.speed);speed.addEventListener('change',()=>{listeningPrefs.speed=speed.value;rememberListening('speed');});
   function refreshVoices(){
     const voices=synth?synth.getVoices().filter(v=>/^en(?:[-_]|$)/i.test(v.lang)):[];
-    const wanted=listeningPrefs.voice||voice.value;
+    const wanted=listeningPrefs.voice||'';
     voice.replaceChildren(new Option('Automatic English',''));
     voices.forEach(v=>voice.add(new Option(`${v.lang} · ${v.name}`,v.voiceURI)));
     if(voices.some(v=>v.voiceURI===wanted))voice.value=wanted;
-    else if(!wanted)voice.value=(voices.find(v=>/^en[-_]GB$/i.test(v.lang))||voices.find(v=>v.default)||voices[0])?.voiceURI||'';
+    else voice.value=(voices.find(v=>/^en[-_]US$/i.test(v.lang)&&/^Microsoft Brian Online \(Natural\)(?:$|\s*-)/i.test(v.name))||voices.find(v=>/^en[-_]GB$/i.test(v.lang))||voices.find(v=>v.default)||voices[0])?.voiceURI||'';
   }
   refreshVoices(); if(synth)synth.addEventListener('voiceschanged',refreshVoices);
   voice.onchange=()=>{listeningPrefs.voice=voice.value;rememberListening('voice');};
@@ -58,7 +58,7 @@ function playListening(groupMode){
   const each=groupMode?Number($('repeat-single').value==='custom'?$('custom-single').value:$('repeat-single').value):1;
   if(!Number.isInteger(each)||each<1||each>100){$('status').textContent='Enter 1–100 sentence repetitions.';return;}
   stop();const token=speechRun;const list=groupMode?all.filter(s=>s.group===all[pos].group):[all[pos]];
-  const rate=Number($('speed').value)||1;const voice=synth.getVoices().find(v=>v.voiceURI===$('speech-voice').value)||synth.getVoices().find(v=>/^en[-_]GB$/i.test(v.lang))||synth.getVoices().find(v=>/^en(?:[-_]|$)/i.test(v.lang));
+  const rate=Number($('speed').value)||1;const voice=synth.getVoices().find(v=>v.voiceURI===$('speech-voice').value)||synth.getVoices().find(v=>/^en[-_]US$/i.test(v.lang)&&/^Microsoft Brian Online \(Natural\)(?:$|\s*-)/i.test(v.name))||synth.getVoices().find(v=>/^en[-_]GB$/i.test(v.lang))||synth.getVoices().find(v=>/^en(?:[-_]|$)/i.test(v.lang));
   speechMode=scope;activeGroup=groupMode?list[0].group:null;$('speech-stop').disabled=false;
   if(groupMode){reviewing=false;hidden=false;}
   let index=0,round=1,repeat=1;

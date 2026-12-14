@@ -52,6 +52,36 @@ select.field{max-width:100%;text-overflow:ellipsis;cursor:pointer;color-scheme:d
 @media(max-width:900px){.hero .hero-grid:has(.hx-hero-media){grid-template-columns:minmax(0,1fr);gap:24px}.hero .hero-grid:has(.hx-hero-media)>div:first-child{padding-top:0}.hero .hx-hero-media{width:100%;max-width:680px;margin:auto}.hero .hx-hero-media>figure{width:min(100%,290px)}}
 
 </style>
+
+<style>
+/* DeTLeng Human AI Visual Stream v2.2 */
+#home{padding:108px 0 42px;min-height:0}
+#home .hero-grid:has(.hx22-gallery){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"gallery video" "intro intro";align-items:stretch;gap:22px}
+#home .hero-grid:has(.hx22-gallery)>div:first-child{padding-top:0}
+#home .hx22-gallery{grid-area:gallery;min-width:0;display:flex;flex-direction:column;justify-content:center;gap:12px;padding:clamp(12px,2vw,20px);border:1px solid rgba(135,197,245,.25);border-radius:24px;background:linear-gradient(145deg,#102338,#0a1726);box-shadow:0 20px 60px #0004}
+#home .hx-hero-media{grid-area:video;display:flex;min-width:0;width:100%;max-width:none;margin:0}
+#home .hx-hero-media>.hx-video{flex:1;align-content:center}
+#home .hx22-heading h2{font:700 clamp(21px,2.4vw,31px)/1.15 Arial,sans-serif;letter-spacing:-.025em;margin:8px 0;color:#edf4ff}
+#home .hx22-heading p{font:400 14px/1.5 Arial,sans-serif;margin:0;color:#b8c8db}
+#home .hx22-viewport{width:100%;overflow:hidden;border-radius:15px;aspect-ratio:16/9;background:#07111f}
+#home .hx22-track{display:flex;width:100%;height:100%;animation:hx22-scroll 30s linear infinite;will-change:transform}
+#home .hx22-track.is-paused{animation-play-state:paused}
+#home .hx22-slide{position:relative;flex:0 0 100%;height:100%;min-width:0;overflow:hidden}
+#home .hx22-slide img{display:block;width:100%;height:100%;object-fit:cover}
+#home .hx22-slide span{position:absolute;inset:auto 0 0;padding:24px 12px 10px;background:linear-gradient(transparent,rgba(4,13,24,.92));font:700 clamp(12px,1.3vw,16px)/1.3 Arial,sans-serif;color:#fff;text-align:center}
+#home .hx22-bottom{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;font:700 10px/1.5 Arial,sans-serif;letter-spacing:.07em;color:#6ee7e0}
+#home .hx22-bottom .btn{font-size:12px;letter-spacing:0;padding:7px 12px}
+#home .hx22-intro{grid-area:intro;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 32px;padding:24px 28px;border-top:1px solid var(--line);align-items:center}
+#home .hx22-intro>.eyebrow{grid-column:1/-1}
+#home .hx22-intro h1{grid-column:1;grid-row:2/5;font-size:clamp(42px,5vw,68px);margin:0;line-height:1.04}
+#home .hx22-intro p{grid-column:2;margin:0;font-size:1.05rem}
+#home .hx22-intro .hero-actions{grid-column:2;margin:6px 0}
+#home .hx22-intro .hero-note{grid-column:2;margin:0}
+@media(max-width:900px){#home{padding:100px 0 28px}#home .hero-grid:has(.hx22-gallery){grid-template-columns:minmax(0,1fr);grid-template-areas:"video" "gallery" "intro";gap:15px}#home .hx22-intro{display:block;padding:18px 4px}#home .hx22-intro h1{margin:12px 0}#home .hx22-intro .hero-actions{margin:16px 0}#home .hx22-intro p{font-size:16px}}
+@keyframes hx22-scroll{0%,8.1667%{transform:translateX(-0%)}10%,18.1667%{transform:translateX(-100%)}20%,28.1667%{transform:translateX(-200%)}30%,38.1667%{transform:translateX(-300%)}40%,48.1667%{transform:translateX(-400%)}50%,58.1667%{transform:translateX(-500%)}60%,68.1667%{transform:translateX(-600%)}70%,78.1667%{transform:translateX(-700%)}80%,88.1667%{transform:translateX(-800%)}90%,98.1667%{transform:translateX(-900%)}100%{transform:translateX(-1000%)}}
+@media(prefers-reduced-motion:reduce){#home .hx22-track{animation:none;will-change:auto}#home .hx22-track.allow-motion{animation:hx22-scroll 30s linear infinite}#home .hx22-track.allow-motion.is-paused{animation-play-state:paused}}
+
+</style>
 </head>
 <body>
 <header>
@@ -65,12 +95,22 @@ select.field{max-width:100%;text-overflow:ellipsis;cursor:pointer;color-scheme:d
 <main>
 <section class="hero" id="home">
  <div class="wrap hero-grid">
-  <div>
-   <div class="eyebrow">DeTLeng · Edition 02 &nbsp; / &nbsp; Barcelona</div>
-<h1>Human <i>×</i> AI<br><em>In good<br>company.</em></h1>
-<p>What happens when you offer an AI a family holiday? In my case, we ended up talking about the travel app I’d built for mine.</p>
-<div class="hero-actions"><a class="btn primary" href="#question">Play the story &nbsp; ↓</a><a class="btn" href="#labs">Explore the labs ↗</a></div>
-<div class="hero-note">By <a href="https://portfolio.detleng.com/">Muhammad Naveed Ishaque ↗</a></div></div>
+<!-- DeTLeng Human AI Visual Stream v2.2 -->
+<section class="hx22-gallery" aria-label="Human and AI collaboration illustrations">
+  <div class="hx22-heading"><div class="hx-video-kicker">DETLENG · HUMAN × AI</div><h2>Together, we imagine more.</h2><p>Ten perspectives on human curiosity and AI collaboration.</p></div>
+  <div class="hx22-viewport"><div class="hx22-track" id="hx22-track"><div class="hx22-slide"><img src="media/banner/banner-01.webp" alt="Human curiosity and AI mentorship" width="539" height="286"><span>Human curiosity and AI mentorship</span></div>
+<div class="hx22-slide"><img src="media/banner/banner-02.webp" alt="AI-assisted classroom learning" width="539" height="286"><span>AI-assisted classroom learning</span></div>
+<div class="hx22-slide"><img src="media/banner/banner-03.webp" alt="Family travel planning" width="539" height="286"><span>Family travel planning</span></div>
+<div class="hx22-slide"><img src="media/banner/banner-04.webp" alt="Scientific research with AI assistance" width="539" height="286"><span>Scientific research with AI assistance</span></div>
+<div class="hx22-slide"><img src="media/banner/banner-05.webp" alt="Creative digital collaboration" width="539" height="286"><span>Creative digital collaboration</span></div>
+<div class="hx22-slide"><img src="media/banner/banner-06.webp" alt="Exploring the library of knowledge" width="539" height="286"><span>Exploring the library of knowledge</span></div>
+<div class="hx22-slide"><img src="media/banner/banner-07.webp" alt="Solving environmental challenges" width="539" height="286"><span>Solving environmental challenges</span></div>
+<div class="hx22-slide"><img src="media/banner/banner-08.webp" alt="Responsible AI and human judgement" width="539" height="286"><span>Responsible AI and human judgement</span></div>
+<div class="hx22-slide"><img src="media/banner/banner-09.webp" alt="Teamwork and shared ideas" width="539" height="286"><span>Teamwork and shared ideas</span></div>
+<div class="hx22-slide"><img src="media/banner/banner-10.webp" alt="A sustainable future for humanity" width="539" height="286"><span>A sustainable future for humanity</span></div>
+<div class="hx22-slide" aria-hidden="true"><img src="media/banner/banner-01.webp" alt="" width="539" height="286"><span>Human curiosity and AI mentorship</span></div></div></div>
+  <div class="hx22-bottom"><span>HUMAN IMAGINATION · AI ASSISTANCE</span><button type="button" class="btn" id="hx22-toggle" aria-pressed="false">Pause images</button></div>
+</section>
 <!-- DeTLeng Human AI hero video v2.1: begin -->
 <div class="hx-hero-media">
   <section class="hx-video" aria-labelledby="hx-video-title">
@@ -79,15 +119,22 @@ select.field{max-width:100%;text-overflow:ellipsis;cursor:pointer;color-scheme:d
     <p class="hx-video-subtitle">From a simple conversation to extraordinary possibilities.</p>
     <div class="hx-player-shell" id="hx-player-shell">
       <div id="hx-player"></div>
-      <noscript><a href="https://www.youtube.com/watch?v=xFfM_koDwu0">Watch the video on YouTube</a></noscript>
+      <noscript><a href="https://www.youtube.com/watch?v=MEVa-bj6GZ8">Watch the video on YouTube</a></noscript>
     </div>
     <div class="hx-video-actions">
       <button type="button" class="btn primary" id="hx-sound"><svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4V5ZM15 9a4 4 0 0 1 0 6m3-9a8 8 0 0 1 0 12"/></svg> Sound on / Play</button>
-      <a class="btn" href="https://www.youtube.com/watch?v=xFfM_koDwu0" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a>
+      <a class="btn" href="https://www.youtube.com/watch?v=MEVa-bj6GZ8" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a>
     </div>
     <p class="hx-video-status" id="hx-video-status" role="status">The video starts automatically when your browser allows it.</p>
   </section>
-<figure><canvas id="art" width="1240" height="1060" role="img" aria-label="Two interwoven waves of amber and turquoise light"></canvas><figcaption><span>● &nbsp; Human curiosity</span><button id="motion" aria-label="Pause artwork">Ⅱ</button><span>AI assistance &nbsp; ●</span></figcaption></figure></div><!-- DeTLeng Human AI hero video v2.1: end --></div></section>
+</div><!-- DeTLeng Human AI hero video v2.1: end -->
+<div class="hx22-intro">
+   <div class="eyebrow">DeTLeng · Edition 02 &nbsp; / &nbsp; Barcelona</div>
+<h1>Human <i>×</i> AI<br><em>In good company.</em></h1>
+<p>What happens when you offer an AI a family holiday? In my case, we ended up talking about the travel app I’d built for mine.</p>
+<div class="hero-actions"><a class="btn primary" href="#question">Play the story &nbsp; ↓</a><a class="btn" href="#labs">Explore the labs ↗</a></div>
+<div class="hero-note">By <a href="https://portfolio.detleng.com/">Muhammad Naveed Ishaque ↗</a></div></div>
+</div></section>
 <section class="section" id="question"><div class="wrap split">
 <div><div class="eyebrow">01 / The big question</div><h2>Can a human and an AI <em>be friends?</em></h2>
 <p>I’m Naveed. I run an education business in Barcelona and build digital tools with AI. One morning I asked for an introduction. The AI announced it had loaded my portfolio. So I offered it a holiday in space.</p>
@@ -243,28 +290,6 @@ function modalState(on){for(let el of document.querySelectorAll('header,main,foo
 $('#openCompare').onclick=()=>modalState(true);$('#closeCompare').onclick=()=>modalState(false);modal.onclick=e=>{if(e.target===modal)modalState(false)}
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(modal.classList.contains('open'))$('#closeCompare').click();$('#navlinks').classList.remove('show');$('#menu').setAttribute('aria-expanded','false')}})
 new MutationObserver(()=>$('#menu').setAttribute('aria-expanded',$('#navlinks').classList.contains('show'))).observe($('#navlinks'),{attributes:true,attributeFilter:['class']})
-const art=$('#art'),ctx=art.getContext('2d'),motion=$('#motion')
-let paused=matchMedia('(prefers-reduced-motion: reduce)').matches,t=0,last=0,visible=true
-function paint(){
- let c=ctx;c.clearRect(0,0,1240,1060);c.save();c.translate(620,530);c.rotate(-.43);c.globalCompositeOperation='lighter'
- for(let k of [-1,1]){
- let rgb=k<0?'255,139,72':'42,225,222'
- let g=c.createRadialGradient(k*245,0,5,k*245,0,395);g.addColorStop(0,'rgba('+rgb+',.04)');g.addColorStop(.7,'rgba('+rgb+',.12)');g.addColorStop(1,'transparent');c.fillStyle=g;c.fillRect(-650,-550,1300,1100)
- for(let j=0;j<90;j++){
- let a=j/89*6.283;c.beginPath()
- for(let n=0;n<=200;n++){
- let b=n*Math.PI/100,r=249+69*Math.cos(a+3*b+t)+29*Math.sin(2*b-t),x=k*(220+r*Math.cos(b)),y=r*Math.sin(b)*1.14+57*Math.sin(a+2*b+t)
- c.lineTo(x,y)
- if((n*31+j*19)%89===0){c.fillStyle='rgba('+rgb+',.85)';c.fillRect(x,y,3,3)}
- }
- c.strokeStyle='rgba('+rgb+','+(.16+.09*Math.sin(a))+')';c.lineWidth=1.4;c.stroke()
- }
- for(let i=1;i<600;i++){let b=i*37,r=315+105*Math.sin(i*i),w=i%5===0?3:1.6;c.fillStyle='rgba('+rgb+',.6)';c.fillRect(k*(220+r*Math.cos(b)),r*Math.sin(b),w,w)}
- }c.restore()
-}
-function run(now){if(paused||!visible)return;if(now-last>65){t+=.016;paint();last=now}requestAnimationFrame(run)}
-function sync(){motion.textContent=paused?'▷':'Ⅱ';motion.setAttribute('aria-label',(paused?'Play':'Pause')+' artwork');if(!paused)requestAnimationFrame(run)}
-paint();sync();motion.onclick=()=>{paused=!paused;sync()};new IntersectionObserver(([e])=>{if(!visible&&e.isIntersecting)requestAnimationFrame(run);visible=e.isIntersecting}).observe(art)
 document.querySelectorAll('.plate').forEach((el,k)=>{
 let c=el.getContext('2d');c.translate(400,260);c.rotate(-.32);c.globalCompositeOperation='lighter'
 for(let j=0;j<68;j++){c.beginPath();for(let i=0;i<=300;i++){let a=i*Math.PI/150,b=j/68*Math.PI,r=144+52*Math.cos((2+k%4)*a+b*2);c.lineTo(r*Math.cos(a)+Math.sin(b*2)*85,r*Math.sin(a)*(.6+k*.065)+65*Math.cos(b*2+a*k))}c.strokeStyle=(j<34?'#ffa36166':'#4aebe877');c.lineWidth=1.65;c.stroke()}
@@ -281,7 +306,7 @@ $('#print').onclick=()=>window.print()
  if(!host||!shell||!sound||!status)return;
  const say=s=>{status.textContent=s;};
  const frame=document.createElement('iframe');frame.id='hx-youtube';frame.title='Human × AI | What If We Think Together?';frame.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';frame.allowFullscreen=true;frame.referrerPolicy='strict-origin-when-cross-origin';
- const url=new URL('https://www.youtube.com/embed/xFfM_koDwu0');url.search=new URLSearchParams({enablejsapi:'1',playsinline:'1',controls:'1',rel:'0',autoplay:'0'}).toString();if(/^https?:$/.test(location.protocol))url.searchParams.set('origin',location.origin);frame.src=url.href;host.append(frame);
+ const url=new URL('https://www.youtube.com/embed/MEVa-bj6GZ8');url.search=new URLSearchParams({enablejsapi:'1',playsinline:'1',controls:'1',rel:'0',autoplay:'0'}).toString();if(/^https?:$/.test(location.protocol))url.searchParams.set('origin',location.origin);frame.src=url.href;host.append(frame);
  let player,ready=false,visible=false,attempted=false,phase='idle',observer,failed=false;
  const start=()=>{if(!ready||!visible||attempted||failed)return;attempted=true;phase='audible';try{player.unMute();player.playVideo();say('Starting video with sound if permitted…');}catch{say('Press Sound on / Play or use the YouTube player.');}};
  const events={onReady:e=>{player=e.target;ready=true;start();},onAutoplayBlocked:()=>{if(phase==='audible'){phase='muted';try{player.mute();player.playVideo();say('Browser blocked automatic sound. Press Sound on / Play.');}catch{say('Press play in the video to begin.');}}else{phase='blocked';say('Automatic playback was blocked. Press Sound on / Play or play in the video.');}},onStateChange:e=>{if(e.data===1){attempted=true;say(player.isMuted()?'Playing silently. Press Sound on / Play to hear it.':'Playing with sound. Use the player controls to pause or adjust volume.');}else if(e.data===2){say('Paused. Use the player or Sound on / Play to resume.');}else if(e.data===0){say('Video complete. Use the player to replay.');}},onError:e=>{failed=true;say('This video cannot be played here (YouTube error '+e.data+'). Use Watch on YouTube.');}};
@@ -291,6 +316,11 @@ $('#print').onclick=()=>window.print()
  if(window.YT&&typeof window.YT.Player==='function')connect();else{const previous=window.onYouTubeIframeAPIReady;window.onYouTubeIframeAPIReady=function(){try{if(typeof previous==='function')previous();}finally{connect();}};const api=document.createElement('script');api.src='https://www.youtube.com/iframe_api';api.async=true;api.onerror=()=>say('Use the play and sound controls in the video, or Watch on YouTube.');document.head.append(api);}
  setTimeout(()=>{if(!ready&&!failed)say('If automatic playback is unavailable, use the video controls or Watch on YouTube.');},10000);
 })();
+
+</script>
+
+<script>
+(()=>{'use strict';const track=document.getElementById('hx22-track'),button=document.getElementById('hx22-toggle');if(!track||!button)return;const reduced=matchMedia('(prefers-reduced-motion: reduce)');let paused=reduced.matches;function sync(){track.classList.toggle('is-paused',paused);button.textContent=paused?'Play images':'Pause images';button.setAttribute('aria-pressed',String(paused));}button.addEventListener('click',()=>{paused=!paused;if(!paused)track.classList.add('allow-motion');sync();});sync();})();
 
 </script>
 </body></html>

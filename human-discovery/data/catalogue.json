@@ -1,0 +1,245 @@
+{
+  "version": 1,
+  "slotsPerWorld": 20,
+  "worlds": [
+    {
+      "id": 1,
+      "title": "Quantum & Reality",
+      "icon": "atom",
+      "color": "#16454d",
+      "complete": false
+    },
+    {
+      "id": 2,
+      "title": "Universe & Cosmos",
+      "icon": "orbit",
+      "color": "#142d49",
+      "complete": false
+    },
+    {
+      "id": 3,
+      "title": "Space & Time",
+      "icon": "clock",
+      "color": "#30234d",
+      "complete": false
+    },
+    {
+      "id": 4,
+      "title": "Mathematics",
+      "icon": "sigma",
+      "color": "#283d69",
+      "complete": false
+    },
+    {
+      "id": 5,
+      "title": "Physics & Energy",
+      "icon": "energy",
+      "color": "#164c53",
+      "complete": false
+    },
+    {
+      "id": 6,
+      "title": "Chemistry & Matter",
+      "icon": "chemistry",
+      "color": "#633b29",
+      "complete": false
+    },
+    {
+      "id": 7,
+      "title": "Life & Biology",
+      "icon": "dna",
+      "color": "#194d3b",
+      "complete": false
+    },
+    {
+      "id": 8,
+      "title": "Nature & Ecology",
+      "icon": "leaf",
+      "color": "#315236",
+      "complete": false
+    },
+    {
+      "id": 9,
+      "title": "Planet Earth",
+      "icon": "earth",
+      "color": "#20516b",
+      "complete": false
+    },
+    {
+      "id": 10,
+      "title": "Human Consciousness",
+      "icon": "mind",
+      "color": "#49346a",
+      "complete": false
+    },
+    {
+      "id": 11,
+      "title": "Mind & Neuroscience",
+      "icon": "mind",
+      "color": "#343d79",
+      "complete": false
+    },
+    {
+      "id": 12,
+      "title": "Human Body & Health",
+      "icon": "heart",
+      "color": "#713e4a",
+      "complete": false
+    },
+    {
+      "id": 13,
+      "title": "Human Psychology",
+      "icon": "mind",
+      "color": "#6a502b",
+      "complete": false
+    },
+    {
+      "id": 14,
+      "title": "Emotions & Relationships",
+      "icon": "heart",
+      "color": "#753e53",
+      "complete": false
+    },
+    {
+      "id": 15,
+      "title": "Philosophy & Wisdom",
+      "icon": "book",
+      "color": "#544033",
+      "complete": false
+    },
+    {
+      "id": 16,
+      "title": "Truth & Ethics",
+      "icon": "balance",
+      "color": "#334a52",
+      "complete": false
+    },
+    {
+      "id": 17,
+      "title": "History & Civilizations",
+      "icon": "temple",
+      "color": "#74502d",
+      "complete": false
+    },
+    {
+      "id": 18,
+      "title": "Language & Culture",
+      "icon": "book",
+      "color": "#544075",
+      "complete": false
+    },
+    {
+      "id": 19,
+      "title": "Art & Creativity",
+      "icon": "spark",
+      "color": "#803d63",
+      "complete": false
+    },
+    {
+      "id": 20,
+      "title": "Education & Learning",
+      "icon": "book",
+      "color": "#25546b",
+      "complete": false
+    },
+    {
+      "id": 21,
+      "title": "Science & Discovery",
+      "icon": "atom",
+      "color": "#216865",
+      "complete": false
+    },
+    {
+      "id": 22,
+      "title": "Artificial Intelligence",
+      "icon": "chip",
+      "color": "#333b77",
+      "complete": false
+    },
+    {
+      "id": 23,
+      "title": "Robotics & Technology",
+      "icon": "chip",
+      "color": "#29476b",
+      "complete": false
+    },
+    {
+      "id": 24,
+      "title": "Systems & Interconnection",
+      "icon": "network",
+      "color": "#23564e",
+      "complete": false
+    },
+    {
+      "id": 25,
+      "title": "Economics & Society",
+      "icon": "chart",
+      "color": "#56532e",
+      "complete": false
+    },
+    {
+      "id": 26,
+      "title": "Collective Intelligence",
+      "icon": "network",
+      "color": "#3a5368",
+      "complete": false
+    },
+    {
+      "id": 27,
+      "title": "Sustainable Future",
+      "icon": "leaf",
+      "color": "#3b6338",
+      "complete": false
+    },
+    {
+      "id": 28,
+      "title": "Future of Humanity",
+      "icon": "orbit",
+      "color": "#473669",
+      "complete": false
+    },
+    {
+      "id": 29,
+      "title": "Existence & Meaning",
+      "icon": "spark",
+      "color": "#614832",
+      "complete": false
+    },
+    {
+      "id": 30,
+      "title": "The Unanswered Questions",
+      "icon": "infinity",
+      "color": "#172c43",
+      "complete": false
+    }
+  ],
+  "stories": [
+    {
+      "id": "discovery-0001",
+      "world": 1,
+      "slot": 1,
+      "title": "The Infinite Pursuit of Understanding",
+      "subtitle": "From Quantum Reality to Human Consciousness",
+      "summary": "An exploration of existence, interconnection, truth, uncertainty and our shared responsibility to humanity.",
+      "file": "data/stories/discovery-0001.json",
+      "color": "#16454d",
+      "icon": "atom",
+      "tags": [
+        "Quantum reality",
+        "Consciousness",
+        "Philosophy",
+        "Science",
+        "Humanity"
+      ],
+      "relatedWorlds": [
+        2,
+        10,
+        15,
+        16,
+        21,
+        22
+      ]
+    }
+  ],
+  "extras": []
+}

@@ -59,7 +59,36 @@ const speed=select([['0.75',tr('Slow','آہستہ')],['0.9',tr('Clear','واضح
 panel.append(grid,btn(tr('Done','مکمل'),()=>{const ret=settingsReturn;settingsReturn=null;if(ret&&['article','group','cinema'].includes(ret.mode)){show(ret.mode,ret.list);position=ret.position;if(ret.mode==='cinema')setCinemaControls(true);render();state(tr('Settings saved · press Listen','ترتیبات محفوظ · سنیں دبائیں'));}else show(ret?.mode==='groups'?'groups':'menu');},'hp-ha-gold'));body.append(panel);}
 function counts(){const each=Number(prefs.each==='custom'?prefs.eachCustom:prefs.each), rounds=Number(prefs.rounds==='custom'?prefs.roundCustom:prefs.rounds);return Number.isInteger(each)&&each>=1&&each<=100&&Number.isInteger(rounds)&&rounds>=1&&rounds<=100?{each,rounds,rate:[.75,.9,1].includes(Number(prefs.rate))?Number(prefs.rate):.9}:null;}
 function render(){const x=active[position];if(!x)return;if(mode==='cinema'){const stage=body.querySelector('.hp-ha-stage'),txt=stage.querySelector('.hp-ha-cinema-text');txt.textContent=x.text;txt.dir=x.dir;txt.lang=x.lang;d.style.setProperty('--hp-ha-cinema-color',PALETTE[(x.number-1)%PALETTE.length]);fit();}else{body.querySelectorAll('.hp-ha-current').forEach(e=>{e.classList.remove('hp-ha-current');e.removeAttribute('aria-current');});const line=body.querySelector(`[data-num="${x.number}"]`);if(line){line.classList.add('hp-ha-current');line.setAttribute('aria-current','true');line.scrollIntoView({block:'center',behavior:'auto'});}}progress.value=position+1;prev.disabled=position<=0;next.disabled=position>=active.length-1;}
-function fit(){if(mode!=='cinema')return;const stage=body.querySelector('.hp-ha-stage'),txt=stage?.querySelector('.hp-ha-cinema-text');if(!txt||!stage.clientWidth||!stage.clientHeight)return;const cs=getComputedStyle(stage);const w=Math.max(1,stage.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight)-4),h=Math.max(1,stage.clientHeight-parseFloat(cs.paddingTop)-parseFloat(cs.paddingBottom)-4);let lo=12,hi=Math.max(lo,Math.min(w*.17,h*.65,150));while(hi-lo>.5){const mid=(lo+hi)/2;txt.style.fontSize=mid+'px';if(txt.getBoundingClientRect().height>h||txt.scrollWidth>w+4)hi=mid;else lo=mid;}txt.style.fontSize=lo+'px';stage.scrollTop=0;}
+/* DeTLeng Hope Cinema v1.4 — measure outside the live stage. */
+function fit(){
+  if(mode!=='cinema')return;
+  const stage=body.querySelector('.hp-ha-stage'),txt=stage?.querySelector('.hp-ha-cinema-text');
+  if(!txt||!d.open||!stage.clientWidth||!stage.clientHeight)return;
+  // Stabilize the viewport before measuring: old text must not create a scrollbar.
+  stage.style.overflow='hidden';
+  const cs=getComputedStyle(stage);
+  const pad=k=>parseFloat(cs[k])||0;
+  const w=Math.floor(stage.clientWidth-pad('paddingLeft')-pad('paddingRight')-4);
+  const h=Math.floor(stage.clientHeight-pad('paddingTop')-pad('paddingBottom')-4);
+  if(w<24||h<24){stage.style.overflow='auto';return;}
+  const probe=document.createElement('div');
+  probe.className=txt.className;
+  probe.dir=txt.dir;probe.lang=txt.lang;probe.textContent=txt.textContent;
+  probe.setAttribute('aria-hidden','true');probe.setAttribute('data-hope-ignore','');
+  probe.style.cssText=`position:fixed;visibility:hidden;pointer-events:none;left:0;top:0;width:${w}px;max-width:none;height:auto;margin:0;overflow:visible;`;
+  d.append(probe);
+  let lo=12,hi=Math.max(lo,Math.min(240,w*.55,h*.78));
+  const fits=size=>{probe.style.fontSize=size+'px';return probe.getBoundingClientRect().height<=h&&probe.scrollHeight<=h&&probe.scrollWidth<=w+1;};
+  let minFits=false;
+  try{
+    minFits=fits(lo);
+    if(minFits){while(hi-lo>.5){const mid=(lo+hi)/2;if(fits(mid))lo=mid;else hi=mid;}}
+  }finally{probe.remove();}
+  txt.style.fontSize=Math.floor(lo)+'px';
+  // Exceptional tiny windows or very long text: retain readable text with scrolling.
+  if(!minFits||txt.getBoundingClientRect().height>h+4||txt.scrollWidth>stage.clientWidth)stage.style.overflow='auto';
+  stage.scrollTop=0;stage.scrollLeft=0;
+}
 function start(fromCurrent){if(!active.length)return;halt();if(!synth||!window.SpeechSynthesisUtterance){state(tr('Speech unavailable in this browser.','اس براؤزر میں آواز دستیاب نہیں۔'));return;}activePrefs=counts();if(!activePrefs){state(tr('Choose repetitions between 1 and 100.','تکرار کے لیے 1 سے 100 تک تعداد منتخب کریں۔'));return;}if(!fromCurrent||completed)position=0;completed=false;round=repeat=1;running=true;paused=false;const t=++token;try{synth.cancel();if(synth.paused)synth.resume();}catch{};speak(t);}
 function speak(t){if(t!==token||!running||paused||!d.open)return;const x=active[position];if(!x)return;const p=activePrefs;render();state(`${position+1}/${active.length} · ${tr('Each','ہر جملہ')} ${repeat}/${p.each} · ${tr('Round','دور')} ${round}/${p.rounds}`);const voice=voiceFor(x.lang),vs=voices();if(!voice&&(primary(x.lang)!=='en'||vs.length)){halt(tr(`No ${x.lang} voice available. Install/select a matching browser voice, or continue reading silently.`,` ${x.lang} کی آواز دستیاب نہیں۔ متعلقہ آواز انسٹال کریں یا خاموش مطالعہ جاری رکھیں۔`));return;}const u=new SpeechSynthesisUtterance(x.text);utterance=u;u.lang=voice?.lang||x.lang;u.rate=p.rate;if(voice)u.voice=voice;u.onend=()=>{if(t!==token||!running)return;utterance=null;if(++repeat>p.each){repeat=1;if(++position>=active.length){if(++round>p.rounds){position=active.length-1;completed=true;render();halt(tr('Reading complete','مطالعہ مکمل'));return;}position=0;}}if(!paused)speak(t);};u.onerror=()=>{if(t===token&&running)halt(tr('Audio interrupted · press Listen to retry.','آواز رک گئی · دوبارہ سنیں دبائیں۔'));};try{synth.speak(u);}catch{halt(tr('Audio unavailable','آواز دستیاب نہیں'));}}
 function togglePause(){if(!running)return;if(!paused){paused=true;try{synth.pause();}catch{}state(tr('Paused','وقفہ'));}else{paused=false;try{synth.resume();}catch{}state(tr('Resumed','جاری'));if(!utterance)speak(token);}}

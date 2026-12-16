@@ -1,271 +1,334 @@
 {
-  "version": 1,
-  "slotsPerWorld": 20,
+  "version": 2,
   "worlds": [
     {
       "id": 1,
-      "title": "Quantum & Reality",
-      "icon": "atom",
+      "worldId": "W01",
+      "title": "The Search for Direction",
+      "cardCount": 19,
+      "icon": "compass",
       "color": "#16454d",
       "complete": false
     },
     {
       "id": 2,
-      "title": "Universe & Cosmos",
-      "icon": "orbit",
-      "color": "#142d49",
+      "worldId": "W02",
+      "title": "Family & Shared Duties",
+      "cardCount": 20,
+      "icon": "heart",
+      "color": "#70434c",
       "complete": false
     },
     {
       "id": 3,
-      "title": "Space & Time",
-      "icon": "clock",
-      "color": "#30234d",
+      "worldId": "W03",
+      "title": "Generosity, Debt & Fairness",
+      "cardCount": 20,
+      "icon": "balance",
+      "color": "#6a4e30",
       "complete": false
     },
     {
       "id": 4,
-      "title": "Mathematics",
-      "icon": "sigma",
-      "color": "#283d69",
+      "worldId": "W04",
+      "title": "Courage After Setbacks",
+      "cardCount": 20,
+      "icon": "spark",
+      "color": "#344c72",
       "complete": false
     },
     {
       "id": 5,
-      "title": "Physics & Energy",
-      "icon": "energy",
-      "color": "#164c53",
+      "worldId": "W05",
+      "title": "Justice Close to Home",
+      "cardCount": 23,
+      "icon": "balance",
+      "color": "#344b55",
       "complete": false
     },
     {
       "id": 6,
-      "title": "Chemistry & Matter",
-      "icon": "chemistry",
-      "color": "#633b29",
+      "worldId": "W06",
+      "title": "Promises & Public Trust",
+      "cardCount": 21,
+      "icon": "shield",
+      "color": "#254e5a",
       "complete": false
     },
     {
       "id": 7,
-      "title": "Life & Biology",
-      "icon": "dna",
-      "color": "#194d3b",
+      "worldId": "W07",
+      "title": "Recognising Evidence",
+      "cardCount": 22,
+      "icon": "search",
+      "color": "#245b60",
       "complete": false
     },
     {
       "id": 8,
-      "title": "Nature & Ecology",
-      "icon": "leaf",
-      "color": "#315236",
+      "worldId": "W08",
+      "title": "Customs We Inherit",
+      "cardCount": 22,
+      "icon": "book",
+      "color": "#665039",
       "complete": false
     },
     {
       "id": 9,
-      "title": "Planet Earth",
-      "icon": "earth",
-      "color": "#20516b",
+      "worldId": "W09",
+      "title": "Standing Up to Power",
+      "cardCount": 22,
+      "icon": "shield",
+      "color": "#493961",
       "complete": false
     },
     {
       "id": 10,
-      "title": "Human Consciousness",
-      "icon": "mind",
-      "color": "#49346a",
+      "worldId": "W10",
+      "title": "Loyalty in Times of Conflict",
+      "cardCount": 24,
+      "icon": "network",
+      "color": "#3b4e70",
       "complete": false
     },
     {
       "id": 11,
-      "title": "Mind & Neuroscience",
-      "icon": "mind",
-      "color": "#343d79",
+      "worldId": "W11",
+      "title": "The Courage to Change",
+      "cardCount": 23,
+      "icon": "spark",
+      "color": "#225e53",
       "complete": false
     },
     {
       "id": 12,
-      "title": "Human Body & Health",
-      "icon": "heart",
-      "color": "#713e4a",
+      "worldId": "W12",
+      "title": "Patience Through Hardship",
+      "cardCount": 24,
+      "icon": "clock",
+      "color": "#655035",
       "complete": false
     },
     {
       "id": 13,
-      "title": "Human Psychology",
-      "icon": "mind",
-      "color": "#6a502b",
+      "worldId": "W13",
+      "title": "Forgiveness & Reunion",
+      "cardCount": 24,
+      "icon": "heart",
+      "color": "#5d3f65",
       "complete": false
     },
     {
       "id": 14,
-      "title": "Emotions & Relationships",
-      "icon": "heart",
-      "color": "#753e53",
+      "worldId": "W14",
+      "title": "Nature’s Gifts",
+      "cardCount": 28,
+      "icon": "leaf",
+      "color": "#315b3c",
       "complete": false
     },
     {
       "id": 15,
-      "title": "Philosophy & Wisdom",
+      "worldId": "W15",
+      "title": "The Limits of Knowledge",
+      "cardCount": 27,
       "icon": "book",
-      "color": "#544033",
+      "color": "#30456a",
       "complete": false
     },
     {
       "id": 16,
-      "title": "Truth & Ethics",
-      "icon": "balance",
-      "color": "#334a52",
+      "worldId": "W16",
+      "title": "Speaking with Courage",
+      "cardCount": 30,
+      "icon": "voice",
+      "color": "#70434a",
       "complete": false
     },
     {
       "id": 17,
-      "title": "History & Civilizations",
-      "icon": "temple",
-      "color": "#74502d",
+      "worldId": "W17",
+      "title": "One Human Community",
+      "cardCount": 23,
+      "icon": "network",
+      "color": "#285d61",
       "complete": false
     },
     {
       "id": 18,
-      "title": "Language & Culture",
-      "icon": "book",
-      "color": "#544075",
+      "worldId": "W18",
+      "title": "Privacy & Reputation",
+      "cardCount": 27,
+      "icon": "shield",
+      "color": "#43516e",
       "complete": false
     },
     {
       "id": 19,
-      "title": "Art & Creativity",
-      "icon": "spark",
-      "color": "#803d63",
+      "worldId": "W19",
+      "title": "Voices We Ignore",
+      "cardCount": 34,
+      "icon": "voice",
+      "color": "#6e3f56",
       "complete": false
     },
     {
       "id": 20,
-      "title": "Education & Learning",
-      "icon": "book",
-      "color": "#25546b",
+      "worldId": "W20",
+      "title": "What Makes Us Feel Secure?",
+      "cardCount": 25,
+      "icon": "shield",
+      "color": "#3b5155",
       "complete": false
     },
     {
       "id": 21,
-      "title": "Science & Discovery",
-      "icon": "atom",
-      "color": "#216865",
+      "worldId": "W21",
+      "title": "Wisdom Across Generations",
+      "cardCount": 24,
+      "icon": "book",
+      "color": "#65502f",
       "complete": false
     },
     {
       "id": 22,
-      "title": "Artificial Intelligence",
-      "icon": "chip",
-      "color": "#333b77",
+      "worldId": "W22",
+      "title": "Influence & Responsibility",
+      "cardCount": 25,
+      "icon": "network",
+      "color": "#3c457a",
       "complete": false
     },
     {
       "id": 23,
-      "title": "Robotics & Technology",
-      "icon": "chip",
-      "color": "#29476b",
+      "worldId": "W23",
+      "title": "Conviction Under Pressure",
+      "cardCount": 48,
+      "icon": "shield",
+      "color": "#673c49",
       "complete": false
     },
     {
       "id": 24,
-      "title": "Systems & Interconnection",
-      "icon": "network",
-      "color": "#23564e",
+      "worldId": "W24",
+      "title": "Truth & Second Chances",
+      "cardCount": 39,
+      "icon": "spark",
+      "color": "#28605b",
       "complete": false
     },
     {
       "id": 25,
-      "title": "Economics & Society",
-      "icon": "chart",
-      "color": "#56532e",
+      "worldId": "W25",
+      "title": "Disagreement & Restraint",
+      "cardCount": 47,
+      "icon": "balance",
+      "color": "#4a466b",
       "complete": false
     },
     {
       "id": 26,
-      "title": "Collective Intelligence",
-      "icon": "network",
-      "color": "#3a5368",
+      "worldId": "W26",
+      "title": "Respect & Social Harmony",
+      "cardCount": 44,
+      "icon": "heart",
+      "color": "#385a48",
       "complete": false
     },
     {
       "id": 27,
-      "title": "Sustainable Future",
+      "worldId": "W27",
+      "title": "The Balance of Nature",
+      "cardCount": 53,
       "icon": "leaf",
-      "color": "#3b6338",
+      "color": "#315d3b",
       "complete": false
     },
     {
       "id": 28,
-      "title": "Future of Humanity",
-      "icon": "orbit",
-      "color": "#473669",
+      "worldId": "W28",
+      "title": "Private Words & Public Trust",
+      "cardCount": 43,
+      "icon": "shield",
+      "color": "#384c63",
       "complete": false
     },
     {
       "id": 29,
-      "title": "Existence & Meaning",
-      "icon": "spark",
-      "color": "#614832",
+      "worldId": "W29",
+      "title": "Life, Death & Conscience",
+      "cardCount": 58,
+      "icon": "heart",
+      "color": "#503f54",
       "complete": false
     },
     {
       "id": 30,
-      "title": "The Unanswered Questions",
-      "icon": "infinity",
-      "color": "#172c43",
+      "worldId": "W30",
+      "title": "Time, Wealth & What Matters",
+      "cardCount": 66,
+      "icon": "clock",
+      "color": "#584d34",
       "complete": false
     }
   ],
   "stories": [
     {
+      "id": "w01c1",
+      "cardId": "W01C1",
+      "world": 1,
+      "slot": 1,
+      "title": "How Do We Know We Are Going in the Right Direction?",
+      "subtitle": "What gratitude, compassion and the courage to seek guidance can teach us about living well.",
+      "summary": "A reflection on gratitude, compassion, accountability and the humility to seek direction.",
+      "file": "data/stories/w01c1.json",
+      "color": "#16454d",
+      "icon": "compass",
+      "tags": [
+        "Gratitude",
+        "Compassion",
+        "Guidance",
+        "Responsibility"
+      ],
+      "relatedWorlds": []
+    },
+    {
+      "id": "w01c2",
+      "cardId": "W01C2",
+      "world": 1,
+      "slot": 2,
+      "title": "The Willingness to Be Guided",
+      "subtitle": "Why the same knowledge can change one life and leave another untouched",
+      "summary": "An exploration of receptiveness, evidence, confirmation bias and turning understanding into action.",
+      "file": "data/stories/w01c2.json",
+      "color": "#39486a",
+      "icon": "lighthouse",
+      "tags": [
+        "Guidance",
+        "Understanding",
+        "Evidence",
+        "Confirmation bias"
+      ],
+      "relatedWorlds": []
+    }
+  ],
+  "extras": [],
+  "legacyStories": [
+    {
       "id": "discovery-0001",
       "world": 1,
       "slot": 1,
       "title": "The Infinite Pursuit of Understanding",
-      "subtitle": "From Quantum Reality to Human Consciousness",
-      "summary": "An exploration of existence, interconnection, truth, uncertainty and our shared responsibility to humanity.",
       "file": "data/stories/discovery-0001.json",
-      "color": "#16454d",
-      "icon": "atom",
-      "tags": [
-        "Quantum reality",
-        "Consciousness",
-        "Philosophy",
-        "Science",
-        "Humanity"
-      ],
-      "relatedWorlds": [
-        2,
-        10,
-        15,
-        16,
-        21,
-        22
-      ]
+      "legacy": true
     },
     {
       "id": "discovery-0002",
       "world": 1,
       "slot": 2,
       "title": "What We Are Willing to See",
-      "subtitle": "Seven Reflections on Guidance and the Quantum World",
-      "summary": "Seven reflections on how we recognise guidance, question assumptions, reconsider decisions and turn understanding into action.",
       "file": "data/stories/discovery-0002.json",
-      "color": "#39486A",
-      "icon": "spark",
-      "tags": [
-        "Quantum world",
-        "Guidance",
-        "Reflection",
-        "Understanding",
-        "Intellectual humility"
-      ],
-      "relatedWorlds": [
-        10,
-        13,
-        15,
-        16,
-        21,
-        29
-      ]
+      "legacy": true
     }
-  ],
-  "extras": []
+  ]
 }

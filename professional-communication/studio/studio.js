@@ -9,7 +9,7 @@ let listeningPrefs={};
 try{listeningPrefs=JSON.parse(localStorage.getItem(settingsKey))||{};}catch{}
 function rememberListening(field){try{const current=JSON.parse(localStorage.getItem(settingsKey))||{};localStorage.setItem(settingsKey,JSON.stringify({...current,[field]:listeningPrefs[field]}));}catch{}}
 function stop(){
-  ++speechRun; speechMode=''; activeGroup=null; activeUtterance=null;
+  ++speechRun; speechMode='';window.HPPlaybackWake?.set("communication-studio",false); activeGroup=null; activeUtterance=null;
   if(synth)synth.cancel();
   if($('speech-stop'))$('speech-stop').disabled=true;
   if($('speech-count'))$('speech-count').textContent='Ready';
@@ -59,7 +59,7 @@ function playListening(groupMode){
   if(!Number.isInteger(each)||each<1||each>100){$('status').textContent='Enter 1–100 sentence repetitions.';return;}
   stop();const token=speechRun;const list=groupMode?all.filter(s=>s.group===all[pos].group):[all[pos]];
   const rate=Number($('speed').value)||1;const voice=synth.getVoices().find(v=>v.voiceURI===$('speech-voice').value)||synth.getVoices().find(v=>/^en[-_]US$/i.test(v.lang)&&/^Microsoft Brian Online \(Natural\)(?:$|\s*-)/i.test(v.name))||synth.getVoices().find(v=>/^en[-_]GB$/i.test(v.lang))||synth.getVoices().find(v=>/^en(?:[-_]|$)/i.test(v.lang));
-  speechMode=scope;activeGroup=groupMode?list[0].group:null;$('speech-stop').disabled=false;
+  speechMode=scope;window.HPPlaybackWake?.set("communication-studio",true);activeGroup=groupMode?list[0].group:null;$('speech-stop').disabled=false;
   if(groupMode){reviewing=false;hidden=false;}
   let index=0,round=1,repeat=1;
   function next(){

@@ -15,3 +15,46 @@ if(!window.HP_HOPE_STORIES.some(x=>x.href==='puncture/index.html'))window.HP_HOP
 // Former Human Discovery readings, appended in original order.
 if(!window.HP_HOPE_STORIES.some(x=>x.href==="discoveries.html#story/discovery-0001"))window.HP_HOPE_STORIES.push({"lang": "en", "edition": "English · Reflection & Understanding", "title": "The Infinite Pursuit of Understanding", "subtitle": "From Quantum Reality to Human Consciousness", "image": "discovery-0001-cover.svg", "href": "discoveries.html#story/discovery-0001", "cta": "Read, listen and reflect", "description": "Explore existence, interconnection, evidence and our shared responsibility to humanity."});
 if(!window.HP_HOPE_STORIES.some(x=>x.href==="discoveries.html#story/discovery-0002"))window.HP_HOPE_STORIES.push({"lang": "en", "edition": "English · Reflection & Understanding", "title": "What We Are Willing to See", "subtitle": "Seven Reflections on Guidance and the Quantum World", "image": "discovery-0002-cover.svg", "href": "discoveries.html#story/discovery-0002", "cta": "Read, listen and reflect", "description": "Seven reflections on recognising guidance, questioning assumptions and turning understanding into action."});
+// Two bilingual Hope & Action readings, pinned at the top.
+window.HP_HOPE_STORIES.unshift(...[
+  {
+    "lang": "en",
+    "edition": "English \u00b7 16 December 2026",
+    "title": "A Life, A Dream, A Sudden Goodbye",
+    "subtitle": "Life Is Precious. Make It Meaningful.",
+    "image": "stories/a-life-a-dream-cover.svg",
+    "href": "stories.html?story=a-life-a-dream&lang=en",
+    "cta": "Read, listen and reflect",
+    "description": "A reflection on the preciousness of life, hope and our responsibility to one another."
+  },
+  {
+    "lang": "ur",
+    "edition": "\u0627\u0631\u062f\u0648 \u00b7 16 December 2026",
+    "title": "\u0627\u06cc\u06a9 \u0632\u0646\u062f\u06af\u06cc\u060c \u0627\u06cc\u06a9 \u062e\u0648\u0627\u0628\u060c \u0627\u0648\u0631 \u0627\u0686\u0627\u0646\u06a9 \u0627\u0644\u0648\u062f\u0627\u0639",
+    "subtitle": "\u0632\u0646\u062f\u06af\u06cc \u0627\u0646\u0645\u0648\u0644 \u06c1\u06d2\u060c \u0627\u0633\u06d2 \u0628\u0627\u0645\u0639\u0646\u06cc \u0628\u0646\u0627\u0626\u06cc\u06d2",
+    "image": "stories/a-life-a-dream-cover.svg",
+    "href": "stories.html?story=a-life-a-dream&lang=ur",
+    "cta": "\u067e\u0691\u06be\u06cc\u06ba\u060c \u0633\u0646\u06cc\u06ba \u0627\u0648\u0631 \u063a\u0648\u0631 \u06a9\u0631\u06cc\u06ba",
+    "description": "\u0632\u0646\u062f\u06af\u06cc \u06a9\u06cc \u0642\u062f\u0631\u060c \u0627\u0645\u06cc\u062f \u0627\u0648\u0631 \u062f\u0648\u0633\u0631\u0648\u06ba \u06a9\u06d2 \u0644\u06cc\u06d2 \u0628\u06be\u0644\u0627\u0626\u06cc \u06a9\u0627 \u067e\u06cc\u063a\u0627\u0645\u06d4"
+  },
+  {
+    "lang": "en",
+    "edition": "English \u00b7 16 December 2026",
+    "title": "One Empty Line",
+    "subtitle": "The Extraordinary Privilege of Being Human",
+    "image": "stories/one-empty-line-cover.svg",
+    "href": "stories.html?story=one-empty-line&lang=en",
+    "cta": "Read, listen and reflect",
+    "description": "A small software failure opens a question about human ability, gratitude and responsibility."
+  },
+  {
+    "lang": "ur",
+    "edition": "\u0627\u0631\u062f\u0648 \u00b7 16 December 2026",
+    "title": "\u0627\u06cc\u06a9 \u062e\u0627\u0644\u06cc \u0633\u0637\u0631",
+    "subtitle": "\u0627\u0646\u0633\u0627\u0646 \u06c1\u0648\u0646\u0627 \u06a9\u062a\u0646\u06cc \u0628\u0691\u06cc \u0646\u0639\u0645\u062a \u06c1\u06d2",
+    "image": "stories/one-empty-line-cover.svg",
+    "href": "stories.html?story=one-empty-line&lang=ur",
+    "cta": "\u067e\u0691\u06be\u06cc\u06ba\u060c \u0633\u0646\u06cc\u06ba \u0627\u0648\u0631 \u063a\u0648\u0631 \u06a9\u0631\u06cc\u06ba",
+    "description": "\u0627\u06cc\u06a9 \u062e\u0627\u0644\u06cc \u0633\u0637\u0631 \u0633\u06d2 \u0627\u0646\u0633\u0627\u0646\u06cc \u0635\u0644\u0627\u062d\u06cc\u062a\u0648\u06ba\u060c \u0634\u06a9\u0631 \u0627\u0648\u0631 \u0630\u0645\u06c1 \u062f\u0627\u0631\u06cc \u067e\u0631 \u063a\u0648\u0631\u06d4"
+  }
+]);

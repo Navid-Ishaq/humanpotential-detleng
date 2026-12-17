@@ -58,3 +58,26 @@ window.HP_HOPE_STORIES.unshift(...[
     "description": "\u0627\u06cc\u06a9 \u062e\u0627\u0644\u06cc \u0633\u0637\u0631 \u0633\u06d2 \u0627\u0646\u0633\u0627\u0646\u06cc \u0635\u0644\u0627\u062d\u06cc\u062a\u0648\u06ba\u060c \u0634\u06a9\u0631 \u0627\u0648\u0631 \u0630\u0645\u06c1 \u062f\u0627\u0631\u06cc \u067e\u0631 \u063a\u0648\u0631\u06d4"
   }
 ]);
+// The Court Within: newest bilingual reading first.
+window.HP_HOPE_STORIES.unshift(...[
+  {
+    "lang": "en",
+    "edition": "English \u00b7 17 December 2026",
+    "title": "The Court Within",
+    "subtitle": "Who are you when nobody is watching?",
+    "image": "stories/the-court-within-cover.svg",
+    "href": "stories.html?story=the-court-within&lang=en",
+    "cta": "Read, listen and reflect",
+    "description": "A reflection on conscience, justice, responsibility and the courage to change."
+  },
+  {
+    "lang": "ur",
+    "edition": "\u0627\u0631\u062f\u0648 \u00b7 \u06f1\u06f7 \u062f\u0633\u0645\u0628\u0631 \u06f2\u06f0\u06f2\u06f6",
+    "title": "\u0636\u0645\u06cc\u0631 \u06a9\u06cc \u0639\u062f\u0627\u0644\u062a",
+    "subtitle": "\u062c\u0628 \u06a9\u0648\u0626\u06cc \u0646\u06c1\u06cc\u06ba \u062f\u06cc\u06a9\u06be \u0631\u06c1\u0627 \u06c1\u0648\u062a\u0627 \u062a\u0648 \u0622\u067e \u06a9\u0648\u0646 \u06c1\u0648\u062a\u06d2 \u06c1\u06cc\u06ba\u061f",
+    "image": "stories/the-court-within-cover.svg",
+    "href": "stories.html?story=the-court-within&lang=ur",
+    "cta": "\u067e\u0691\u06be\u06cc\u06ba\u060c \u0633\u0646\u06cc\u06ba \u0627\u0648\u0631 \u063a\u0648\u0631 \u06a9\u0631\u06cc\u06ba",
+    "description": "\u0636\u0645\u06cc\u0631\u060c \u0627\u0646\u0635\u0627\u0641\u060c \u0630\u0645\u06c1 \u062f\u0627\u0631\u06cc \u0627\u0648\u0631 \u0627\u067e\u0646\u06d2 \u06a9\u0631\u062f\u0627\u0631 \u06a9\u0648 \u0628\u062f\u0644\u0646\u06d2 \u06a9\u06cc \u06c1\u0645\u062a \u067e\u0631 \u0627\u06cc\u06a9 \u0641\u06a9\u0631\u06cc \u062a\u062d\u0631\u06cc\u0631\u06d4"
+  }
+]);

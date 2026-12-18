@@ -1,0 +1,2193 @@
+{
+  "leadership-in-a-changing-world": {
+    "en": {
+      "title": "Leadership in a Changing World",
+      "language": "en",
+      "id": "leadership-in-a-changing-world-en",
+      "lines": [
+        {
+          "text": "Leadership in a Changing World",
+          "heading": true,
+          "chapter": "Leadership in a Changing World"
+        },
+        {
+          "text": "When work changes, how do we help people grow?",
+          "heading": true,
+          "chapter": "Leadership in a Changing World"
+        },
+        {
+          "text": "A changing economy and a new understanding of leadership",
+          "heading": false,
+          "chapter": "Leadership in a Changing World"
+        },
+        {
+          "text": "The first question a leader asks",
+          "heading": true,
+          "chapter": "The first question a leader asks"
+        },
+        {
+          "text": "It is nine in the morning.",
+          "heading": false,
+          "chapter": "The first question a leader asks"
+        },
+        {
+          "text": "A class is about to begin.",
+          "heading": false,
+          "chapter": "The first question a leader asks"
+        },
+        {
+          "text": "The new learning system shows a row of empty seats, yet the teacher’s phone is full of messages from students waiting to join.",
+          "heading": false,
+          "chapter": "The first question a leader asks"
+        },
+        {
+          "text": "The manager picks up the phone.",
+          "heading": false,
+          "chapter": "The first question a leader asks"
+        },
+        {
+          "text": "There are two ways to start this conversation.",
+          "heading": false,
+          "chapter": "The first question a leader asks"
+        },
+        {
+          "text": "“Why haven’t you started the class?”",
+          "heading": false,
+          "chapter": "The first question a leader asks"
+        },
+        {
+          "text": "“What happens when a student tries to join?”",
+          "heading": false,
+          "chapter": "The first question a leader asks"
+        },
+        {
+          "text": "Both questions come from the same concern.",
+          "heading": false,
+          "chapter": "The first question a leader asks"
+        },
+        {
+          "text": "Only one invites the teacher to show us what is going wrong.",
+          "heading": false,
+          "chapter": "The first question a leader asks"
+        },
+        {
+          "text": "The way we work, learn and stay in touch has changed.",
+          "heading": false,
+          "chapter": "The first question a leader asks"
+        },
+        {
+          "text": "A phone now puts books, courses and people from around the world within reach.",
+          "heading": false,
+          "chapter": "The first question a leader asks"
+        },
+        {
+          "text": "Even a small business can use tools that once required a large office and a specialist team.",
+          "heading": false,
+          "chapter": "The first question a leader asks"
+        },
+        {
+          "text": "As our tools change, the questions we ask each other matter more than ever.",
+          "heading": false,
+          "chapter": "The first question a leader asks"
+        },
+        {
+          "text": "The speed of change",
+          "heading": true,
+          "chapter": "The speed of change"
+        },
+        {
+          "text": "Think of someone who started work keeping records in a notebook.",
+          "heading": false,
+          "chapter": "The speed of change"
+        },
+        {
+          "text": "During one career, they may have moved to spreadsheets, shared online records and now an AI assistant that drafts a report in seconds.",
+          "heading": false,
+          "chapter": "The speed of change"
+        },
+        {
+          "text": "Each step asks something new of the person doing the work.",
+          "heading": false,
+          "chapter": "The speed of change"
+        },
+        {
+          "text": "Once the report writes itself, spotting a missing payment or an unusual figure becomes a particularly valuable skill.",
+          "heading": false,
+          "chapter": "The speed of change"
+        },
+        {
+          "text": "A team needs time to practise.",
+          "heading": false,
+          "chapter": "The speed of change"
+        },
+        {
+          "text": "Give two colleagues the same task, let one try a new method and ask them to compare the results.",
+          "heading": false,
+          "chapter": "The speed of change"
+        },
+        {
+          "text": "What was faster?",
+          "heading": false,
+          "chapter": "The speed of change"
+        },
+        {
+          "text": "Where did mistakes appear?",
+          "heading": false,
+          "chapter": "The speed of change"
+        },
+        {
+          "text": "What should they keep from the old way?",
+          "heading": false,
+          "chapter": "The speed of change"
+        },
+        {
+          "text": "A useful sentence for any leader is “I don’t know yet.",
+          "heading": false,
+          "chapter": "The speed of change"
+        },
+        {
+          "text": "Let’s find out together.”",
+          "heading": false,
+          "chapter": "The speed of change"
+        },
+        {
+          "text": "From the industrial age to the knowledge age",
+          "heading": true,
+          "chapter": "From the industrial age to the knowledge age"
+        },
+        {
+          "text": "For a factory owner, better machinery, reliable supplies, skilled workers and money to invest can make a real difference.",
+          "heading": false,
+          "chapter": "From the industrial age to the knowledge age"
+        },
+        {
+          "text": "They still do.",
+          "heading": false,
+          "chapter": "From the industrial age to the knowledge age"
+        },
+        {
+          "text": "Now consider two workshops with the same machines.",
+          "heading": false,
+          "chapter": "From the industrial age to the knowledge age"
+        },
+        {
+          "text": "One keeps a record of every fault and asks operators what happened just before each breakdown.",
+          "heading": false,
+          "chapter": "From the industrial age to the knowledge age"
+        },
+        {
+          "text": "The other repairs each machine and moves on.",
+          "heading": false,
+          "chapter": "From the industrial age to the knowledge age"
+        },
+        {
+          "text": "After a few weeks, the first team notices that one machine overheats after a particular change of material.",
+          "heading": false,
+          "chapter": "From the industrial age to the knowledge age"
+        },
+        {
+          "text": "They adjust the process and avoid another long delay.",
+          "heading": false,
+          "chapter": "From the industrial age to the knowledge age"
+        },
+        {
+          "text": "That is the knowledge economy at work.",
+          "heading": false,
+          "chapter": "From the industrial age to the knowledge age"
+        },
+        {
+          "text": "People turn observations into better decisions.",
+          "heading": false,
+          "chapter": "From the industrial age to the knowledge age"
+        },
+        {
+          "text": "A small software team can take that same insight, build a tool and share it with workshops across the world.",
+          "heading": false,
+          "chapter": "From the industrial age to the knowledge age"
+        },
+        {
+          "text": "What has your team learned this month that could save someone a day next month?",
+          "heading": false,
+          "chapter": "From the industrial age to the knowledge age"
+        },
+        {
+          "text": "Knowledge as an asset",
+          "heading": true,
+          "chapter": "Knowledge as an asset"
+        },
+        {
+          "text": "A programmer can sell a piece of software and still have the skill to build the next one.",
+          "heading": false,
+          "chapter": "Knowledge as an asset"
+        },
+        {
+          "text": "A consultant draws on experience from one project to ask better questions on another.",
+          "heading": false,
+          "chapter": "Knowledge as an asset"
+        },
+        {
+          "text": "A teacher may explain the same idea to a hundred people.",
+          "heading": false,
+          "chapter": "Knowledge as an asset"
+        },
+        {
+          "text": "Then one student asks a question that makes the teacher see it in a new way.",
+          "heading": false,
+          "chapter": "Knowledge as an asset"
+        },
+        {
+          "text": "Imagine a driving instructor explaining a difficult junction.",
+          "heading": false,
+          "chapter": "Knowledge as an asset"
+        },
+        {
+          "text": "A learner draws the route as they understood it.",
+          "heading": false,
+          "chapter": "Knowledge as an asset"
+        },
+        {
+          "text": "The drawing shows exactly where the explanation became confusing.",
+          "heading": false,
+          "chapter": "Knowledge as an asset"
+        },
+        {
+          "text": "Next time, the teacher starts with that drawing.",
+          "heading": false,
+          "chapter": "Knowledge as an asset"
+        },
+        {
+          "text": "That single conversation can become a diagram, a short video or a practice question.",
+          "heading": false,
+          "chapter": "Knowledge as an asset"
+        },
+        {
+          "text": "Each can help the next group of learners.",
+          "heading": false,
+          "chapter": "Knowledge as an asset"
+        },
+        {
+          "text": "Some of the most valuable things we learn come from trying to teach someone else.",
+          "heading": false,
+          "chapter": "Knowledge as an asset"
+        },
+        {
+          "text": "The knowledge worker",
+          "heading": true,
+          "chapter": "The knowledge worker"
+        },
+        {
+          "text": "When people leave a job, the equipment usually stays behind.",
+          "heading": false,
+          "chapter": "The knowledge worker"
+        },
+        {
+          "text": "The judgement they developed through years of practice goes with them.",
+          "heading": false,
+          "chapter": "The knowledge worker"
+        },
+        {
+          "text": "That is true of a designer, a teacher, a programmer or a financial analyst.",
+          "heading": false,
+          "chapter": "The knowledge worker"
+        },
+        {
+          "text": "It is also true of a driver who can read traffic patterns and a receptionist who can tell when a caller needs extra help.",
+          "heading": false,
+          "chapter": "The knowledge worker"
+        },
+        {
+          "text": "A leader can draw on this experience by asking the person closest to the work to explain a difficult case.",
+          "heading": false,
+          "chapter": "The knowledge worker"
+        },
+        {
+          "text": "Give them the information they need, agree on the result and make clear when to ask for help.",
+          "heading": false,
+          "chapter": "The knowledge worker"
+        },
+        {
+          "text": "If every decision still has to wait for a manager, years of experience can sit unused while the customer waits.",
+          "heading": false,
+          "chapter": "The knowledge worker"
+        },
+        {
+          "text": "Before changing a job, spend an hour with the person who does it.",
+          "heading": false,
+          "chapter": "The knowledge worker"
+        },
+        {
+          "text": "The service economy",
+          "heading": true,
+          "chapter": "The service economy"
+        },
+        {
+          "text": "In education, healthcare, transport, banking, tourism and software, people pay for help with something that matters to them.",
+          "heading": false,
+          "chapter": "The service economy"
+        },
+        {
+          "text": "To understand the value of a service, follow the person all the way to their goal.",
+          "heading": false,
+          "chapter": "The service economy"
+        },
+        {
+          "text": "A learner preparing for a professional driving exam may already have the handbook.",
+          "heading": false,
+          "chapter": "The service economy"
+        },
+        {
+          "text": "What they need is someone who can explain a difficult rule in familiar words and give them a chance to practise.",
+          "heading": false,
+          "chapter": "The service economy"
+        },
+        {
+          "text": "Suppose a learner keeps choosing the wrong answer in Spanish.",
+          "heading": false,
+          "chapter": "The service economy"
+        },
+        {
+          "text": "Ask them to explain the situation in their own language.",
+          "heading": false,
+          "chapter": "The service economy"
+        },
+        {
+          "text": "They may understand the rule perfectly and be struggling with a single word in the question.",
+          "heading": false,
+          "chapter": "The service economy"
+        },
+        {
+          "text": "A short vocabulary lesson may help more than another full practice test.",
+          "heading": false,
+          "chapter": "The service economy"
+        },
+        {
+          "text": "Good service begins when we find out what the person actually needs.",
+          "heading": false,
+          "chapter": "The service economy"
+        },
+        {
+          "text": "The experience economy",
+          "heading": true,
+          "chapter": "The experience economy"
+        },
+        {
+          "text": "Two training centres charge the same fee and teach the same course.",
+          "heading": false,
+          "chapter": "The experience economy"
+        },
+        {
+          "text": "A learner misses a class because a shift at work changes unexpectedly.",
+          "heading": false,
+          "chapter": "The experience economy"
+        },
+        {
+          "text": "The first centre sends a link to the course library.",
+          "heading": false,
+          "chapter": "The experience economy"
+        },
+        {
+          "text": "The second sends the link and adds a short note.",
+          "heading": false,
+          "chapter": "The experience economy"
+        },
+        {
+          "text": "“Start at minute twelve.",
+          "heading": false,
+          "chapter": "The experience economy"
+        },
+        {
+          "text": "We practised two junctions today.",
+          "heading": false,
+          "chapter": "The experience economy"
+        },
+        {
+          "text": "Try questions four and five, and send me the one that gives you trouble.”",
+          "heading": false,
+          "chapter": "The experience economy"
+        },
+        {
+          "text": "The learner now knows where to start, how much to do and whom to ask.",
+          "heading": false,
+          "chapter": "The experience economy"
+        },
+        {
+          "text": "That small note saves time and makes it easier to come back after missing a lesson.",
+          "heading": false,
+          "chapter": "The experience economy"
+        },
+        {
+          "text": "Employees notice the same things.",
+          "heading": false,
+          "chapter": "The experience economy"
+        },
+        {
+          "text": "A clear answer, an honest update and a promise kept tell them what it feels like to work here.",
+          "heading": false,
+          "chapter": "The experience economy"
+        },
+        {
+          "text": "Think of the last person who asked you for help.",
+          "heading": false,
+          "chapter": "The experience economy"
+        },
+        {
+          "text": "Did they leave knowing what to do next?",
+          "heading": false,
+          "chapter": "The experience economy"
+        },
+        {
+          "text": "How small organisations grow quickly",
+          "heading": true,
+          "chapter": "How small organisations grow quickly"
+        },
+        {
+          "text": "A teacher has room for thirty people.",
+          "heading": false,
+          "chapter": "How small organisations grow quickly"
+        },
+        {
+          "text": "A recorded lesson can reach hundreds more.",
+          "heading": false,
+          "chapter": "How small organisations grow quickly"
+        },
+        {
+          "text": "A quiz can give each learner immediate feedback, even when the teacher is asleep.",
+          "heading": false,
+          "chapter": "How small organisations grow quickly"
+        },
+        {
+          "text": "This helps explain the appeal of what people call exponential organisations.",
+          "heading": false,
+          "chapter": "How small organisations grow quickly"
+        },
+        {
+          "text": "A small team can use technology, shared knowledge and wider networks to reach far more people than its size might suggest.",
+          "heading": false,
+          "chapter": "How small organisations grow quickly"
+        },
+        {
+          "text": "But imagine that each of those learners now sends a question.",
+          "heading": false,
+          "chapter": "How small organisations grow quickly"
+        },
+        {
+          "text": "Who will answer?",
+          "heading": false,
+          "chapter": "How small organisations grow quickly"
+        },
+        {
+          "text": "How long will they wait?",
+          "heading": false,
+          "chapter": "How small organisations grow quickly"
+        },
+        {
+          "text": "What happens when the exam rules change and the recording needs an update?",
+          "heading": false,
+          "chapter": "How small organisations grow quickly"
+        },
+        {
+          "text": "A team that wants to grow can start with one clear goal.",
+          "heading": false,
+          "chapter": "How small organisations grow quickly"
+        },
+        {
+          "text": "Test a new lesson with a small group.",
+          "heading": false,
+          "chapter": "How small organisations grow quickly"
+        },
+        {
+          "text": "Compare notes, fix common problems and name someone to keep the lesson up to date.",
+          "heading": false,
+          "chapter": "How small organisations grow quickly"
+        },
+        {
+          "text": "Expand when learners can still get help in good time.",
+          "heading": false,
+          "chapter": "How small organisations grow quickly"
+        },
+        {
+          "text": "When more people arrive, can we still keep the promise we made to the first person?",
+          "heading": false,
+          "chapter": "How small organisations grow quickly"
+        },
+        {
+          "text": "Flexible organisations",
+          "heading": true,
+          "chapter": "Flexible organisations"
+        },
+        {
+          "text": "Some decisions deserve a second opinion.",
+          "heading": false,
+          "chapter": "Flexible organisations"
+        },
+        {
+          "text": "Others lose their value if they arrive too late.",
+          "heading": false,
+          "chapter": "Flexible organisations"
+        },
+        {
+          "text": "A teacher should know which is which before a class runs into trouble.",
+          "heading": false,
+          "chapter": "Flexible organisations"
+        },
+        {
+          "text": "For example, the teacher could be free to arrange a catch-up session, while a change to the exam fee still needs approval.",
+          "heading": false,
+          "chapter": "Flexible organisations"
+        },
+        {
+          "text": "Everyone can work with confidence when five questions have clear answers.",
+          "heading": false,
+          "chapter": "Flexible organisations"
+        },
+        {
+          "text": "1.",
+          "heading": false,
+          "chapter": "Flexible organisations"
+        },
+        {
+          "text": "What am I responsible for?",
+          "heading": false,
+          "chapter": "Flexible organisations"
+        },
+        {
+          "text": "2.",
+          "heading": false,
+          "chapter": "Flexible organisations"
+        },
+        {
+          "text": "Which decisions can I make myself?",
+          "heading": false,
+          "chapter": "Flexible organisations"
+        },
+        {
+          "text": "3.",
+          "heading": false,
+          "chapter": "Flexible organisations"
+        },
+        {
+          "text": "Who else needs to be involved?",
+          "heading": false,
+          "chapter": "Flexible organisations"
+        },
+        {
+          "text": "4.",
+          "heading": false,
+          "chapter": "Flexible organisations"
+        },
+        {
+          "text": "What information should guide my decision?",
+          "heading": false,
+          "chapter": "Flexible organisations"
+        },
+        {
+          "text": "5.",
+          "heading": false,
+          "chapter": "Flexible organisations"
+        },
+        {
+          "text": "Who will check the result and put things right if needed?",
+          "heading": false,
+          "chapter": "Flexible organisations"
+        },
+        {
+          "text": "Give people the information, time and authority they need to carry the responsibility you give them.",
+          "heading": false,
+          "chapter": "Flexible organisations"
+        },
+        {
+          "text": "Leadership in the new world",
+          "heading": true,
+          "chapter": "Leadership in the new world"
+        },
+        {
+          "text": "Let’s return to the empty classroom.",
+          "heading": false,
+          "chapter": "Leadership in the new world"
+        },
+        {
+          "text": "The manager asks the teacher to try joining from a student’s phone.",
+          "heading": false,
+          "chapter": "Leadership in the new world"
+        },
+        {
+          "text": "The link opens a sign-in page, then sends the learner back to the same page.",
+          "heading": false,
+          "chapter": "Leadership in the new world"
+        },
+        {
+          "text": "The teacher opens a backup room.",
+          "heading": false,
+          "chapter": "Leadership in the new world"
+        },
+        {
+          "text": "A colleague sends the new link to the class.",
+          "heading": false,
+          "chapter": "Leadership in the new world"
+        },
+        {
+          "text": "A third person checks the original link and follows up with anyone still missing.",
+          "heading": false,
+          "chapter": "Leadership in the new world"
+        },
+        {
+          "text": "Later, the manager asks what the team can do before tomorrow’s class.",
+          "heading": false,
+          "chapter": "Leadership in the new world"
+        },
+        {
+          "text": "They agree to test the link on a phone and a computer, and to keep the backup within reach.",
+          "heading": false,
+          "chapter": "Leadership in the new world"
+        },
+        {
+          "text": "The manager still expects classes to start on time.",
+          "heading": false,
+          "chapter": "Leadership in the new world"
+        },
+        {
+          "text": "Now the team has a practical way to make that happen and knows who will check.",
+          "heading": false,
+          "chapter": "Leadership in the new world"
+        },
+        {
+          "text": "The first question helped the team find the problem.",
+          "heading": false,
+          "chapter": "Leadership in the new world"
+        },
+        {
+          "text": "The next one helped them prevent it.",
+          "heading": false,
+          "chapter": "Leadership in the new world"
+        },
+        {
+          "text": "Leadership in the age of AI",
+          "heading": true,
+          "chapter": "Leadership in the age of AI"
+        },
+        {
+          "text": "Imagine giving every teacher an AI assistant.",
+          "heading": false,
+          "chapter": "Leadership in the age of AI"
+        },
+        {
+          "text": "On Monday each person gets a login.",
+          "heading": false,
+          "chapter": "Leadership in the age of AI"
+        },
+        {
+          "text": "By Friday some have made lesson plans, some have tried it once and others are unsure what they may share.",
+          "heading": false,
+          "chapter": "Leadership in the age of AI"
+        },
+        {
+          "text": "Start with a task everyone recognises.",
+          "heading": false,
+          "chapter": "Leadership in the age of AI"
+        },
+        {
+          "text": "Give the assistant a fictional exam question and ask for an explanation in everyday language.",
+          "heading": false,
+          "chapter": "Leadership in the age of AI"
+        },
+        {
+          "text": "Compare the draft with the original rule.",
+          "heading": false,
+          "chapter": "Leadership in the age of AI"
+        },
+        {
+          "text": "Did it leave out an exception?",
+          "heading": false,
+          "chapter": "Leadership in the age of AI"
+        },
+        {
+          "text": "Did the translation change the meaning?",
+          "heading": false,
+          "chapter": "Leadership in the age of AI"
+        },
+        {
+          "text": "Agree on what information stays private, who checks the draft and who decides it is ready for learners.",
+          "heading": false,
+          "chapter": "Leadership in the age of AI"
+        },
+        {
+          "text": "Keep student details out of the exercise.",
+          "heading": false,
+          "chapter": "Leadership in the age of AI"
+        },
+        {
+          "text": "Count the time spent checking and correcting the answer.",
+          "heading": false,
+          "chapter": "Leadership in the age of AI"
+        },
+        {
+          "text": "Then give the teachers a new example to try on their own.",
+          "heading": false,
+          "chapter": "Leadership in the age of AI"
+        },
+        {
+          "text": "Ask them to explain when they would choose a different method.",
+          "heading": false,
+          "chapter": "Leadership in the age of AI"
+        },
+        {
+          "text": "The real test comes when someone can choose a useful task, check the result and teach a colleague how to do it.",
+          "heading": false,
+          "chapter": "Leadership in the age of AI"
+        },
+        {
+          "text": "Helping others grow",
+          "heading": true,
+          "chapter": "Helping others grow"
+        },
+        {
+          "text": "A quiet member of the team has a habit of drawing little diagrams during meetings.",
+          "heading": false,
+          "chapter": "Helping others grow"
+        },
+        {
+          "text": "One day a colleague sees a sketch and says, “That explains the whole problem.",
+          "heading": false,
+          "chapter": "Helping others grow"
+        },
+        {
+          "text": "Could you show the others?”",
+          "heading": false,
+          "chapter": "Helping others grow"
+        },
+        {
+          "text": "This is how an ability can come to light.",
+          "heading": false,
+          "chapter": "Helping others grow"
+        },
+        {
+          "text": "Someone notices, offers an opportunity and gives the person time to prepare.",
+          "heading": false,
+          "chapter": "Helping others grow"
+        },
+        {
+          "text": "Start small.",
+          "heading": false,
+          "chapter": "Helping others grow"
+        },
+        {
+          "text": "Invite a colleague to lead part of a session.",
+          "heading": false,
+          "chapter": "Helping others grow"
+        },
+        {
+          "text": "Ask what support they would like.",
+          "heading": false,
+          "chapter": "Helping others grow"
+        },
+        {
+          "text": "Afterwards, tell them exactly what helped the group and let them choose one thing to improve.",
+          "heading": false,
+          "chapter": "Helping others grow"
+        },
+        {
+          "text": "When the manager takes a week off, can the team still make decisions, teach newcomers and help a customer in difficulty?",
+          "heading": false,
+          "chapter": "Helping others grow"
+        },
+        {
+          "text": "A leader leaves something lasting when other people can carry the work forward and help someone else learn it.",
+          "heading": false,
+          "chapter": "Helping others grow"
+        },
+        {
+          "text": "The human side of leadership",
+          "heading": true,
+          "chapter": "The human side of leadership"
+        },
+        {
+          "text": "People want to be heard, to have their effort recognised and to keep their dignity when something goes wrong.",
+          "heading": false,
+          "chapter": "The human side of leadership"
+        },
+        {
+          "text": "Think of the last time someone brought you bad news.",
+          "heading": false,
+          "chapter": "The human side of leadership"
+        },
+        {
+          "text": "What did you say in the first few seconds?",
+          "heading": false,
+          "chapter": "The human side of leadership"
+        },
+        {
+          "text": "Your reaction may influence how quickly they come to you next time.",
+          "heading": false,
+          "chapter": "The human side of leadership"
+        },
+        {
+          "text": "Try saying, “Thank you for telling me.",
+          "heading": false,
+          "chapter": "The human side of leadership"
+        },
+        {
+          "text": "Who is affected?",
+          "heading": false,
+          "chapter": "The human side of leadership"
+        },
+        {
+          "text": "What can we do for them now?”",
+          "heading": false,
+          "chapter": "The human side of leadership"
+        },
+        {
+          "text": "Once the immediate problem is under control, make time to discuss how it happened and what each person needs to do differently.",
+          "heading": false,
+          "chapter": "The human side of leadership"
+        },
+        {
+          "text": "There is one more question a leader can ask.",
+          "heading": false,
+          "chapter": "The human side of leadership"
+        },
+        {
+          "text": "“Was there anything in my instructions that made this harder for you?”",
+          "heading": false,
+          "chapter": "The human side of leadership"
+        },
+        {
+          "text": "Then give the other person time to answer.",
+          "heading": false,
+          "chapter": "The human side of leadership"
+        },
+        {
+          "text": "We learn a great deal about our leadership when people feel safe enough to tell us where we went wrong.",
+          "heading": false,
+          "chapter": "The human side of leadership"
+        },
+        {
+          "text": "The people who keep learning",
+          "heading": true,
+          "chapter": "The people who keep learning"
+        },
+        {
+          "text": "The following morning, the teacher tests the link a few minutes early.",
+          "heading": false,
+          "chapter": "The people who keep learning"
+        },
+        {
+          "text": "A student joins on a phone.",
+          "heading": false,
+          "chapter": "The people who keep learning"
+        },
+        {
+          "text": "“Can you hear me?”",
+          "heading": false,
+          "chapter": "The people who keep learning"
+        },
+        {
+          "text": "the teacher asks.",
+          "heading": false,
+          "chapter": "The people who keep learning"
+        },
+        {
+          "text": "“Yes, sir.",
+          "heading": false,
+          "chapter": "The people who keep learning"
+        },
+        {
+          "text": "Shall we start?”",
+          "heading": false,
+          "chapter": "The people who keep learning"
+        },
+        {
+          "text": "It is a small, ordinary moment.",
+          "heading": false,
+          "chapter": "The people who keep learning"
+        },
+        {
+          "text": "Behind it are people who listened to each other, shared what they knew and changed how they worked.",
+          "heading": false,
+          "chapter": "The people who keep learning"
+        },
+        {
+          "text": "As work changes, we will keep needing new skills and better tools.",
+          "heading": false,
+          "chapter": "The people who keep learning"
+        },
+        {
+          "text": "We will also need people who can admit a mistake, make a fair decision and help someone else take the next step.",
+          "heading": false,
+          "chapter": "The people who keep learning"
+        },
+        {
+          "text": "The purpose of leadership is to help people think more clearly, learn with confidence and achieve better results together.",
+          "heading": false,
+          "chapter": "The people who keep learning"
+        },
+        {
+          "text": "Ten questions for reflection",
+          "heading": true,
+          "chapter": "Ten questions for reflection"
+        },
+        {
+          "text": "1.",
+          "heading": false,
+          "chapter": "Ten questions for reflection"
+        },
+        {
+          "text": "What have I learned recently that changed how I work?",
+          "heading": false,
+          "chapter": "Ten questions for reflection"
+        },
+        {
+          "text": "2.",
+          "heading": false,
+          "chapter": "Ten questions for reflection"
+        },
+        {
+          "text": "Who could use something I already know?",
+          "heading": false,
+          "chapter": "Ten questions for reflection"
+        },
+        {
+          "text": "3.",
+          "heading": false,
+          "chapter": "Ten questions for reflection"
+        },
+        {
+          "text": "Which decision could I let a colleague make this week?",
+          "heading": false,
+          "chapter": "Ten questions for reflection"
+        },
+        {
+          "text": "4.",
+          "heading": false,
+          "chapter": "Ten questions for reflection"
+        },
+        {
+          "text": "Whose idea have I yet to hear?",
+          "heading": false,
+          "chapter": "Ten questions for reflection"
+        },
+        {
+          "text": "5.",
+          "heading": false,
+          "chapter": "Ten questions for reflection"
+        },
+        {
+          "text": "When someone speaks, am I listening or preparing my reply?",
+          "heading": false,
+          "chapter": "Ten questions for reflection"
+        },
+        {
+          "text": "6.",
+          "heading": false,
+          "chapter": "Ten questions for reflection"
+        },
+        {
+          "text": "Which repeated task could technology make easier?",
+          "heading": false,
+          "chapter": "Ten questions for reflection"
+        },
+        {
+          "text": "7.",
+          "heading": false,
+          "chapter": "Ten questions for reflection"
+        },
+        {
+          "text": "How could I use AI to help someone practise a skill?",
+          "heading": false,
+          "chapter": "Ten questions for reflection"
+        },
+        {
+          "text": "8.",
+          "heading": false,
+          "chapter": "Ten questions for reflection"
+        },
+        {
+          "text": "Can my team carry on when I am away?",
+          "heading": false,
+          "chapter": "Ten questions for reflection"
+        },
+        {
+          "text": "9.",
+          "heading": false,
+          "chapter": "Ten questions for reflection"
+        },
+        {
+          "text": "How do people feel after a difficult conversation with me?",
+          "heading": false,
+          "chapter": "Ten questions for reflection"
+        },
+        {
+          "text": "10.",
+          "heading": false,
+          "chapter": "Ten questions for reflection"
+        },
+        {
+          "text": "What will someone still be able to do because we worked together?",
+          "heading": false,
+          "chapter": "Ten questions for reflection"
+        },
+        {
+          "text": "A final thought",
+          "heading": true,
+          "chapter": "A final thought"
+        },
+        {
+          "text": "Technology can save us time.",
+          "heading": false,
+          "chapter": "A final thought"
+        },
+        {
+          "text": "Knowledge can deepen our understanding.",
+          "heading": false,
+          "chapter": "A final thought"
+        },
+        {
+          "text": "Experience can help us choose wisely.",
+          "heading": false,
+          "chapter": "A final thought"
+        },
+        {
+          "text": "AI can give us more ways to try an idea.",
+          "heading": false,
+          "chapter": "A final thought"
+        },
+        {
+          "text": "When the work takes less time, who will we finally have time to listen to?",
+          "heading": false,
+          "chapter": "A final thought"
+        }
+      ]
+    },
+    "ur": {
+      "title": "بدلتی دنیا میں قیادت",
+      "language": "ur",
+      "id": "leadership-in-a-changing-world-ur",
+      "lines": [
+        {
+          "text": "بدلتی دنیا میں قیادت",
+          "heading": true,
+          "chapter": "بدلتی دنیا میں قیادت"
+        },
+        {
+          "text": "کام بدل رہا ہے، ہم لوگوں کو آگے بڑھنے میں کیسے مدد دیں؟",
+          "heading": true,
+          "chapter": "بدلتی دنیا میں قیادت"
+        },
+        {
+          "text": "بدلتی دنیا، نئی معیشت اور قیادت کا نیا تصور",
+          "heading": false,
+          "chapter": "بدلتی دنیا میں قیادت"
+        },
+        {
+          "text": "لیڈر کا پہلا سوال",
+          "heading": true,
+          "chapter": "لیڈر کا پہلا سوال"
+        },
+        {
+          "text": "صبح کے نو بجے ہیں۔",
+          "heading": false,
+          "chapter": "لیڈر کا پہلا سوال"
+        },
+        {
+          "text": "کلاس شروع ہونے والی ہے۔",
+          "heading": false,
+          "chapter": "لیڈر کا پہلا سوال"
+        },
+        {
+          "text": "نئے سسٹم میں ایک بھی طالب علم نظر نہیں آ رہا۔",
+          "heading": false,
+          "chapter": "لیڈر کا پہلا سوال"
+        },
+        {
+          "text": "ادھر استاد کے فون پر ایک کے بعد ایک میسج آ رہا ہے۔",
+          "heading": false,
+          "chapter": "لیڈر کا پہلا سوال"
+        },
+        {
+          "text": "سب کلاس میں آنے کا انتظار کر رہے ہیں۔",
+          "heading": false,
+          "chapter": "لیڈر کا پہلا سوال"
+        },
+        {
+          "text": "منیجر فون اٹھاتا ہے۔",
+          "heading": false,
+          "chapter": "لیڈر کا پہلا سوال"
+        },
+        {
+          "text": "اب وہ دو طرح سے بات شروع کر سکتا ہے۔",
+          "heading": false,
+          "chapter": "لیڈر کا پہلا سوال"
+        },
+        {
+          "text": "’’آپ نے ابھی تک کلاس کیوں شروع نہیں کی؟‘‘",
+          "heading": false,
+          "chapter": "لیڈر کا پہلا سوال"
+        },
+        {
+          "text": "’’جب کوئی بچہ کلاس میں آنے کی کوشش کرتا ہے تو اس کی سکرین پر کیا آتا ہے؟‘‘",
+          "heading": false,
+          "chapter": "لیڈر کا پہلا سوال"
+        },
+        {
+          "text": "دونوں صورتوں میں فکر ایک ہی ہے کہ کلاس وقت پر شروع ہو۔",
+          "heading": false,
+          "chapter": "لیڈر کا پہلا سوال"
+        },
+        {
+          "text": "دوسرے سوال سے استاد کو موقع ملتا ہے کہ وہ اصل مسئلہ دکھا سکے۔",
+          "heading": false,
+          "chapter": "لیڈر کا پہلا سوال"
+        },
+        {
+          "text": "ہمارے کام کرنے، سیکھنے اور ایک دوسرے سے رابطے میں رہنے کے طریقے بدل گئے ہیں۔",
+          "heading": false,
+          "chapter": "لیڈر کا پہلا سوال"
+        },
+        {
+          "text": "آج ہم فون پر کتاب پڑھ سکتے ہیں، کورس کر سکتے ہیں اور کسی دوسرے ملک میں بیٹھے استاد سے بات کر سکتے ہیں۔",
+          "heading": false,
+          "chapter": "لیڈر کا پہلا سوال"
+        },
+        {
+          "text": "ایک چھوٹا سا کاروبار بھی اب بہت سے ایسے کام کر لیتا ہے جن کے لیے کبھی پورا دفتر چاہیے ہوتا تھا۔",
+          "heading": false,
+          "chapter": "لیڈر کا پہلا سوال"
+        },
+        {
+          "text": "کام کے طریقے بدل رہے ہیں۔",
+          "heading": false,
+          "chapter": "لیڈر کا پہلا سوال"
+        },
+        {
+          "text": "اب ہمیں یہ بھی سوچنا ہے کہ ہم ایک دوسرے سے بات کیسے کرتے ہیں۔",
+          "heading": false,
+          "chapter": "لیڈر کا پہلا سوال"
+        },
+        {
+          "text": "تبدیلی کی رفتار",
+          "heading": true,
+          "chapter": "تبدیلی کی رفتار"
+        },
+        {
+          "text": "کسی ایسے شخص کے بارے میں سوچیں جس نے کام شروع کیا تو حساب رجسٹر میں لکھتا تھا۔",
+          "heading": false,
+          "chapter": "تبدیلی کی رفتار"
+        },
+        {
+          "text": "پھر اس نے کمپیوٹر پر شیٹ بنانا سیکھی۔",
+          "heading": false,
+          "chapter": "تبدیلی کی رفتار"
+        },
+        {
+          "text": "اس کے بعد پوری ٹیم ایک ہی فائل پر کام کرنے لگی۔",
+          "heading": false,
+          "chapter": "تبدیلی کی رفتار"
+        },
+        {
+          "text": "اب اے آئی چند سیکنڈ میں اس کی رپورٹ کا پہلا مسودہ بنا دیتی ہے۔",
+          "heading": false,
+          "chapter": "تبدیلی کی رفتار"
+        },
+        {
+          "text": "ہر بار اسے کچھ نیا سیکھنا پڑا۔",
+          "heading": false,
+          "chapter": "تبدیلی کی رفتار"
+        },
+        {
+          "text": "اب رپورٹ تو جلدی بن جاتی ہے، مگر یہ دیکھنا بھی ضروری ہے کہ کہیں کسی کی ادائیگی رہ تو نہیں گئی یا کوئی رقم غلط تو نہیں لکھی ہوئی۔",
+          "heading": false,
+          "chapter": "تبدیلی کی رفتار"
+        },
+        {
+          "text": "ٹیم کو مشق کا وقت دیں۔",
+          "heading": false,
+          "chapter": "تبدیلی کی رفتار"
+        },
+        {
+          "text": "دو ساتھیوں کو ایک ہی کام دیں۔",
+          "heading": false,
+          "chapter": "تبدیلی کی رفتار"
+        },
+        {
+          "text": "ایک پرانے طریقے سے کرے، دوسرا نئے طریقے سے۔",
+          "heading": false,
+          "chapter": "تبدیلی کی رفتار"
+        },
+        {
+          "text": "پھر مل کر دیکھیں کہ وقت کہاں بچا، غلطی کہاں ہوئی اور پرانے طریقے کی کون سی بات اب بھی کام کی ہے۔",
+          "heading": false,
+          "chapter": "تبدیلی کی رفتار"
+        },
+        {
+          "text": "ایک اچھا لیڈر یہ بھی کہہ سکتا ہے، ’’یار، ابھی مجھے بھی نہیں پتا۔",
+          "heading": false,
+          "chapter": "تبدیلی کی رفتار"
+        },
+        {
+          "text": "آؤ، مل کر دیکھتے ہیں۔‘‘",
+          "heading": false,
+          "chapter": "تبدیلی کی رفتار"
+        },
+        {
+          "text": "کارخانوں سے کمپیوٹر تک کا سفر",
+          "heading": true,
+          "chapter": "کارخانوں سے کمپیوٹر تک کا سفر"
+        },
+        {
+          "text": "کارخانہ چلانے کے لیے اچھی مشینیں، وقت پر سامان، ہنر مند لوگ اور پیسہ پہلے بھی ضروری تھے اور آج بھی ہیں۔",
+          "heading": false,
+          "chapter": "کارخانوں سے کمپیوٹر تک کا سفر"
+        },
+        {
+          "text": "اب دو ورکشاپیں دیکھیں۔",
+          "heading": false,
+          "chapter": "کارخانوں سے کمپیوٹر تک کا سفر"
+        },
+        {
+          "text": "دونوں میں ایک جیسی مشینیں ہیں۔",
+          "heading": false,
+          "chapter": "کارخانوں سے کمپیوٹر تک کا سفر"
+        },
+        {
+          "text": "ایک جگہ جب مشین رکتی ہے تو خرابی لکھ لی جاتی ہے اور چلانے والے سے پوچھا جاتا ہے کہ اس سے ذرا پہلے کیا ہوا تھا۔",
+          "heading": false,
+          "chapter": "کارخانوں سے کمپیوٹر تک کا سفر"
+        },
+        {
+          "text": "دوسری جگہ مشین ٹھیک کر کے کام دوبارہ شروع کر دیا جاتا ہے۔",
+          "heading": false,
+          "chapter": "کارخانوں سے کمپیوٹر تک کا سفر"
+        },
+        {
+          "text": "چند ہفتوں بعد پہلی ٹیم کو پتا چلتا ہے کہ ایک خاص قسم کا سامان لگانے کے بعد مشین زیادہ گرم ہو جاتی ہے۔",
+          "heading": false,
+          "chapter": "کارخانوں سے کمپیوٹر تک کا سفر"
+        },
+        {
+          "text": "وہ کام کا طریقہ بدل لیتے ہیں اور اگلی بار کئی گھنٹے بچ جاتے ہیں۔",
+          "heading": false,
+          "chapter": "کارخانوں سے کمپیوٹر تک کا سفر"
+        },
+        {
+          "text": "یہ ہے کام میں علم کا فائدہ۔",
+          "heading": false,
+          "chapter": "کارخانوں سے کمپیوٹر تک کا سفر"
+        },
+        {
+          "text": "لوگوں نے روز کی چھوٹی چھوٹی باتیں نوٹ کیں اور ان سے ایک بہتر فیصلہ کر لیا۔",
+          "heading": false,
+          "chapter": "کارخانوں سے کمپیوٹر تک کا سفر"
+        },
+        {
+          "text": "اب سافٹ ویئر بنانے والی ایک چھوٹی سی ٹیم اسی سمجھ کو ایک پروگرام کی شکل دے سکتی ہے جو دوسرے ملکوں کی ورکشاپوں میں بھی کام آئے۔",
+          "heading": false,
+          "chapter": "کارخانوں سے کمپیوٹر تک کا سفر"
+        },
+        {
+          "text": "آپ کی ٹیم نے اس مہینے کیا سیکھا جس سے اگلے مہینے کسی کا پورا دن بچ سکتا ہے؟",
+          "heading": false,
+          "chapter": "کارخانوں سے کمپیوٹر تک کا سفر"
+        },
+        {
+          "text": "علم بھی ایک سرمایہ ہے",
+          "heading": true,
+          "chapter": "علم بھی ایک سرمایہ ہے"
+        },
+        {
+          "text": "ایک پروگرامر اپنا بنایا ہوا سافٹ ویئر بیچ دیتا ہے۔",
+          "heading": false,
+          "chapter": "علم بھی ایک سرمایہ ہے"
+        },
+        {
+          "text": "دوسرا سافٹ ویئر بنانے کا ہنر پھر بھی اس کے پاس رہتا ہے۔",
+          "heading": false,
+          "chapter": "علم بھی ایک سرمایہ ہے"
+        },
+        {
+          "text": "اسی طرح ایک مشیر پہلے کام سے جو سیکھتا ہے وہ اگلے کام میں اسے بہتر سوال پوچھنے میں مدد دیتا ہے۔",
+          "heading": false,
+          "chapter": "علم بھی ایک سرمایہ ہے"
+        },
+        {
+          "text": "ایک استاد سو بچوں کو ایک بات سمجھاتا ہے۔",
+          "heading": false,
+          "chapter": "علم بھی ایک سرمایہ ہے"
+        },
+        {
+          "text": "پھر ایک بچہ ایسا سوال کر دیتا ہے کہ استاد خود بھی اسی بات کو ایک نئے انداز سے دیکھنے لگتا ہے۔",
+          "heading": false,
+          "chapter": "علم بھی ایک سرمایہ ہے"
+        },
+        {
+          "text": "فرض کریں ڈرائیونگ کے استاد ایک مشکل چوک سے گزرنے کا طریقہ سمجھا رہے ہیں۔",
+          "heading": false,
+          "chapter": "علم بھی ایک سرمایہ ہے"
+        },
+        {
+          "text": "ایک طالب علم کاغذ پر راستہ بنا کر دکھاتا ہے۔",
+          "heading": false,
+          "chapter": "علم بھی ایک سرمایہ ہے"
+        },
+        {
+          "text": "استاد کو فوراً پتا چل جاتا ہے کہ بچہ کہاں الجھا تھا۔",
+          "heading": false,
+          "chapter": "علم بھی ایک سرمایہ ہے"
+        },
+        {
+          "text": "اگلی بار وہ اسی نقشے سے بات شروع کرتے ہیں۔",
+          "heading": false,
+          "chapter": "علم بھی ایک سرمایہ ہے"
+        },
+        {
+          "text": "ایک چھوٹی سی بات چیت سے نقشہ بن گیا۔",
+          "heading": false,
+          "chapter": "علم بھی ایک سرمایہ ہے"
+        },
+        {
+          "text": "اب اسی کی ویڈیو بھی بن سکتی ہے اور مشق کے لیے سوال بھی۔",
+          "heading": false,
+          "chapter": "علم بھی ایک سرمایہ ہے"
+        },
+        {
+          "text": "اگلی کلاس کو بھی اس کا فائدہ ہو گا۔",
+          "heading": false,
+          "chapter": "علم بھی ایک سرمایہ ہے"
+        },
+        {
+          "text": "کبھی کبھی کسی کو سمجھاتے ہوئے ہمیں خود بھی بہت کچھ سمجھ آ جاتا ہے۔",
+          "heading": false,
+          "chapter": "علم بھی ایک سرمایہ ہے"
+        },
+        {
+          "text": "جو اپنے ہنر سے کام کرتا ہے",
+          "heading": true,
+          "chapter": "جو اپنے ہنر سے کام کرتا ہے"
+        },
+        {
+          "text": "جب کوئی شخص نوکری چھوڑتا ہے تو دفتر کا سامان وہیں رہتا ہے۔",
+          "heading": false,
+          "chapter": "جو اپنے ہنر سے کام کرتا ہے"
+        },
+        {
+          "text": "برسوں کام کر کے اس نے جو سیکھا ہے وہ اس کے ساتھ جاتا ہے۔",
+          "heading": false,
+          "chapter": "جو اپنے ہنر سے کام کرتا ہے"
+        },
+        {
+          "text": "یہ بات ڈیزائنر، استاد، پروگرامر اور حساب کتاب دیکھنے والے، سب پر لگتی ہے۔",
+          "heading": false,
+          "chapter": "جو اپنے ہنر سے کام کرتا ہے"
+        },
+        {
+          "text": "ایک ڈرائیور کو اندازہ ہوتا ہے کہ کس وقت کس سڑک پر رش ہو گا۔",
+          "heading": false,
+          "chapter": "جو اپنے ہنر سے کام کرتا ہے"
+        },
+        {
+          "text": "فون سننے والا بھی آواز سے سمجھ جاتا ہے کہ سامنے والے کو آج ذرا زیادہ مدد چاہیے۔",
+          "heading": false,
+          "chapter": "جو اپنے ہنر سے کام کرتا ہے"
+        },
+        {
+          "text": "جو شخص روز یہ کام کرتا ہے، اس سے پوچھیں کہ مشکل کہاں آتی ہے۔",
+          "heading": false,
+          "chapter": "جو اپنے ہنر سے کام کرتا ہے"
+        },
+        {
+          "text": "اسے کام کی پوری معلومات دیں۔",
+          "heading": false,
+          "chapter": "جو اپنے ہنر سے کام کرتا ہے"
+        },
+        {
+          "text": "مل کر طے کریں کہ آخر میں کیا نتیجہ چاہیے اور کب مدد لینی ہے۔",
+          "heading": false,
+          "chapter": "جو اپنے ہنر سے کام کرتا ہے"
+        },
+        {
+          "text": "اگر ہر چھوٹے فیصلے کے لیے منیجر کا انتظار کرنا پڑے تو اتنا تجربہ کس کام آیا؟",
+          "heading": false,
+          "chapter": "جو اپنے ہنر سے کام کرتا ہے"
+        },
+        {
+          "text": "اور ادھر گاہک الگ انتظار کرتا رہتا ہے۔",
+          "heading": false,
+          "chapter": "جو اپنے ہنر سے کام کرتا ہے"
+        },
+        {
+          "text": "کسی کے کام کا طریقہ بدلنے سے پہلے ایک گھنٹہ اس کے ساتھ بیٹھ کر دیکھیں کہ وہ کام کرتا کیسے ہے۔",
+          "heading": false,
+          "chapter": "جو اپنے ہنر سے کام کرتا ہے"
+        },
+        {
+          "text": "جب ہمارا کام کسی کی مدد کرنا ہو",
+          "heading": true,
+          "chapter": "جب ہمارا کام کسی کی مدد کرنا ہو"
+        },
+        {
+          "text": "تعلیم ہو، علاج ہو، سفر ہو، بینک کا کام ہو یا سافٹ ویئر، لوگ ہمارے پاس اپنی کوئی ضرورت لے کر آتے ہیں۔",
+          "heading": false,
+          "chapter": "جب ہمارا کام کسی کی مدد کرنا ہو"
+        },
+        {
+          "text": "اپنی سروس کا حال جاننا ہے تو دیکھیں کہ آنے والے کا کام آخر تک ہوا بھی یا نہیں۔",
+          "heading": false,
+          "chapter": "جب ہمارا کام کسی کی مدد کرنا ہو"
+        },
+        {
+          "text": "ڈرائیونگ کے امتحان کی تیاری کرنے والے کے پاس کتاب پہلے سے ہو سکتی ہے۔",
+          "heading": false,
+          "chapter": "جب ہمارا کام کسی کی مدد کرنا ہو"
+        },
+        {
+          "text": "اسے کسی ایسے استاد کی ضرورت ہے جو مشکل قانون آسان لفظوں میں سمجھائے اور پھر مشق بھی کروائے۔",
+          "heading": false,
+          "chapter": "جب ہمارا کام کسی کی مدد کرنا ہو"
+        },
+        {
+          "text": "فرض کریں کوئی طالب علم ہسپانوی میں ایک سوال بار بار غلط کر رہا ہے۔",
+          "heading": false,
+          "chapter": "جب ہمارا کام کسی کی مدد کرنا ہو"
+        },
+        {
+          "text": "اس سے کہیں کہ اپنی زبان میں سمجھا دے کہ اس جگہ گاڑی کیسے چلانی ہے۔",
+          "heading": false,
+          "chapter": "جب ہمارا کام کسی کی مدد کرنا ہو"
+        },
+        {
+          "text": "ہو سکتا ہے قانون اسے بالکل ٹھیک آتا ہو، بس سوال میں ایک لفظ سمجھ نہ آ رہا ہو۔",
+          "heading": false,
+          "chapter": "جب ہمارا کام کسی کی مدد کرنا ہو"
+        },
+        {
+          "text": "ایسے میں پورا ٹیسٹ دوبارہ کروانے کے بجائے وہ ایک لفظ سمجھا دینا زیادہ کام آئے گا۔",
+          "heading": false,
+          "chapter": "جب ہمارا کام کسی کی مدد کرنا ہو"
+        },
+        {
+          "text": "اچھی سروس تب شروع ہوتی ہے جب ہمیں سمجھ آ جائے کہ سامنے والے کو اصل میں چاہیے کیا۔",
+          "heading": false,
+          "chapter": "جب ہمارا کام کسی کی مدد کرنا ہو"
+        },
+        {
+          "text": "لوگوں کو ہمارے ساتھ کیسا لگا؟",
+          "heading": true,
+          "chapter": "لوگوں کو ہمارے ساتھ کیسا لگا؟"
+        },
+        {
+          "text": "دو اکیڈمیوں کی فیس بھی ایک ہے اور کورس بھی ایک۔",
+          "heading": false,
+          "chapter": "لوگوں کو ہمارے ساتھ کیسا لگا؟"
+        },
+        {
+          "text": "ایک طالب علم کی ڈیوٹی اچانک بدل جاتی ہے اور اس کی کلاس رہ جاتی ہے۔",
+          "heading": false,
+          "chapter": "لوگوں کو ہمارے ساتھ کیسا لگا؟"
+        },
+        {
+          "text": "پہلی اکیڈمی اسے کورس کا لنک بھیج دیتی ہے۔",
+          "heading": false,
+          "chapter": "لوگوں کو ہمارے ساتھ کیسا لگا؟"
+        },
+        {
+          "text": "دوسری اکیڈمی لنک کے ساتھ ایک چھوٹا سا میسج بھی لکھتی ہے۔",
+          "heading": false,
+          "chapter": "لوگوں کو ہمارے ساتھ کیسا لگا؟"
+        },
+        {
+          "text": "’’ویڈیو بارہویں منٹ سے دیکھنا۔",
+          "heading": false,
+          "chapter": "لوگوں کو ہمارے ساتھ کیسا لگا؟"
+        },
+        {
+          "text": "آج ہم نے دو چوکوں کی مشق کی ہے۔",
+          "heading": false,
+          "chapter": "لوگوں کو ہمارے ساتھ کیسا لگا؟"
+        },
+        {
+          "text": "سوال نمبر چار اور پانچ کر کے دیکھو۔",
+          "heading": false,
+          "chapter": "لوگوں کو ہمارے ساتھ کیسا لگا؟"
+        },
+        {
+          "text": "جس میں مشکل ہو وہ مجھے بھیج دینا۔‘‘",
+          "heading": false,
+          "chapter": "لوگوں کو ہمارے ساتھ کیسا لگا؟"
+        },
+        {
+          "text": "اب اسے پتا ہے کہ کہاں سے شروع کرنا ہے، کتنا کام کرنا ہے اور کس سے پوچھنا ہے۔",
+          "heading": false,
+          "chapter": "لوگوں کو ہمارے ساتھ کیسا لگا؟"
+        },
+        {
+          "text": "اس چھوٹے سے میسج نے وقت بھی بچایا اور اگلی کلاس میں واپس آنا بھی آسان کر دیا۔",
+          "heading": false,
+          "chapter": "لوگوں کو ہمارے ساتھ کیسا لگا؟"
+        },
+        {
+          "text": "ہماری ٹیم بھی یہی باتیں محسوس کرتی ہے۔",
+          "heading": false,
+          "chapter": "لوگوں کو ہمارے ساتھ کیسا لگا؟"
+        },
+        {
+          "text": "کسی نے صاف جواب دیا، دیر ہوئی تو خود بتایا، وعدہ کیا تو پورا کیا۔",
+          "heading": false,
+          "chapter": "لوگوں کو ہمارے ساتھ کیسا لگا؟"
+        },
+        {
+          "text": "انہی باتوں سے پتا چلتا ہے کہ اس جگہ کام کر کے کیسا لگتا ہے۔",
+          "heading": false,
+          "chapter": "لوگوں کو ہمارے ساتھ کیسا لگا؟"
+        },
+        {
+          "text": "آخری بار جو شخص آپ سے مدد لینے آیا تھا، کیا اسے جاتے وقت پتا تھا کہ اب آگے کیا کرنا ہے؟",
+          "heading": false,
+          "chapter": "لوگوں کو ہمارے ساتھ کیسا لگا؟"
+        },
+        {
+          "text": "چھوٹی سی ٹیم کا کام دور تک کیسے پہنچتا ہے؟",
+          "heading": true,
+          "chapter": "چھوٹی سی ٹیم کا کام دور تک کیسے پہنچتا ہے؟"
+        },
+        {
+          "text": "ایک استاد کی کلاس میں تیس لوگ بیٹھ سکتے ہیں۔",
+          "heading": false,
+          "chapter": "چھوٹی سی ٹیم کا کام دور تک کیسے پہنچتا ہے؟"
+        },
+        {
+          "text": "وہی سبق ریکارڈ ہو جائے تو سینکڑوں لوگ اسے دیکھ سکتے ہیں۔",
+          "heading": false,
+          "chapter": "چھوٹی سی ٹیم کا کام دور تک کیسے پہنچتا ہے؟"
+        },
+        {
+          "text": "رات کو استاد سو رہے ہوں تب بھی طالب علم مشق کر کے دیکھ سکتا ہے کہ کون سا جواب ٹھیک تھا۔",
+          "heading": false,
+          "chapter": "چھوٹی سی ٹیم کا کام دور تک کیسے پہنچتا ہے؟"
+        },
+        {
+          "text": "اسی لیے آج ایک چھوٹی سی ٹیم بھی بہت تیزی سے اپنا کام بڑھا سکتی ہے۔",
+          "heading": false,
+          "chapter": "چھوٹی سی ٹیم کا کام دور تک کیسے پہنچتا ہے؟"
+        },
+        {
+          "text": "ایک بار اچھا سبق بنا، ساتھیوں نے اسے بہتر کیا اور انٹرنیٹ کے ذریعے وہ دور تک پہنچ گیا۔",
+          "heading": false,
+          "chapter": "چھوٹی سی ٹیم کا کام دور تک کیسے پہنچتا ہے؟"
+        },
+        {
+          "text": "مگر ذرا سوچیں، اگر ہر طالب علم ایک سوال بھی بھیج دے تو جواب کون دے گا؟",
+          "heading": false,
+          "chapter": "چھوٹی سی ٹیم کا کام دور تک کیسے پہنچتا ہے؟"
+        },
+        {
+          "text": "کتنی دیر لگے گی؟",
+          "heading": false,
+          "chapter": "چھوٹی سی ٹیم کا کام دور تک کیسے پہنچتا ہے؟"
+        },
+        {
+          "text": "اور کل کو امتحان کا کوئی قانون بدل گیا تو ویڈیو کون ٹھیک کرے گا؟",
+          "heading": false,
+          "chapter": "چھوٹی سی ٹیم کا کام دور تک کیسے پہنچتا ہے؟"
+        },
+        {
+          "text": "پہلے یہ طے کریں کہ بچوں کو کیا سکھانا ہے۔",
+          "heading": false,
+          "chapter": "چھوٹی سی ٹیم کا کام دور تک کیسے پہنچتا ہے؟"
+        },
+        {
+          "text": "نیا سبق چند بچوں کو دکھائیں۔",
+          "heading": false,
+          "chapter": "چھوٹی سی ٹیم کا کام دور تک کیسے پہنچتا ہے؟"
+        },
+        {
+          "text": "مل کر دیکھیں کہ سب کہاں الجھ رہے ہیں۔",
+          "heading": false,
+          "chapter": "چھوٹی سی ٹیم کا کام دور تک کیسے پہنچتا ہے؟"
+        },
+        {
+          "text": "سبق ٹھیک کریں اور کسی ایک ساتھی کو ذمہ داری دیں کہ وہ اسے وقت کے ساتھ بدلتا رہے۔",
+          "heading": false,
+          "chapter": "چھوٹی سی ٹیم کا کام دور تک کیسے پہنچتا ہے؟"
+        },
+        {
+          "text": "پھر دیکھیں کہ مزید بچوں کو بھی وقت پر مدد مل سکے گی یا نہیں۔",
+          "heading": false,
+          "chapter": "چھوٹی سی ٹیم کا کام دور تک کیسے پہنچتا ہے؟"
+        },
+        {
+          "text": "جب ہمارے پاس زیادہ لوگ آ جائیں گے تو کیا ہم تب بھی وہ وعدہ پورا کر سکیں گے جو پہلے دن ایک شخص سے کیا تھا؟",
+          "heading": false,
+          "chapter": "چھوٹی سی ٹیم کا کام دور تک کیسے پہنچتا ہے؟"
+        },
+        {
+          "text": "ٹیم کو فیصلے کرنے کی کتنی آزادی دیں؟",
+          "heading": true,
+          "chapter": "ٹیم کو فیصلے کرنے کی کتنی آزادی دیں؟"
+        },
+        {
+          "text": "کچھ فیصلوں میں دوسرے سے مشورہ کرنا ضروری ہے۔",
+          "heading": false,
+          "chapter": "ٹیم کو فیصلے کرنے کی کتنی آزادی دیں؟"
+        },
+        {
+          "text": "کچھ فیصلے اتنی دیر سے ہوتے ہیں کہ ان کا فائدہ ہی ختم ہو جاتا ہے۔",
+          "heading": false,
+          "chapter": "ٹیم کو فیصلے کرنے کی کتنی آزادی دیں؟"
+        },
+        {
+          "text": "استاد کو کلاس شروع ہونے سے پہلے پتا ہونا چاہیے کہ کون سا فیصلہ وہ خود کر سکتا ہے۔",
+          "heading": false,
+          "chapter": "ٹیم کو فیصلے کرنے کی کتنی آزادی دیں؟"
+        },
+        {
+          "text": "مثلاً کسی بچے کی کلاس رہ گئی تو استاد اس کے لیے خود دوسرا وقت رکھ سکتا ہے۔",
+          "heading": false,
+          "chapter": "ٹیم کو فیصلے کرنے کی کتنی آزادی دیں؟"
+        },
+        {
+          "text": "لیکن امتحان کی فیس بدلنی ہو تو پہلے پوچھنا ہو گا۔",
+          "heading": false,
+          "chapter": "ٹیم کو فیصلے کرنے کی کتنی آزادی دیں؟"
+        },
+        {
+          "text": "ٹیم کے ہر ساتھی کو پانچ سوالوں کے جواب صاف ملنے چاہییں۔",
+          "heading": false,
+          "chapter": "ٹیم کو فیصلے کرنے کی کتنی آزادی دیں؟"
+        },
+        {
+          "text": "۱۔",
+          "heading": false,
+          "chapter": "ٹیم کو فیصلے کرنے کی کتنی آزادی دیں؟"
+        },
+        {
+          "text": "میرے ذمے کیا کام ہے؟",
+          "heading": false,
+          "chapter": "ٹیم کو فیصلے کرنے کی کتنی آزادی دیں؟"
+        },
+        {
+          "text": "۲۔",
+          "heading": false,
+          "chapter": "ٹیم کو فیصلے کرنے کی کتنی آزادی دیں؟"
+        },
+        {
+          "text": "کون سے فیصلے میں خود کر سکتا ہوں؟",
+          "heading": false,
+          "chapter": "ٹیم کو فیصلے کرنے کی کتنی آزادی دیں؟"
+        },
+        {
+          "text": "۳۔",
+          "heading": false,
+          "chapter": "ٹیم کو فیصلے کرنے کی کتنی آزادی دیں؟"
+        },
+        {
+          "text": "کس کام میں کس ساتھی کو ساتھ ملانا ہے؟",
+          "heading": false,
+          "chapter": "ٹیم کو فیصلے کرنے کی کتنی آزادی دیں؟"
+        },
+        {
+          "text": "۴۔",
+          "heading": false,
+          "chapter": "ٹیم کو فیصلے کرنے کی کتنی آزادی دیں؟"
+        },
+        {
+          "text": "فیصلہ کرنے سے پہلے مجھے کیا معلوم ہونا چاہیے؟",
+          "heading": false,
+          "chapter": "ٹیم کو فیصلے کرنے کی کتنی آزادی دیں؟"
+        },
+        {
+          "text": "۵۔",
+          "heading": false,
+          "chapter": "ٹیم کو فیصلے کرنے کی کتنی آزادی دیں؟"
+        },
+        {
+          "text": "نتیجہ کون دیکھے گا اور اگر کوئی گڑبڑ ہوئی تو اسے ٹھیک کون کرے گا؟",
+          "heading": false,
+          "chapter": "ٹیم کو فیصلے کرنے کی کتنی آزادی دیں؟"
+        },
+        {
+          "text": "جس کو کام کی ذمہ داری دیں، اسے وقت بھی دیں، پوری بات بھی بتائیں اور فیصلے کا اختیار بھی دیں۔",
+          "heading": false,
+          "chapter": "ٹیم کو فیصلے کرنے کی کتنی آزادی دیں؟"
+        },
+        {
+          "text": "آج کا اچھا لیڈر کیا کرتا ہے؟",
+          "heading": true,
+          "chapter": "آج کا اچھا لیڈر کیا کرتا ہے؟"
+        },
+        {
+          "text": "چلیں، صبح والی کلاس میں واپس چلتے ہیں۔",
+          "heading": false,
+          "chapter": "آج کا اچھا لیڈر کیا کرتا ہے؟"
+        },
+        {
+          "text": "منیجر استاد سے کہتا ہے کہ کسی طالب علم کے فون سے کلاس میں آ کر دیکھیں۔",
+          "heading": false,
+          "chapter": "آج کا اچھا لیڈر کیا کرتا ہے؟"
+        },
+        {
+          "text": "لنک کھلتا ہے، بچہ لاگ اِن کرتا ہے اور وہی صفحہ دوبارہ سامنے آ جاتا ہے۔",
+          "heading": false,
+          "chapter": "آج کا اچھا لیڈر کیا کرتا ہے؟"
+        },
+        {
+          "text": "استاد دوسرے لنک سے کلاس شروع کر دیتا ہے۔",
+          "heading": false,
+          "chapter": "آج کا اچھا لیڈر کیا کرتا ہے؟"
+        },
+        {
+          "text": "ایک ساتھی سب کو نیا لنک بھیج دیتا ہے۔",
+          "heading": false,
+          "chapter": "آج کا اچھا لیڈر کیا کرتا ہے؟"
+        },
+        {
+          "text": "تیسرا پرانا لنک چیک کرتا ہے اور جو بچے اب بھی نہیں آئے، ان سے رابطہ کرتا ہے۔",
+          "heading": false,
+          "chapter": "آج کا اچھا لیڈر کیا کرتا ہے؟"
+        },
+        {
+          "text": "بعد میں منیجر پوچھتا ہے کہ کل کی کلاس سے پہلے ہم کیا کر سکتے ہیں۔",
+          "heading": false,
+          "chapter": "آج کا اچھا لیڈر کیا کرتا ہے؟"
+        },
+        {
+          "text": "سب طے کرتے ہیں کہ لنک پہلے فون اور کمپیوٹر دونوں پر چلا کر دیکھیں گے۔",
+          "heading": false,
+          "chapter": "آج کا اچھا لیڈر کیا کرتا ہے؟"
+        },
+        {
+          "text": "دوسرا لنک بھی تیار رکھیں گے۔",
+          "heading": false,
+          "chapter": "آج کا اچھا لیڈر کیا کرتا ہے؟"
+        },
+        {
+          "text": "منیجر اب بھی چاہتا ہے کہ کلاس وقت پر شروع ہو۔",
+          "heading": false,
+          "chapter": "آج کا اچھا لیڈر کیا کرتا ہے؟"
+        },
+        {
+          "text": "فرق یہ ہے کہ اب سب کو پتا ہے کہ اس کے لیے کیا کرنا ہے اور کون پہلے چیک کرے گا۔",
+          "heading": false,
+          "chapter": "آج کا اچھا لیڈر کیا کرتا ہے؟"
+        },
+        {
+          "text": "پہلے سوال سے خرابی کا پتا چل گیا۔",
+          "heading": false,
+          "chapter": "آج کا اچھا لیڈر کیا کرتا ہے؟"
+        },
+        {
+          "text": "اگلے سوال سے راستہ مل گیا کہ کل یہی مسئلہ دوبارہ کیسے روکنا ہے۔",
+          "heading": false,
+          "chapter": "آج کا اچھا لیڈر کیا کرتا ہے؟"
+        },
+        {
+          "text": "اے آئی کے دور میں ٹیم کو کیسے ساتھ لے کر چلیں؟",
+          "heading": true,
+          "chapter": "اے آئی کے دور میں ٹیم کو کیسے ساتھ لے کر چلیں؟"
+        },
+        {
+          "text": "سوچیں آپ نے ہر استاد کو اے آئی کا اکاؤنٹ دے دیا۔",
+          "heading": false,
+          "chapter": "اے آئی کے دور میں ٹیم کو کیسے ساتھ لے کر چلیں؟"
+        },
+        {
+          "text": "پیر کو سب کے پاس لاگ اِن تھا۔",
+          "heading": false,
+          "chapter": "اے آئی کے دور میں ٹیم کو کیسے ساتھ لے کر چلیں؟"
+        },
+        {
+          "text": "جمعے تک کسی نے پورے ہفتے کے سبق بنا لیے، کسی نے ایک بار استعمال کیا اور کچھ لوگ اب بھی سوچ رہے ہیں کہ کون سی بات اس میں لکھ سکتے ہیں۔",
+          "heading": false,
+          "chapter": "اے آئی کے دور میں ٹیم کو کیسے ساتھ لے کر چلیں؟"
+        },
+        {
+          "text": "ایسا کام لے کر بیٹھیں جو سب روز کرتے ہیں۔",
+          "heading": false,
+          "chapter": "اے آئی کے دور میں ٹیم کو کیسے ساتھ لے کر چلیں؟"
+        },
+        {
+          "text": "امتحان کی مشق کے لیے اپنا بنایا ہوا ایک سوال اے آئی کو دیں۔",
+          "heading": false,
+          "chapter": "اے آئی کے دور میں ٹیم کو کیسے ساتھ لے کر چلیں؟"
+        },
+        {
+          "text": "اسے کہیں کہ آسان زبان میں سمجھائے۔",
+          "heading": false,
+          "chapter": "اے آئی کے دور میں ٹیم کو کیسے ساتھ لے کر چلیں؟"
+        },
+        {
+          "text": "پھر اصل قانون کے ساتھ ملا کر دیکھیں۔",
+          "heading": false,
+          "chapter": "اے آئی کے دور میں ٹیم کو کیسے ساتھ لے کر چلیں؟"
+        },
+        {
+          "text": "کہیں کوئی خاص شرط رہ تو نہیں گئی؟",
+          "heading": false,
+          "chapter": "اے آئی کے دور میں ٹیم کو کیسے ساتھ لے کر چلیں؟"
+        },
+        {
+          "text": "ترجمے میں مطلب تو نہیں بدل گیا؟",
+          "heading": false,
+          "chapter": "اے آئی کے دور میں ٹیم کو کیسے ساتھ لے کر چلیں؟"
+        },
+        {
+          "text": "پہلے طے کر لیں کہ کون سی معلومات اپنے پاس رکھنی ہیں، جواب کون چیک کرے گا اور بچوں کو بھیجنے سے پہلے آخری فیصلہ کس کا ہو گا۔",
+          "heading": false,
+          "chapter": "اے آئی کے دور میں ٹیم کو کیسے ساتھ لے کر چلیں؟"
+        },
+        {
+          "text": "مشق میں کسی بچے کی ذاتی معلومات نہ ڈالیں۔",
+          "heading": false,
+          "chapter": "اے آئی کے دور میں ٹیم کو کیسے ساتھ لے کر چلیں؟"
+        },
+        {
+          "text": "جواب چیک کرنے اور ٹھیک کرنے میں جو وقت لگا وہ بھی حساب میں رکھیں۔",
+          "heading": false,
+          "chapter": "اے آئی کے دور میں ٹیم کو کیسے ساتھ لے کر چلیں؟"
+        },
+        {
+          "text": "اب اساتذہ کو ایک نیا سوال خود کر کے دیکھنے دیں۔",
+          "heading": false,
+          "chapter": "اے آئی کے دور میں ٹیم کو کیسے ساتھ لے کر چلیں؟"
+        },
+        {
+          "text": "ان سے پوچھیں کہ کس صورت میں وہ یہ کام کسی اور طریقے سے کرنا پسند کریں گے۔",
+          "heading": false,
+          "chapter": "اے آئی کے دور میں ٹیم کو کیسے ساتھ لے کر چلیں؟"
+        },
+        {
+          "text": "اصل بات تب بنتی ہے جب کوئی ساتھی خود کام چنے، جواب پرکھے اور پھر دوسرے کو بھی سکھا دے۔",
+          "heading": false,
+          "chapter": "اے آئی کے دور میں ٹیم کو کیسے ساتھ لے کر چلیں؟"
+        },
+        {
+          "text": "دوسروں کو آگے بڑھنے کا موقع دینا",
+          "heading": true,
+          "chapter": "دوسروں کو آگے بڑھنے کا موقع دینا"
+        },
+        {
+          "text": "ٹیم کا ایک ساتھی میٹنگ میں کم بولتا ہے۔",
+          "heading": false,
+          "chapter": "دوسروں کو آگے بڑھنے کا موقع دینا"
+        },
+        {
+          "text": "بات سنتے ہوئے وہ کاغذ پر چھوٹے چھوٹے نقشے بناتا رہتا ہے۔",
+          "heading": false,
+          "chapter": "دوسروں کو آگے بڑھنے کا موقع دینا"
+        },
+        {
+          "text": "ایک دن ساتھ بیٹھا بندہ دیکھ کر کہتا ہے، ’’یار، اس سے تو ساری بات سمجھ آ گئی۔",
+          "heading": false,
+          "chapter": "دوسروں کو آگے بڑھنے کا موقع دینا"
+        },
+        {
+          "text": "ذرا سب کو دکھاؤ گے؟‘‘",
+          "heading": false,
+          "chapter": "دوسروں کو آگے بڑھنے کا موقع دینا"
+        },
+        {
+          "text": "کبھی کسی کا ہنر اسی طرح سامنے آتا ہے۔",
+          "heading": false,
+          "chapter": "دوسروں کو آگے بڑھنے کا موقع دینا"
+        },
+        {
+          "text": "کوئی اس کے کام پر دھیان دیتا ہے، اسے موقع دیتا ہے اور تیاری کے لیے تھوڑا وقت بھی دیتا ہے۔",
+          "heading": false,
+          "chapter": "دوسروں کو آگے بڑھنے کا موقع دینا"
+        },
+        {
+          "text": "چھوٹے کام سے شروع کریں۔",
+          "heading": false,
+          "chapter": "دوسروں کو آگے بڑھنے کا موقع دینا"
+        },
+        {
+          "text": "کسی ساتھی سے کہیں کہ اگلی کلاس کا ایک حصہ وہ پڑھائے۔",
+          "heading": false,
+          "chapter": "دوسروں کو آگے بڑھنے کا موقع دینا"
+        },
+        {
+          "text": "پوچھیں کہ اسے کیا مدد چاہیے۔",
+          "heading": false,
+          "chapter": "دوسروں کو آگے بڑھنے کا موقع دینا"
+        },
+        {
+          "text": "بعد میں بتائیں کہ اس کی کس بات سے بچوں کو فائدہ ہوا۔",
+          "heading": false,
+          "chapter": "دوسروں کو آگے بڑھنے کا موقع دینا"
+        },
+        {
+          "text": "پھر اسے خود سوچنے دیں کہ اگلی بار وہ کیا بہتر کرے گا۔",
+          "heading": false,
+          "chapter": "دوسروں کو آگے بڑھنے کا موقع دینا"
+        },
+        {
+          "text": "جب منیجر ایک ہفتے کی چھٹی پر جائے تو کیا ٹیم خود فیصلے کر سکتی ہے؟",
+          "heading": false,
+          "chapter": "دوسروں کو آگے بڑھنے کا موقع دینا"
+        },
+        {
+          "text": "نئے بندے کو کام سکھا سکتی ہے؟",
+          "heading": false,
+          "chapter": "دوسروں کو آگے بڑھنے کا موقع دینا"
+        },
+        {
+          "text": "کسی پریشان گاہک کی مدد کر سکتی ہے؟",
+          "heading": false,
+          "chapter": "دوسروں کو آگے بڑھنے کا موقع دینا"
+        },
+        {
+          "text": "آپ کے جانے کے بعد بھی لوگ کام آگے بڑھاتے رہیں اور دوسروں کو سکھاتے رہیں، تو آپ کی محنت ان کے کام آ رہی ہے۔",
+          "heading": false,
+          "chapter": "دوسروں کو آگے بڑھنے کا موقع دینا"
+        },
+        {
+          "text": "قیادت میں ایک دوسرے کا خیال",
+          "heading": true,
+          "chapter": "قیادت میں ایک دوسرے کا خیال"
+        },
+        {
+          "text": "ہم سب چاہتے ہیں کہ ہماری بات سنی جائے، ہماری محنت کی قدر ہو اور غلطی ہو جائے تو بھی ہماری عزت کا خیال رکھا جائے۔",
+          "heading": false,
+          "chapter": "قیادت میں ایک دوسرے کا خیال"
+        },
+        {
+          "text": "آخری بار جب کوئی ساتھی آپ کو کسی خرابی کی خبر دینے آیا تھا تو آپ نے پہلے چند سیکنڈ میں کیا کہا تھا؟",
+          "heading": false,
+          "chapter": "قیادت میں ایک دوسرے کا خیال"
+        },
+        {
+          "text": "آپ کے اسی جواب سے شاید وہ اگلی بار طے کرے گا کہ آپ کو کتنی جلدی بتانا ہے۔",
+          "heading": false,
+          "chapter": "قیادت میں ایک دوسرے کا خیال"
+        },
+        {
+          "text": "کبھی یوں کہہ کر دیکھیں، ’’اچھا کیا آپ نے بتا دیا۔",
+          "heading": false,
+          "chapter": "قیادت میں ایک دوسرے کا خیال"
+        },
+        {
+          "text": "اس سے کس کا کام رکا ہے؟",
+          "heading": false,
+          "chapter": "قیادت میں ایک دوسرے کا خیال"
+        },
+        {
+          "text": "ہم ابھی اس کے لیے کیا کر سکتے ہیں؟‘‘",
+          "heading": false,
+          "chapter": "قیادت میں ایک دوسرے کا خیال"
+        },
+        {
+          "text": "جب فوری مسئلہ حل ہو جائے تو سکون سے بیٹھ کر بات کریں کہ ایسا کیوں ہوا اور آئندہ کس نے کیا بدلنا ہے۔",
+          "heading": false,
+          "chapter": "قیادت میں ایک دوسرے کا خیال"
+        },
+        {
+          "text": "ایک سوال لیڈر اپنے بارے میں بھی پوچھ سکتا ہے۔",
+          "heading": false,
+          "chapter": "قیادت میں ایک دوسرے کا خیال"
+        },
+        {
+          "text": "’’میں نے جس طرح کام سمجھایا تھا، اس میں کوئی ایسی بات تو نہیں تھی جس سے آپ کی مشکل بڑھی ہو؟‘‘",
+          "heading": false,
+          "chapter": "قیادت میں ایک دوسرے کا خیال"
+        },
+        {
+          "text": "پھر ذرا رُکیں۔",
+          "heading": false,
+          "chapter": "قیادت میں ایک دوسرے کا خیال"
+        },
+        {
+          "text": "اسے جواب دینے کا وقت دیں۔",
+          "heading": false,
+          "chapter": "قیادت میں ایک دوسرے کا خیال"
+        },
+        {
+          "text": "اپنے بارے میں بہت کچھ تب پتا چلتا ہے جب لوگ کھل کر بتا سکیں کہ غلطی ہم سے کہاں ہوئی۔",
+          "heading": false,
+          "chapter": "قیادت میں ایک دوسرے کا خیال"
+        },
+        {
+          "text": "جو سیکھتے رہتے ہیں",
+          "heading": true,
+          "chapter": "جو سیکھتے رہتے ہیں"
+        },
+        {
+          "text": "اگلی صبح استاد چند منٹ پہلے لنک چیک کر لیتا ہے۔",
+          "heading": false,
+          "chapter": "جو سیکھتے رہتے ہیں"
+        },
+        {
+          "text": "ایک بچہ فون سے کلاس میں آتا ہے۔",
+          "heading": false,
+          "chapter": "جو سیکھتے رہتے ہیں"
+        },
+        {
+          "text": "استاد پوچھتے ہیں، ’’میری آواز آ رہی ہے؟‘‘",
+          "heading": false,
+          "chapter": "جو سیکھتے رہتے ہیں"
+        },
+        {
+          "text": "جواب آتا ہے، ’’جی سر، شروع کریں؟‘‘",
+          "heading": false,
+          "chapter": "جو سیکھتے رہتے ہیں"
+        },
+        {
+          "text": "یہ روز کی ایک چھوٹی سی بات ہے۔",
+          "heading": false,
+          "chapter": "جو سیکھتے رہتے ہیں"
+        },
+        {
+          "text": "مگر اس کے پیچھے کچھ لوگ ہیں جنہوں نے ایک دوسرے کی بات سنی، جو جانتے تھے وہ بتایا اور اپنے کام کا طریقہ بدل لیا۔",
+          "heading": false,
+          "chapter": "جو سیکھتے رہتے ہیں"
+        },
+        {
+          "text": "کام بدلتا رہے گا تو ہمیں نئے ہنر بھی سیکھنے پڑیں گے اور بہتر اوزار بھی چاہییں ہوں گے۔",
+          "heading": false,
+          "chapter": "جو سیکھتے رہتے ہیں"
+        },
+        {
+          "text": "ساتھ ہی ایسے لوگ بھی چاہییں جو اپنی غلطی مان سکیں، انصاف سے فیصلہ کریں اور دوسرے کو آگے بڑھنے میں مدد دیں۔",
+          "heading": false,
+          "chapter": "جو سیکھتے رہتے ہیں"
+        },
+        {
+          "text": "اچھی قیادت کا مقصد یہ ہے کہ لوگ خود بہتر سوچ سکیں، اعتماد سے سیکھیں اور مل کر اچھا کام کر سکیں۔",
+          "heading": false,
+          "chapter": "جو سیکھتے رہتے ہیں"
+        },
+        {
+          "text": "اپنے آپ سے دس سوال",
+          "heading": true,
+          "chapter": "اپنے آپ سے دس سوال"
+        },
+        {
+          "text": "۱۔",
+          "heading": false,
+          "chapter": "اپنے آپ سے دس سوال"
+        },
+        {
+          "text": "میں نے حال ہی میں کیا سیکھا جس سے میرے کام کا طریقہ بدل گیا؟",
+          "heading": false,
+          "chapter": "اپنے آپ سے دس سوال"
+        },
+        {
+          "text": "۲۔",
+          "heading": false,
+          "chapter": "اپنے آپ سے دس سوال"
+        },
+        {
+          "text": "جو مجھے آتا ہے، اس سے کس کا کام آسان ہو سکتا ہے؟",
+          "heading": false,
+          "chapter": "اپنے آپ سے دس سوال"
+        },
+        {
+          "text": "۳۔",
+          "heading": false,
+          "chapter": "اپنے آپ سے دس سوال"
+        },
+        {
+          "text": "اس ہفتے کون سا فیصلہ میں اپنے کسی ساتھی کو خود کرنے دے سکتا ہوں؟",
+          "heading": false,
+          "chapter": "اپنے آپ سے دس سوال"
+        },
+        {
+          "text": "۴۔",
+          "heading": false,
+          "chapter": "اپنے آپ سے دس سوال"
+        },
+        {
+          "text": "کس ساتھی کی رائے ابھی میں نے سنی ہی نہیں؟",
+          "heading": false,
+          "chapter": "اپنے آپ سے دس سوال"
+        },
+        {
+          "text": "۵۔",
+          "heading": false,
+          "chapter": "اپنے آپ سے دس سوال"
+        },
+        {
+          "text": "جب کوئی بولتا ہے تو میں اس کی بات سنتا ہوں یا اپنا جواب تیار کرتا رہتا ہوں؟",
+          "heading": false,
+          "chapter": "اپنے آپ سے دس سوال"
+        },
+        {
+          "text": "۶۔",
+          "heading": false,
+          "chapter": "اپنے آپ سے دس سوال"
+        },
+        {
+          "text": "کون سا کام میں بار بار کرتا ہوں جو ٹیکنالوجی سے آسان ہو سکتا ہے؟",
+          "heading": false,
+          "chapter": "اپنے آپ سے دس سوال"
+        },
+        {
+          "text": "۷۔",
+          "heading": false,
+          "chapter": "اپنے آپ سے دس سوال"
+        },
+        {
+          "text": "اے آئی کی مدد سے میں کسی کو نئے کام کی مشق کیسے کروا سکتا ہوں؟",
+          "heading": false,
+          "chapter": "اپنے آپ سے دس سوال"
+        },
+        {
+          "text": "۸۔",
+          "heading": false,
+          "chapter": "اپنے آپ سے دس سوال"
+        },
+        {
+          "text": "میری غیر موجودگی میں کیا میری ٹیم کام چلا لیتی ہے؟",
+          "heading": false,
+          "chapter": "اپنے آپ سے دس سوال"
+        },
+        {
+          "text": "۹۔",
+          "heading": false,
+          "chapter": "اپنے آپ سے دس سوال"
+        },
+        {
+          "text": "مجھ سے کسی مشکل بات پر بات کرنے کے بعد لوگوں کو کیسا لگتا ہے؟",
+          "heading": false,
+          "chapter": "اپنے آپ سے دس سوال"
+        },
+        {
+          "text": "۱۰۔",
+          "heading": false,
+          "chapter": "اپنے آپ سے دس سوال"
+        },
+        {
+          "text": "میرے ساتھ کام کر کے کسی نے کیا سیکھا جو اسے آگے بھی کام آئے گا؟",
+          "heading": false,
+          "chapter": "اپنے آپ سے دس سوال"
+        },
+        {
+          "text": "ایک آخری بات",
+          "heading": true,
+          "chapter": "ایک آخری بات"
+        },
+        {
+          "text": "ٹیکنالوجی سے وقت بچ سکتا ہے۔",
+          "heading": false,
+          "chapter": "ایک آخری بات"
+        },
+        {
+          "text": "علم سے سمجھ بڑھتی ہے۔",
+          "heading": false,
+          "chapter": "ایک آخری بات"
+        },
+        {
+          "text": "تجربہ بہتر فیصلہ کرنے میں مدد دیتا ہے۔",
+          "heading": false,
+          "chapter": "ایک آخری بات"
+        },
+        {
+          "text": "اے آئی سے ہم ایک ہی خیال کو کئی طریقوں سے آزما سکتے ہیں۔",
+          "heading": false,
+          "chapter": "ایک آخری بات"
+        },
+        {
+          "text": "اب جب کام میں وقت کم لگتا ہے تو ہم کس کی بات سننے کے لیے وقت نکالیں گے؟",
+          "heading": false,
+          "chapter": "ایک آخری بات"
+        }
+      ]
+    }
+  }
+}

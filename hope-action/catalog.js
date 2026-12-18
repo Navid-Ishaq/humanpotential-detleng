@@ -81,3 +81,27 @@ window.HP_HOPE_STORIES.unshift(...[
     "description": "\u0636\u0645\u06cc\u0631\u060c \u0627\u0646\u0635\u0627\u0641\u060c \u0630\u0645\u06c1 \u062f\u0627\u0631\u06cc \u0627\u0648\u0631 \u0627\u067e\u0646\u06d2 \u06a9\u0631\u062f\u0627\u0631 \u06a9\u0648 \u0628\u062f\u0644\u0646\u06d2 \u06a9\u06cc \u06c1\u0645\u062a \u067e\u0631 \u0627\u06cc\u06a9 \u0641\u06a9\u0631\u06cc \u062a\u062d\u0631\u06cc\u0631\u06d4"
   }
 ]);
+
+// Leadership in a Changing World: newest bilingual reading. Publication ID HA-2026-12-18-LEADERSHIP
+if(!window.HP_HOPE_STORIES.some(x=>x.href.includes("story=leadership-in-a-changing-world&")))window.HP_HOPE_STORIES.unshift(...[
+  {
+    "lang": "en",
+    "edition": "English · 18 December 2026",
+    "title": "Leadership in a Changing World",
+    "subtitle": "When work changes, how do we help people grow?",
+    "image": "stories/leadership-in-a-changing-world-cover.svg",
+    "href": "stories.html?story=leadership-in-a-changing-world&lang=en",
+    "cta": "Read, listen and reflect",
+    "description": "Explore knowledge, AI, changing work and a human-centred approach to leadership."
+  },
+  {
+    "lang": "ur",
+    "edition": "اردو · ۱۸ دسمبر ۲۰۲۶",
+    "title": "بدلتی دنیا میں قیادت",
+    "subtitle": "کام بدل رہا ہے، ہم لوگوں کو آگے بڑھنے میں کیسے مدد دیں؟",
+    "image": "stories/leadership-in-a-changing-world-cover.svg",
+    "href": "stories.html?story=leadership-in-a-changing-world&lang=ur",
+    "cta": "پڑھیں، سنیں اور غور کریں",
+    "description": "علم، اے آئی، بدلتے کام اور لوگوں کو آگے بڑھانے والی قیادت پر ایک فکری مطالعہ۔"
+  }
+]);

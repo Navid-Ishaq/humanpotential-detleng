@@ -105,3 +105,27 @@ if(!window.HP_HOPE_STORIES.some(x=>x.href.includes("story=leadership-in-a-changi
     "description": "علم، اے آئی، بدلتے کام اور لوگوں کو آگے بڑھانے والی قیادت پر ایک فکری مطالعہ۔"
   }
 ]);
+
+// Human Potential — bilingual publication HA-2026-12-19-HUMAN-POTENTIAL
+if(!window.HP_HOPE_STORIES.some(x=>x.href.includes("story=human-potential&")))window.HP_HOPE_STORIES.unshift(...[
+  {
+    "lang": "en",
+    "edition": "English · 19 December 2026",
+    "title": "Human Potential",
+    "subtitle": "You Are More Than What Can Be Seen Today",
+    "image": "stories/human-potential-cover.svg",
+    "href": "stories.html?story=human-potential&lang=en",
+    "cta": "Watch, read, listen and reflect",
+    "description": "The extraordinary potential of ordinary people: learning, courage, character, growth and service."
+  },
+  {
+    "lang": "ur",
+    "edition": "اردو · ۱۹ دسمبر ۲۰۲۶",
+    "title": "انسانی صلاحیتیں",
+    "subtitle": "آج آپ کی جو خوبیاں نظر آتی ہیں، وہ آپ کی پوری کہانی نہیں",
+    "image": "stories/human-potential-cover.svg",
+    "href": "stories.html?story=human-potential&lang=ur",
+    "cta": "دیکھیں، پڑھیں، سنیں اور غور کریں",
+    "description": "عام انسانوں کی غیر معمولی صلاحیتیں، سیکھنے، ہمت، کردار، ترقی اور خدمت کا سفر۔"
+  }
+]);

@@ -129,3 +129,30 @@ if(!window.HP_HOPE_STORIES.some(x=>x.href.includes("story=human-potential&")))wi
     "description": "عام انسانوں کی غیر معمولی صلاحیتیں، سیکھنے، ہمت، کردار، ترقی اور خدمت کا سفر۔"
   }
 ]);
+
+// Interactive Shaheen bilingual edition — HA-2026-12-26-SHAHEEN-INTERACTIVE
+{
+  const additions = [
+  {
+    "lang": "en",
+    "edition": "English · Wisdom & Purpose · 26 December 2026",
+    "title": "The Shaheen of Iqbal and Rumi",
+    "subtitle": "Selfhood, Spiritual Journey and Life’s True Purpose",
+    "image": "shaheen-interactive/cover.svg",
+    "href": "shaheen-interactive/index.html?lang=en",
+    "cta": "Watch, learn and reflect",
+    "description": "An interactive journey through poetry, purpose, self-discipline and practical growth, with videos and a personal journal."
+  },
+  {
+    "lang": "ur",
+    "edition": "اردو · فکر و حکمت · ۲۶ دسمبر ۲۰۲۶",
+    "title": "اقبال اور رومی کا شاہین",
+    "subtitle": "خودی، روحانی سفر اور زندگی کی حقیقی منزل",
+    "image": "shaheen-interactive/cover.svg",
+    "href": "shaheen-interactive/index.html?lang=ur",
+    "cta": "دیکھیے، پڑھیے اور عمل کیجیے",
+    "description": "فکرِ اقبال اور حکمتِ رومی کا تصویری اور عملی سفر، ویڈیوز، سوالات اور ذاتی ڈائری کے ساتھ۔"
+  }
+];
+  window.HP_HOPE_STORIES.unshift(...additions.filter(card => !window.HP_HOPE_STORIES.some(existing => existing.href === card.href)));
+}
